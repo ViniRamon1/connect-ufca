@@ -1,5 +1,5 @@
 ---
-title: modulo-assistente
+title: Modulo-Assistente
 ---
 # Módulo — Assistente Conversacional com IA
 
