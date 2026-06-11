@@ -32,8 +32,7 @@ title: Changelog
 - Planejamento das 8 entrevistas com distribuição por integrante
 - Roteiro de entrevista semiestruturado (30 min, 5 blocos)
 - Benchmarking inicial comparando SIGAA, Google Forms, Trello e UFCA Connect
-- Atas das reuniões 01 a 04 no padrão UFCA (Times New Roman, narrativa formal)
-- Documento da Promessa 01 em PDF e DOCX seguindo nomenclatura da disciplina
+- Documento da Promessa 01 em PDF e DOCX
 
 ### Artefatos entregues
 - `ES_IHC_TrabalhoPratico1_Equipe11_Promessa01.pdf`
@@ -45,7 +44,7 @@ title: Changelog
 
 ## v1.0.0 — Concepção e Contexto
 **Data:** 01/06/2026  
-**Autor:** Vinicius Ramon  
+**Autor:** Alberto Ribeiro · Antônio Lô · Isaías Fernandes · Vinicius Ramon
 **Tag:** `v1.0`
 
 ### O que foi feito
@@ -57,6 +56,7 @@ title: Changelog
 - Roteiro de pitch de 5 minutos com blocos cronometrados
 - README do projeto
 - Reuniões 01 a 04 realizadas (formação, benchmarking, proposta de valor, ensaio)
+- Atas das reuniões 01 a 04 (Times New Roman, narrativa formal)
 
 ### Decisões de produto tomadas
 - Relatório de atividades com envio retroativo (não timesheet de ponto)
