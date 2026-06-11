@@ -1,5 +1,5 @@
 ---
-title: Modulo-Assistente
+title: Modulo-Gestao-Vinculos
 ---
 # Módulo — Gestão de Projetos e Vínculos
 
