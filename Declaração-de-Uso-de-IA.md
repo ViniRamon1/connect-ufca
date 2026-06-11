@@ -1,5 +1,5 @@
 ---
-title: Declaração de Uso de IA
+title: Declaracao-IA
 ---
 # Declaração de Uso de Inteligência Artificial
 
