@@ -21,7 +21,7 @@
 ## Navegação
 
 ### Visão Geral
-- [Sobre o Projeto](Visao-Geral)
+- [Sobre o Projeto](Visão-Geral-do-Projeto)
 - [Contexto Institucional — UFCA](Contexto-Institucional)
 - [Arquitetura dos Módulos](Arquitetura)
 - [Roles e Permissões](Roles-e-Permissoes)
@@ -43,7 +43,7 @@
 - [Roadmap do TPI](Roadmap)
 - [Histórico de Versões](Changelog)
 - [Atas de Reuniões](Atas)
-- [Declaração de Uso de IA](Declaracao-IA)
+- [Declaração de Uso de IA](Declaração-de-Uso-de-IA)
 
 ---
 
