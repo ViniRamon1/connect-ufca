@@ -3,6 +3,22 @@ title: Changelog
 ---
 # Histórico de Versões
 
+## v1.3.0 — Promessa 02 (Entregáveis 1 e 2)
+**Data:** 12/06/2026  
+**Autor:** Vinicius Ramon e Antonio Lô
+**Tag:** `promessa-02-parcial`
+
+### O que foi feito
+- Análise consolidada das 3 entrevistas (E1: Estudante, E2: Bolsista, E3: Servidor PROCULT)
+- Padrões recorrentes identificados e validação quantitativa do conceito
+- Síntese do benchmarking por funcionalidade com referências de mercado
+- HTA — Rotina de Bolsas e Eventos Acadêmicos (com expansão dos nós folha)
+- HTA — Assistente com IA e Hub de Inovação (com expansão dos nós folha)
+- Storytelling e Storyboarding (9 quadros com narrativa João + Professor Carlos)
+- Wiki atualizada com páginas `pesquisa/analise-entrevistas` e `pesquisa/hta-storytelling`
+
+---
+
 ## v1.2.0 — Wiki e Documentação Técnica
 **Data:** 11/06/2026  
 **Autor:** Vinicius Ramon  
@@ -32,7 +48,8 @@ title: Changelog
 - Planejamento das 8 entrevistas com distribuição por integrante
 - Roteiro de entrevista semiestruturado (30 min, 5 blocos)
 - Benchmarking inicial comparando SIGAA, Google Forms, Trello e UFCA Connect
-- Documento da Promessa 01 em PDF e DOCX
+- Atas das reuniões 01 a 04 no padrão UFCA (Times New Roman, narrativa formal)
+- Documento da Promessa 01 em PDF e DOCX seguindo nomenclatura da disciplina
 
 ### Artefatos entregues
 - `ES_IHC_TrabalhoPratico1_Equipe11_Promessa01.pdf`
@@ -44,7 +61,7 @@ title: Changelog
 
 ## v1.0.0 — Concepção e Contexto
 **Data:** 01/06/2026  
-**Autor:** Alberto Ribeiro · Antônio Lô · Isaías Fernandes · Vinicius Ramon
+**Autor:** Vinicius Ramon  
 **Tag:** `v1.0`
 
 ### O que foi feito
@@ -56,7 +73,6 @@ title: Changelog
 - Roteiro de pitch de 5 minutos com blocos cronometrados
 - README do projeto
 - Reuniões 01 a 04 realizadas (formação, benchmarking, proposta de valor, ensaio)
-- Atas das reuniões 01 a 04 (Times New Roman, narrativa formal)
 
 ### Decisões de produto tomadas
 - Relatório de atividades com envio retroativo (não timesheet de ponto)
