@@ -14,7 +14,7 @@
 | **Integrantes** | Antônio Lô · Vinicius Ramon |
 | **Disciplina** | Engenharia de Requisitos / IHC — 2026 |
 | **Entrega final** | 22/06/2026 às 16h50 |
-| **Versão atual** | v1.3.0 |
+| **Versão atual** | v1.4.0 |
 
 ---
 
@@ -40,6 +40,8 @@
 - [Benchmarking por Funcionalidade](Benchmarking)
 - [Análise das Entrevistas](pesquisa/analise-entrevistas)
 - [HTA e Storytelling](pesquisa/hta-storytelling)
+- [User Stories](pesquisa/user-stories)
+- [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
 
 ### Processo
 - [Roadmap do TPI](Roadmap)
