@@ -12,6 +12,8 @@ title: Roadmap
 | 29/05/2026 | Reunião 03 — Proposta de valor e planejamento do pitch | ✅ Concluído |
 | 01/06/2026 | Reunião 04 — Ensaio geral | ✅ Concluído |
 | 10/06/2026 | **Promessa 01** — Onion Model, entrevistas, benchmarking | ✅ Entregue |
+| 12/06/2026 | Análise das entrevistas e benchmarking | ✅ Entregue |
+| 12/06/2026 | HTA + Storytelling / Storyboarding | ✅ Entregue |
 | 10–17/06/2026 | Condução das entrevistas com usuários | 🔄 Em andamento |
 | 17–19/06/2026 | Personas + mapa de empatia | ⏳ Pendente |
 | 19–20/06/2026 | Mapa de jornada | ⏳ Pendente |
