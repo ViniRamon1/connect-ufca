@@ -1,26 +1,31 @@
----
-title: Changelog
----
 # Histórico de Versões
 
-## v1.4.0 — Promessa 02 Completa
+## v1.5.0 — Promessa 02 Revisada
 **Data:** 15/06/2026  
 **Autor:** Vinicius Ramon  
 **Tag:** `promessa-02`
 
 ### O que foi feito
 - Documento único da Promessa 02 consolidando todos os entregáveis (PDF + DOCX)
-- BPMN: modelagem dos 3 processos principais (relatório, assistente, evento)
-- 15 User Stories com critérios de aceitação em formato Gherkin
-- Matriz de rastreabilidade: 15 requisitos × 7 técnicas
-- Wiki atualizada com páginas `pesquisa/user-stories` e `pesquisa/bpmn-rastreabilidade`
-- Nota sobre survey não aplicado documentada formalmente
+- BPMN: modelagem inicial dos 3 processos (relatório de atividades, assistente com IA, inscrição e certificação em evento)
+- User Stories: partindo de 15 histórias iniciais, expandidas para **42 histórias** cobrindo todos os módulos
+- Hub de Inovação coberto do zero: US38 (vitrine), US39 (incubação), US40 (edital Hub), US41 (mentoria), US42 (propriedade intelectual)
+- Módulos existentes completados: tutorial do assistente (US28), horas via assistente (US29), prazo de relatório (US30), dashboards do bolsista e do orientador (US31, US32), comentário em kanban (US33), trilhas de evento (US34), tipo de participante (US35), lista de espera (US36), painel do organizador (US37)
+- Critérios de aceitação reescritos em **Gherkin estrito** para todas as 42 histórias, com dados concretos (tempos em segundos, caracteres mínimos, percentuais)
+- Cenários alternativos e de erro modelados para cada história
+- Classificação **MoSCoW com justificativa** adicionada (Must have: 22 · Should have: 16 · Could have: 4)
+- BPMN expandido com 3 novos processos: Criação e Publicação de Evento, Candidatura à Incubação, Agendamento de Mentoria
+- Processos 1–3 revisados: caminhos de erro e saídas definidas em todos os fluxos
+- Matriz de rastreabilidade atualizada: 42 requisitos × 8 técnicas
+- Benchmarking expandido com Hub de Inovação (Product Hunt · F6S)
+- Seção de requisitos emergentes reestruturada por módulo (16 requisitos com referência às user stories)
+- Wiki atualizada: links quebrados corrigidos, histórico de versões e seção de atualização na home
 
 ---
 
 ## v1.3.0 — Promessa 02 (Entregáveis 1 e 2)
 **Data:** 12/06/2026  
-**Autor:** Vinicius Ramon e Antonio Lô 
+**Autor:** Vinicius Ramon e Antônio Lô
 **Tag:** `promessa-02-parcial`
 
 ### O que foi feito

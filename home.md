@@ -14,7 +14,7 @@
 | **Integrantes** | Antônio Lô · Vinicius Ramon |
 | **Disciplina** | Engenharia de Requisitos / IHC — 2026 |
 | **Entrega final** | 22/06/2026 às 16h50 |
-| **Versão atual** | v1.4.0 |
+| **Versão atual** | v1.5.0 |
 
 ---
 
@@ -46,7 +46,6 @@
 ### Processo
 - [Roadmap do TPI](Roadmap)
 - [Histórico de Versões](Changelog)
-- [Atas de Reuniões](Atas)
 - [Declaração de Uso de IA](Declaracao-IA)
 
 ---
@@ -72,8 +71,17 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 
 | Versão | Data | Autor | Descrição |
 |---|---|---|---|
-| v1.2.0 | 11/06/2026 | Vinicius Ramon e Antonio Lô | Wiki completa, benchmarking por funcionalidade, documentação técnica dos módulos |
+| v1.5.0 | 15/06/2026 | Vinicius Ramon | User Stories expandidas para 42 histórias; 6 processos BPMN; Gherkin completo; Hub de Inovação coberto |
+| v1.4.0 | 15/06/2026 | Vinicius Ramon | Promessa 02: BPMN, 27 User Stories, matriz de rastreabilidade |
+| v1.3.0 | 12/06/2026 | Vinicius Ramon | Análise de entrevistas, HTA e Storytelling (9 quadros) |
+| v1.2.0 | 11/06/2026 | Vinicius Ramon | Wiki completa, benchmarking por funcionalidade, documentação técnica dos módulos |
 | v1.1.0 | 10/06/2026 | Vinicius Ramon | Promessa 01: Onion Model, entrevistas, benchmarking, atas 01–04 |
-| v1.0.0 | 01/06/2026 | Vinicius Ramon e Antonio Lô | Concepção do projeto, contexto institucional, pitch e reuniões iniciais |
+| v1.0.0 | 01/06/2026 | Vinicius Ramon | Concepção do projeto, contexto institucional, pitch e reuniões iniciais |
 
 > Ver histórico completo em [Changelog](Changelog)
+
+---
+
+## O que foi atualizado na v1.5.0
+
+User Stories expandidas de 27 para 42 histórias, com cobertura do Hub de Inovação (US38–US42) e histórias faltantes de todos os módulos; critérios de aceitação reescritos em Gherkin estrito com dados concretos e cenários de erro para cada história; classificação MoSCoW com justificativa incluída; BPMN ampliado com 3 novos processos (Criação de Evento, Candidatura à Incubação, Agendamento de Mentoria); matriz de rastreabilidade atualizada com 42 requisitos × 8 técnicas; requisitos emergentes na análise de entrevistas alinhados por módulo.

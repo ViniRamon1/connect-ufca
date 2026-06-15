@@ -102,6 +102,7 @@
 | Relatório de atividades | Clockify · Harvest | Retroativo + aprovação em fluxo | Descrição livre, não timesheet |
 | Gestão de eventos | Sympla · Eventbrite | Inscrição + check-in integrado | Certificado automático pós-check-in |
 | Feed institucional | LinkedIn · Slack | Feed filtrado por interesse | Personalizado por vínculo ativo |
+| Hub de Inovação | Product Hunt · F6S | Vitrine pública + processo de incubação | Radar FINEP/CNPq/SEBRAE + rede de mentores regional |
 
 ---
 
@@ -113,8 +114,26 @@
 3. **Servidor gestor de bolsistas** — depende de cobranças manuais, sem visibilidade
 
 ### Requisitos emergentes de alta prioridade
+
+**Módulo Assistente com IA (→ US01, US23, US28, US29)**
 - O sistema deve orientar o estudante passo a passo em processos burocráticos com etapas e prazos em sequência
+- O assistente deve responder dúvidas institucionais com próximas etapas e prazos vigentes, cobrindo PRAE, PRPI, PROEX, PROCULT e PROGRAD
+- O assistente deve exibir tutorial contextual no primeiro acesso para reduzir a barreira de adoção
+- O assistente deve aceitar registros de horas por comando de texto, eliminando navegação manual
+
+**Módulo Gestão de Vínculos (→ US07, US10, US13, US30, US31, US32)**
 - O sistema deve notificar sobre editais compatíveis com antecedência mínima de 7 dias
-- O sistema deve alertar o gestor quando bolsista não registra atividades por mais de 7 dias
-- O relatório final deve ser gerado automaticamente a partir dos relatórios semanais aprovados
-- O assistente deve responder dúvidas institucionais com próximas etapas e prazos vigentes
+- O sistema deve alertar o gestor quando bolsista não registra atividades por mais de 7 dias corridos
+- O relatório final deve ser gerado automaticamente a partir dos relatórios mensais aprovados
+- O sistema deve alertar o bolsista com 3 dias de antecedência antes do prazo de envio do relatório mensal
+- O sistema deve prover dashboard consolidado para bolsista (horas, tarefas, prazos) e orientador (todos os orientandos, indicadores visuais)
+
+**Módulo Gestão de Eventos (→ US16, US18, US34, US35, US36)**
+- O sistema deve gerar certificados automaticamente após confirmação de presença por QR Code
+- O sistema deve suportar múltiplas trilhas simultâneas com controle de vagas independente por trilha
+- O sistema deve registrar o tipo de participação (ouvinte, apresentador, voluntário) e refletir no certificado
+
+**Módulo Hub de Inovação (→ US38, US39, US40, US41)**
+- O sistema deve centralizar a candidatura à incubação com formulário e canvas de negócio online
+- O sistema deve notificar empreendedores sobre editais de inovação compatíveis com a área do projeto
+- O sistema deve viabilizar agendamento de mentoria sem troca de e-mails ou WhatsApp

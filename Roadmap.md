@@ -1,6 +1,3 @@
----
-title: Roadmap
----
 # Roadmap do TPI
 
 ## Cronograma Geral
@@ -17,8 +14,8 @@ title: Roadmap
 | 10–17/06/2026 | Condução das entrevistas com usuários | 🔄 Em andamento |
 | 17–19/06/2026 | Personas + mapa de empatia | ⏳ Pendente |
 | 19–20/06/2026 | Mapa de jornada | ⏳ Pendente |
-| 20–21/06/2026 | Requisitos + histórias de usuário | ⏳ Pendente |
-| 20–21/06/2026 | Storyboards | ⏳ Pendente |
+| 15/06/2026 | Requisitos + histórias de usuário | ✅ Entregue |
+| 12/06/2026 | Storyboards | ✅ Entregue |
 | 18–21/06/2026 | Protótipo navegável (Figma) | ⏳ Pendente |
 | 20–22/06/2026 | Relatório técnico | ⏳ Pendente |
 | 20–22/06/2026 | Slides finais | ⏳ Pendente |

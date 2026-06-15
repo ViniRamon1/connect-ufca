@@ -3,9 +3,9 @@
 **Projeto**
 - [Home](home)
 - [Visão Geral](Visao-Geral)
+- [Contexto Institucional](Contexto-Institucional)
 - [Arquitetura](Arquitetura)
 - [Roles e Permissões](Roles-e-Permissoes)
-- [Contexto Institucional](Contexto-Institucional)
 
 **Módulos**
 - [Assistente com IA](Modulo-Assistente)
@@ -17,12 +17,12 @@
 **Pesquisa**
 - [Stakeholders](Stakeholders)
 - [Perfis de Usuário](Perfis-de-Usuario)
-- [Roteiros de Entrevista](Roteiros-de-Entrevista)
 - [Benchmarking](Benchmarking)
+- [Roteiros de Entrevista](Roteiros-de-Entrevista)
 - [Análise das Entrevistas](pesquisa/analise-entrevistas)
 - [HTA e Storytelling](pesquisa/hta-storytelling)
-- [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
 - [User Stories](pesquisa/user-stories)
+- [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
 
 **Processo**
 - [Roadmap](Roadmap)
