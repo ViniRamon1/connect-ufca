@@ -72,8 +72,8 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 
 | Versão | Data | Autor | Descrição |
 |---|---|---|---|
-| v1.2.0 | 11/06/2026 | Vinicius Ramon | Wiki completa, benchmarking por funcionalidade, documentação técnica dos módulos |
+| v1.2.0 | 11/06/2026 | Vinicius Ramon e Antonio Lô | Wiki completa, benchmarking por funcionalidade, documentação técnica dos módulos |
 | v1.1.0 | 10/06/2026 | Vinicius Ramon | Promessa 01: Onion Model, entrevistas, benchmarking, atas 01–04 |
-| v1.0.0 | 01/06/2026 | Vinicius Ramon | Concepção do projeto, contexto institucional, pitch e reuniões iniciais |
+| v1.0.0 | 01/06/2026 | Vinicius Ramon e Antonio Lô | Concepção do projeto, contexto institucional, pitch e reuniões iniciais |
 
 > Ver histórico completo em [Changelog](Changelog)
