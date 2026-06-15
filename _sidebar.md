@@ -21,6 +21,8 @@
 - [Benchmarking](Benchmarking)
 - [Análise das Entrevistas](pesquisa/analise-entrevistas)
 - [HTA e Storytelling](pesquisa/hta-storytelling)
+- [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
+- [User Stories](pesquisa/user-stories)
 
 **Processo**
 - [Roadmap](Roadmap)
