@@ -22,7 +22,6 @@ title: Changelog
 ## v1.2.0 — Wiki e Documentação Técnica
 **Data:** 11/06/2026  
 **Autor:** Vinicius Ramon  
-**Tag:** `wiki-v1.2`
 
 ### O que foi feito
 - Criação da wiki completa do projeto no GitLab (13 páginas)
