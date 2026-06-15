@@ -1,120 +1,122 @@
-# Análise das Entrevistas e Benchmarking
+# HTA — Modelo Hierárquico de Tarefas e Storytelling
 
-> Promessa 02 — Entregável 1  
+> Promessa 02 — Entregável 2  
 > Equipe 11 · Antônio Lô · Vinicius Ramon · Engenharia de Requisitos · 2026
 
 ---
 
-## Perfil dos Entrevistados
+## Storytelling e Storyboarding
 
-| Entrevista | Perfil | Vínculo | Ferramentas | Avaliação da IA |
-|---|---|---|---|---|
-| E1 | Estudante de Graduação | Geral / Calouro | 3–4 ferramentas | Impacto Moderado |
-| E2 | Aluno Bolsista | FUNCAP (PIBIC-AF) | 5+ ferramentas | Impacto Altíssimo |
-| E3 | Servidor PROCULT | Gestor de Bolsistas | 3–4 ferramentas | Impacto Altíssimo |
+### Narrativa
 
----
+A história representa dois perfis centrais — **João** (bolsista de pesquisa) e o **Professor Carlos** (orientador) — ilustrando a jornada do estado atual de dificuldades até o estado futuro com o UFCA Connect.
 
-## Análise Individual
+João está sobrecarregado com assinaturas, e-mails e prazos dispersos. Ao tentar resolver uma pendência com o Professor Carlos nos corredores da UFCA, recebe a resposta padrão: *"Mande por e-mail"*. O professor, rodeado por quatro orientandos, não consegue rastrear quem enviou, qual tarefa está travada ou qual prazo está vencendo.
 
-### E1 — Estudante de Graduação (Calouro)
+A comunicação informal via WhatsApp — mensagens sobre e-mail da PRPI mudado, anexos não visualizados e revisões sem resposta — reforça o caos identificado nas entrevistas.
 
-**Pontos de dor:**
-- Aproveitamento de disciplinas sem orientação: coordenação informava um erro por vez, exigindo impressão do formulário mais de 3 vezes
-- Prazo de matrícula não comunicado — perda de um período letivo
-- Para resolver dúvidas: site → amigos → presencial — processo longo e informal
-- Informação sobre eventos chega apenas por Instagram ou divulgação em sala
+A virada ocorre com o UFCA Connect. João registra atividades pelo celular na biblioteca. O professor cria tarefas por comando ao assistente. O kanban é atualizado automaticamente. No final: zero pendências.
 
-**Necessidades:**
-- Mapa interativo da faculdade
-- Textos curtos e pontuados sobre trâmites e processos
-- Aba centralizada com formulários (aproveitamento, extensão, etc.)
-- Informações sobre auxílios e grade curricular
+### Descrição dos Quadros
 
-> *"A coordenação não me ajudou em nada, pelo contrário, todas as vezes que eu ia entregar o formulário eles explicavam apenas um dos erros."*
+| Quadro | Título | Descrição |
+|---|---|---|
+| 1 | O Labirinto Burocrático | João rodeado de planilhas, assinaturas e prazos. Evidencia múltiplas ferramentas sem integração (E2) |
+| 2 | A Busca pelo Professor | João intercepta o Professor Carlos no corredor para assinatura do relatório PRPI. Resposta: "Mande por e-mail" |
+| 3 | O Professor e seus 4 Orientandos | Sem visibilidade: quem enviou? Prazos PRPI? Revisão travada? Valida a dor da Entrevista E3 |
+| 4 | A Comunicação era um Caos | Troca de mensagens no WhatsApp sem rastreamento — padrão recorrente nas 3 entrevistas |
+| 5 | O Futuro Chegou: UFCA Connect | Ponto de virada da narrativa: descoberta do sistema |
+| 6 | A Segunda-Feira Sem Estresse | Professor usa o assistente: "Cria uma tarefa de Revisão Bibliográfica para o João com prazo sexta." Sistema executa |
+| 7 | Na Biblioteca UFCA | João registra atividades pelo celular diretamente no sistema |
+| 8 | Kanban Atualizado | Card "Análise de Dados" movendo para "Concluído". Sem Excel |
+| 9 | O Controle Absoluto | Professor consulta pendências. Resposta: 0. "Sem estresse, sem papelada, sem e-mails perdidos." |
 
 ---
 
-### E2 — Aluno Bolsista (FUNCAP)
+## HTA 1 — Rotina de Bolsas e Eventos Acadêmicos
 
-**Pontos de dor:**
-- Pendências na PRPI não registradas corretamente bloqueiam o pagamento da bolsa — problema recorrente
-- Comunicação com orientadora via WhatsApp — sem histórico organizado
-- Uso de Trello e bloco de notas sem contexto institucional
-- Descoberta tardia de editais relevantes
+**Objetivo raiz:** Monitorar, executar e validar atividades diárias de projetos acadêmicos  
+**Plano 0:** Executar 1 (semanal); 2 e 3 (diário); 4 (mensal)
 
-**Necessidades:**
-- Centralização de ferramentas com contexto acadêmico nativo
-- Alertas automáticos sobre editais compatíveis com o perfil
-- Canal formal de comunicação com orientador no sistema
+### Rotina de Bolsas
 
-> *"O estresse burocrático é só para quando tem um BO na PRPI, porque você só recebe bolsa se não tiver nenhuma pendência. Só que às vezes essas pendências ocorrem porque eles não registram no sistema."*
+**1. Visualizar pendências e prazos vigentes** — Plano: 1.1 / 1.2 / 1.3
+- 1.1  Acessar dashboard do vínculo ativo no UFCA Connect
+- 1.2  Verificar tarefas com prazo próximo no kanban
+- 1.3  Verificar status do relatório mensal (pendente / aprovado / devolvido)
 
----
+**2. Atualizar progresso no dia a dia** — Plano: 2.1 > 2.2
+- 2.1  Mover card de tarefa para o status atual — manualmente ou por comando ao assistente
+- 2.2  Adicionar observação na tarefa atualizada
 
-### E3 — Servidor PROCULT (Gestor de Bolsistas)
+**3. Registrar dedicação e reuniões** — Plano: 3.1 > 3.2
+- 3.1  Abrir formulário de nova atividade no módulo de relatório
+- 3.2  Preencher: data (com suporte a envio retroativo), horas, categoria e descrição livre
 
-**Pontos de dor:**
-- Sem sistema centralizado para relatórios semanais, histórico e relatório final
-- Dependência de cobranças manuais pelo WhatsApp para evitar atrasos
-- Impossibilidade de reconstruir histórico quando relatório final diverge do semestre
-- Checagens manuais de matrícula ativa e pendências no SIGAA
+**4. Validar entregas mensais** — Plano: 4.1 / 4.2 / 4.3
+- 4.1  Orientador acessa lista de relatórios pendentes de aprovação
+- 4.2  Aprova ou devolve com observação
+- 4.3  Sistema gera PDF do relatório mensal automaticamente após aprovação
 
-**Necessidades:**
-- Histórico de atividades com alerta automático de atraso
-- Geração automática do relatório final a partir dos semanais aprovados
-- Dashboard centralizado com status de cada bolsista
+### Gestão de Eventos
 
-> *"Se o sistema me avisasse automaticamente quando um bolsista não entregou o relatório semanal, eu já conseguiria agir antes de virar um problema maior."*
+**Objetivo raiz:** Promover, registrar frequência e certificar sem digitação manual  
+**Plano 0:** 1 (antes) > 2 (divulgação) > 3 (no dia) > 4 (pós)
 
----
+**1. Disponibilizar e divulgar o evento** — Plano: 1.1 > 1.2
+- 1.1  Organizador cria evento com nome, data, local, capacidade e trilhas
+- 1.2  Sistema publica na agenda institucional e no feed de notícias
 
-## Padrões Recorrentes
+**2. Realizar inscrição e controle prévio** — Plano: 2.1 > 2.2
+- 2.1  Participante se inscreve — QR Code individual gerado automaticamente
+- 2.2  Sistema controla vagas e ativa lista de espera ao atingir capacidade
 
-| Padrão identificado | E1 | E2 | E3 | Impacto |
-|---|:---:|:---:|:---:|---|
-| Fragmentação de ferramentas (3+ canais) | Sim | Sim | Sim | Alto |
-| Descoberta tardia de editais e prazos | Sim | Sim | — | Alto |
-| Comunicação informal sem rastreamento (WhatsApp) | — | Sim | Sim | Alto |
-| Ausência de histórico organizado de atividades | — | Sim | Sim | Alto |
-| Processos burocráticos sem orientação passo a passo | Sim | — | — | Médio |
-| Pendências institucionais não registradas gerando bloqueios | — | Sim | Sim | Alto |
+**3. Controlar frequência no local** — Plano: 3.1 > 3.2
+- 3.1  Voluntário lê QR Code do participante na entrada
+- 3.2  Sistema registra presença em tempo real e atualiza painel do organizador
 
----
-
-## Validação Quantitativa
-
-| Indicador | Resultado |
-|---|---|
-| Dificuldade para localizar informações institucionais | Grau médio (3/5) nos 3 perfis |
-| Ferramentas utilizadas rotineiramente | 67% usam 3–4; 33% usam 5 ou mais |
-| Impacto percebido do assistente com IA | 67% Altíssimo · 33% Moderado · 0% Baixo |
-| Situações mais vivenciadas | Descoberta tardia de editais (67%) · Atrasos em certificados (67%) |
+**4. Disponibilizar certificação pós-evento** — Plano: 4.1 > 4.2
+- 4.1  Sistema gera certificado em PDF automaticamente após confirmação de presença
+- 4.2  Participante acessa certificado no painel sem solicitação manual
 
 ---
 
-## Síntese do Benchmarking
+## HTA 2 — Assistente com IA e Hub de Inovação
 
-| Funcionalidade | Referência | Padrão identificado | Diferencial UFCA Connect |
-|---|---|---|---|
-| Assistente com IA | Intercom · Notion AI | Contexto + execução de ações | Domínio acadêmico nativo |
-| Gestão de tarefas | Linear · Asana | Criação por linguagem natural | Aprovação hierárquica orientador |
-| Relatório de atividades | Clockify · Harvest | Retroativo + aprovação em fluxo | Descrição livre, não timesheet |
-| Gestão de eventos | Sympla · Eventbrite | Inscrição + check-in integrado | Certificado automático pós-check-in |
-| Feed institucional | LinkedIn · Slack | Feed filtrado por interesse | Personalizado por vínculo ativo |
+### Assistente com IA
 
----
+**Objetivo raiz:** Responder dúvidas e executar ações via linguagem natural  
+**Plano 0:** Capturar Entrada (1) > Processar (2) > Agir (3)
 
-## Insumos para os Próximos Artefatos
+**1. Capturar entrada (voz ou texto)** — Plano: 1.1 ou 1.2
+- 1.1  Usuário digita dúvida ou comando em linguagem natural
+- 1.2  (alternativa) Entrada por voz com transcrição automática
 
-### Personas prioritárias
-1. **Calouro desorientado** — sem saber a quem recorrer, perde prazos críticos
-2. **Bolsista com múltiplas ferramentas** — eficiente, sobrecarregado pela dispersão
-3. **Servidor gestor de bolsistas** — depende de cobranças manuais, sem visibilidade
+**2. Processar intenção e responder** — Plano: 2.1 > 2.2
+- 2.1  Sistema identifica domínio da dúvida (PRAE, PRPI, evento, vínculo...)
+- 2.2  Consulta base de conhecimento institucional e formula resposta com fonte identificada
 
-### Requisitos emergentes de alta prioridade
-- O sistema deve orientar o estudante passo a passo em processos burocráticos com etapas e prazos em sequência
-- O sistema deve notificar sobre editais compatíveis com antecedência mínima de 7 dias
-- O sistema deve alertar o gestor quando bolsista não registra atividades por mais de 7 dias
-- O relatório final deve ser gerado automaticamente a partir dos relatórios semanais aprovados
-- O assistente deve responder dúvidas institucionais com próximas etapas e prazos vigentes
+**3. Executar ação no sistema** — Plano: 3.1 / 3.2
+- 3.1  Quando implica ação (criar tarefa, mover card, registrar horas): executa via API interna
+- 3.2  Quando não resolve: escala para secretário do setor com resumo automático do atendimento
+
+### Hub de Inovação
+
+**Objetivo raiz:** Promover ecossistema via vitrines, incubação e mentorias  
+**Plano 0:** Itens 1, 2, 3 e 4 executados paralelamente conforme demanda
+
+**1. Vitrine de Startups** — Plano: 1.1 > 1.2
+- 1.1  Acessa catálogo público de projetos e startups da UFCA
+- 1.2  Filtra por área, estágio de maturidade ou status
+
+**2. Programa de Incubação** — Plano: 2.1 > 2.2
+- 2.1  Submete candidatura com formulário e canvas de negócio
+- 2.2  Sistema encaminha para banca avaliadora e registra resultado
+
+**3. Radar de Editais** — Plano: 3.1 > 3.2
+- 3.1  Sistema agrega editais (FINEP, SEBRAE, CNPq, FUNCAP) por área
+- 3.2  Notificação automática quando edital compatível com o perfil é publicado
+
+**4. Rede de Mentores** — Plano: 4.1 > 4.2
+- 4.1  Consulta perfis de mentores com expertise e disponibilidade
+- 4.2  Agenda sessão pelo sistema — ata registrada ao final
