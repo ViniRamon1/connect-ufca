@@ -11,17 +11,17 @@
 | **Projeto** | UFCA Connect |
 | **Equipe** | Grupo 11 — Engenharia de Software UFCA |
 | **Product Owner** | Vinicius Ramon |
-| **Integrantes** | Alberto Ribeiro · Antônio Lô · Isaías Fernandes · Vinicius Ramon |
+| **Integrantes** | Antônio Lô · Vinicius Ramon |
 | **Disciplina** | Engenharia de Requisitos / IHC — 2026 |
 | **Entrega final** | 22/06/2026 às 16h50 |
-| **Versão atual** | v1.2.0 |
+| **Versão atual** | v1.3.0 |
 
 ---
 
 ## Navegação
 
 ### Visão Geral
-- [Sobre o Projeto](Visão-Geral-do-Projeto)
+- [Sobre o Projeto](Visao-Geral)
 - [Contexto Institucional — UFCA](Contexto-Institucional)
 - [Arquitetura dos Módulos](Arquitetura)
 - [Roles e Permissões](Roles-e-Permissoes)
@@ -38,12 +38,14 @@
 - [Perfis de Usuário](Perfis-de-Usuario)
 - [Roteiros de Entrevista](Roteiros-de-Entrevista)
 - [Benchmarking por Funcionalidade](Benchmarking)
+- [Análise das Entrevistas](pesquisa/analise-entrevistas)
+- [HTA e Storytelling](pesquisa/hta-storytelling)
 
 ### Processo
 - [Roadmap do TPI](Roadmap)
 - [Histórico de Versões](Changelog)
 - [Atas de Reuniões](Atas)
-- [Declaração de Uso de IA](Declaração-de-Uso-de-IA)
+- [Declaração de Uso de IA](Declaracao-IA)
 
 ---
 
