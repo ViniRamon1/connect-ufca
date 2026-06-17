@@ -14,7 +14,7 @@
 | **Integrantes** | Antônio Lô · Vinicius Ramon |
 | **Disciplina** | Engenharia de Requisitos / IHC — 2026 |
 | **Entrega final** | 22/06/2026 às 16h50 |
-| **Versão atual** | v1.6.0 |
+| **Versão atual** | v1.7.0 |
 
 ---
 
@@ -70,6 +70,7 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 
 | Versão | Data | Autor | Descrição |
 |---|---|---|---|
+| v1.7.0 | 17/06/2026 | Vinicius Ramon | Entrevista 4 (Professor Orientador); matriz 37×9; padrões e personas atualizados |
 | v1.6.0 | 17/06/2026 | Vinicius Ramon | Redução de escopo: Hub de Inovação removido; 37 histórias; 4 processos BPMN |
 | v1.5.0 | 15/06/2026 | Vinicius Ramon | User Stories expandidas para 42 histórias; 6 processos BPMN; Gherkin completo |
 | v1.4.0 | 15/06/2026 | Vinicius Ramon | Promessa 02: BPMN, 27 User Stories, matriz de rastreabilidade |
@@ -82,6 +83,6 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 
 ---
 
-## O que foi atualizado na v1.6.0
+## O que foi atualizado na v1.7.0
 
-Redução de escopo motivada pela diminuição da equipe de 4 para 2 integrantes: módulo Hub de Inovação removido de todos os artefatos. User Stories reduzidas de 42 para 37 (US38–US42 excluídas); seções 6.4–6.6 renumeradas para 6.4–6.5; Processos 5 e 6 do BPMN (Candidatura à Incubação e Agendamento de Mentoria) removidos; matriz de rastreabilidade atualizada para 37 requisitos × 8 técnicas; Hub excluído do benchmarking e dos requisitos emergentes.
+Entrevista 4 incorporada à análise: Professor / Orientador Acadêmico com 20+ orientandos de extensão. Análise separada em dados de survey (quantitativo) e entrevista qualitativa. Padrões Recorrentes atualizados com coluna E4 e novo padrão (sobrecarga do informe UFCA). Validação Quantitativa recalculada para 4 entrevistados. Quarta persona adicionada aos insumos. Requisitos emergentes expandidos em Assistente, Vínculos e Noticiário. Matriz de rastreabilidade expandida para 37 requisitos × 9 técnicas (coluna E4). Justificativas de US01, US02, US04, US10 e US21 atualizadas.

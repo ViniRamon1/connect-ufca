@@ -255,44 +255,44 @@ flowchart TD
 
 ## Matriz de Rastreabilidade — Requisitos × Técnicas
 
-> Legenda: E1/E2/E3 = Entrevistas · SV = Survey · BM = Benchmarking · HTA = Modelo de Tarefas · SB = Storyboard · BP = BPMN
+> Legenda: E1/E2/E3/E4 = Entrevistas · SV = Survey · BM = Benchmarking · HTA = Modelo de Tarefas · SB = Storyboard · BP = BPMN
 
-| ID | Descrição | E1 | E2 | E3 | SV | BM | HTA | SB | BP |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| US01 | Assistente resp. dúvidas institucionais | ✓ | | ✓ | ✓ | ✓ | ✓ | | ✓ |
-| US02 | Assistente cria tasks por comando | | ✓ | | ✓ | ✓ | ✓ | ✓ | |
-| US03 | Assistente move cards por comando | | ✓ | | ✓ | ✓ | ✓ | ✓ | |
-| US04 | Assistente lista pendências de bolsistas | | | ✓ | ✓ | | ✓ | ✓ | |
-| US05 | Escalonamento ao secretário com protocolo | ✓ | ✓ | ✓ | | | ✓ | | ✓ |
-| US06 | Analytics de dúvidas para servidor | | | ✓ | | ✓ | | | ✓ |
-| US07 | Registro retroativo de atividade | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| US08 | Notif. relatório devolvido | | ✓ | ✓ | ✓ | | ✓ | ✓ | ✓ |
-| US09 | Notif. nova tarefa atribuída | | ✓ | ✓ | | | ✓ | ✓ | |
-| US10 | Alerta de inatividade de bolsista | | ✓ | ✓ | ✓ | | ✓ | ✓ | ✓ |
-| US11 | Aprovação/devolução de relatório | | ✓ | ✓ | | ✓ | ✓ | | ✓ |
-| US12 | Criar tarefas no kanban | | ✓ | ✓ | | ✓ | ✓ | ✓ | |
-| US13 | Relatório final automático | | ✓ | ✓ | ✓ | | ✓ | | ✓ |
-| US14 | Dashboard do servidor de setor | | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| US15 | Filtrar bolsistas por status | | | ✓ | | ✓ | ✓ | | ✓ |
-| US16 | Certificado automático pós-check-in | ✓ | | | ✓ | ✓ | ✓ | ✓ | ✓ |
-| US17 | Download certificado com QR validação | ✓ | | | ✓ | ✓ | | ✓ | ✓ |
-| US18 | Controle de vagas + lista de espera | ✓ | | | ✓ | ✓ | ✓ | | ✓ |
-| US19 | Check-in por QR Code (online e offline) | ✓ | | | ✓ | ✓ | ✓ | | ✓ |
-| US20 | Check-in em tempo real por trilha | | | | | ✓ | ✓ | | ✓ |
-| US21 | Notif. edital compatível | ✓ | ✓ | | ✓ | ✓ | | ✓ | ✓ |
-| US22 | Filtrar feed por categoria | ✓ | | | ✓ | ✓ | | | |
-| US23 | Orientação passo a passo para calouro | ✓ | | | ✓ | | ✓ | ✓ | |
-| US24 | Publicação de editais no feed | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ |
-| US25 | Inscrição em evento pelo card do feed | | | | | ✓ | | | |
-| US26 | Preferências de notificação | | | | ✓ | ✓ | | | |
-| US27 | Perfil pré-preenchido via SIGAA | ✓ | | | | ✓ | | | |
-| US28 | Tutorial contextual no assistente | ✓ | | | ✓ | ✓ | ✓ | | |
-| US29 | Registrar horas via assistente | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| US30 | Alerta de prazo de relatório (3 dias) | | ✓ | ✓ | ✓ | | ✓ | ✓ | ✓ |
-| US31 | Dashboard do bolsista | | ✓ | | ✓ | ✓ | ✓ | ✓ | |
-| US32 | Dashboard do orientador | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | |
-| US33 | Comentar em card do kanban | | ✓ | ✓ | | ✓ | ✓ | | |
-| US34 | Criar evento com múltiplas trilhas | ✓ | | | ✓ | ✓ | ✓ | | ✓ |
-| US35 | Inscrição por tipo de participante | ✓ | | | ✓ | ✓ | ✓ | | ✓ |
-| US36 | Lista de espera + notificação de vaga | ✓ | | | ✓ | ✓ | | | ✓ |
-| US37 | Painel organizador em tempo real | | | | | ✓ | ✓ | | ✓ |
+| ID | Descrição | E1 | E2 | E3 | E4 | SV | BM | HTA | SB | BP |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| US01 | Assistente resp. dúvidas institucionais | ✓ | | ✓ | ✓ | ✓ | ✓ | ✓ | | ✓ |
+| US02 | Assistente cria tasks por comando | | ✓ | | ✓ | ✓ | ✓ | ✓ | ✓ | |
+| US03 | Assistente move cards por comando | | ✓ | | | ✓ | ✓ | ✓ | ✓ | |
+| US04 | Assistente lista pendências de bolsistas | | | ✓ | ✓ | ✓ | | ✓ | ✓ | |
+| US05 | Escalonamento ao secretário com protocolo | ✓ | ✓ | ✓ | | | | ✓ | | ✓ |
+| US06 | Analytics de dúvidas para servidor | | | ✓ | | | ✓ | | | ✓ |
+| US07 | Registro retroativo de atividade | | ✓ | ✓ | | ✓ | ✓ | ✓ | ✓ | ✓ |
+| US08 | Notif. relatório devolvido | | ✓ | ✓ | | ✓ | | ✓ | ✓ | ✓ |
+| US09 | Notif. nova tarefa atribuída | | ✓ | ✓ | | | | ✓ | ✓ | |
+| US10 | Alerta de inatividade de bolsista | | ✓ | ✓ | ✓ | ✓ | | ✓ | ✓ | ✓ |
+| US11 | Aprovação/devolução de relatório | | ✓ | ✓ | ✓ | | ✓ | ✓ | | ✓ |
+| US12 | Criar tarefas no kanban | | ✓ | ✓ | ✓ | | ✓ | ✓ | ✓ | |
+| US13 | Relatório final automático | | ✓ | ✓ | ✓ | ✓ | | ✓ | | ✓ |
+| US14 | Dashboard do servidor de setor | | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| US15 | Filtrar bolsistas por status | | | ✓ | ✓ | | ✓ | ✓ | | ✓ |
+| US16 | Certificado automático pós-check-in | ✓ | | | | ✓ | ✓ | ✓ | ✓ | ✓ |
+| US17 | Download certificado com QR validação | ✓ | | | | ✓ | ✓ | | ✓ | ✓ |
+| US18 | Controle de vagas + lista de espera | ✓ | | | | ✓ | ✓ | ✓ | | ✓ |
+| US19 | Check-in por QR Code (online e offline) | ✓ | | | | ✓ | ✓ | ✓ | | ✓ |
+| US20 | Check-in em tempo real por trilha | | | | | | ✓ | ✓ | | ✓ |
+| US21 | Notif. edital compatível | ✓ | ✓ | | ✓ | ✓ | ✓ | | ✓ | ✓ |
+| US22 | Filtrar feed por categoria | ✓ | | | ✓ | ✓ | ✓ | | | |
+| US23 | Orientação passo a passo para calouro | ✓ | | | | ✓ | | ✓ | ✓ | |
+| US24 | Publicação de editais no feed | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ |
+| US25 | Inscrição em evento pelo card do feed | | | | | | ✓ | | | |
+| US26 | Preferências de notificação | | | | | ✓ | ✓ | | | |
+| US27 | Perfil pré-preenchido via SIGAA | ✓ | | | | | ✓ | | | |
+| US28 | Tutorial contextual no assistente | ✓ | | | | ✓ | ✓ | ✓ | | |
+| US29 | Registrar horas via assistente | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| US30 | Alerta de prazo de relatório (3 dias) | | ✓ | ✓ | ✓ | ✓ | | ✓ | ✓ | ✓ |
+| US31 | Dashboard do bolsista | | ✓ | | | ✓ | ✓ | ✓ | ✓ | |
+| US32 | Dashboard do orientador | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | |
+| US33 | Comentar em card do kanban | | ✓ | ✓ | | | ✓ | ✓ | | |
+| US34 | Criar evento com múltiplas trilhas | ✓ | | | | ✓ | ✓ | ✓ | | ✓ |
+| US35 | Inscrição por tipo de participante | ✓ | | | | ✓ | ✓ | ✓ | | ✓ |
+| US36 | Lista de espera + notificação de vaga | ✓ | | | | ✓ | ✓ | | | ✓ |
+| US37 | Painel organizador em tempo real | | | | | | ✓ | ✓ | | ✓ |

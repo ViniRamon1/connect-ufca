@@ -1,5 +1,22 @@
 # Histórico de Versões
 
+## v1.7.0 — Entrevista 4 (Professor Orientador Acadêmico)
+**Data:** 17/06/2026  
+**Autor:** Vinicius Ramon  
+**Tag:** `entrevista-4`
+
+### O que foi feito
+- **E4 adicionada:** Professor / Orientador Acadêmico — 3 projetos de extensão, 20+ orientandos voluntários, 1 bolsista FUNCAP
+- Análise individual com separação survey (quantitativo) × entrevista qualitativa
+- Padrões Recorrentes: coluna E4 adicionada; novo padrão "Sobrecarga do canal de notificação institucional (informe UFCA)"
+- Validação Quantitativa: atualizada para 4 entrevistados (75% usam 3-4 ferramentas; 50% Altíssimo × 50% Moderado na IA; descoberta de editais sobe de 67% para 75%)
+- Personas prioritárias: 4ª persona adicionada — "Professor orientador com muitos orientandos"
+- Requisitos emergentes: novos itens derivados de E4 em Assistente, Vínculos e Noticiário
+- **Matriz de rastreabilidade:** coluna E4 adicionada (37 US × 9 técnicas)
+- **User Stories:** justificativas de US01, US02, US04, US10 e US21 atualizadas com referência a E4
+
+---
+
 ## v1.6.0 — Redução de Escopo (Hub de Inovação removido)
 **Data:** 17/06/2026  
 **Autor:** Vinicius Ramon  
