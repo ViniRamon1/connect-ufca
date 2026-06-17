@@ -102,7 +102,6 @@
 | Relatório de atividades | Clockify · Harvest | Retroativo + aprovação em fluxo | Descrição livre, não timesheet |
 | Gestão de eventos | Sympla · Eventbrite | Inscrição + check-in integrado | Certificado automático pós-check-in |
 | Feed institucional | LinkedIn · Slack | Feed filtrado por interesse | Personalizado por vínculo ativo |
-| Hub de Inovação | Product Hunt · F6S | Vitrine pública + processo de incubação | Radar FINEP/CNPq/SEBRAE + rede de mentores regional |
 
 ---
 
@@ -133,7 +132,3 @@
 - O sistema deve suportar múltiplas trilhas simultâneas com controle de vagas independente por trilha
 - O sistema deve registrar o tipo de participação (ouvinte, apresentador, voluntário) e refletir no certificado
 
-**Módulo Hub de Inovação (→ US38, US39, US40, US41)**
-- O sistema deve centralizar a candidatura à incubação com formulário e canvas de negócio online
-- O sistema deve notificar empreendedores sobre editais de inovação compatíveis com a área do projeto
-- O sistema deve viabilizar agendamento de mentoria sem troca de e-mails ou WhatsApp

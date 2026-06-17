@@ -1,6 +1,6 @@
 # Especificação de Requisitos — User Stories
 
-> Promessa 02 — Entregável 6 (revisado v1.5.0 — 42 histórias)
+> Promessa 02 — Entregável 6 (revisado v1.6.0 — 37 histórias)
 > Equipe 11 · Antônio Lô · Vinicius Ramon · Engenharia de Requisitos · 2026
 
 ---
@@ -56,19 +56,7 @@
 
 ---
 
-## 6.4 Hub de Inovação
-
-| ID | User Story | Critério (síntese) | MoSCoW | Justificativa |
-|---|---|---|---|---|
-| US38 | Como **empreendedor**, quero cadastrar meu projeto na vitrine do Hub, para dar visibilidade institucional e atrair parceiros. | Formulário: nome, descrição (máx. 500 caracteres), equipe, estágio e área; publicado em até 48 h após validação pelo secretário PRPI | Should have | Vitrine é diferencial institucional; Hub funciona parcialmente sem ela no MVP |
-| US39 | Como **empreendedor**, quero submeter candidatura à incubação com formulário e canvas de negócio online, para iniciar o processo sem enviar e-mail. | Formulário em 3 etapas: descrição + canvas + declaração; salvamento como rascunho; status "Em análise" após envio; secretário PRPI notificado | Should have | Incubação é diferencial do Hub; alto valor mas não é MVP da plataforma |
-| US40 | Como **empreendedor**, quero receber notificação de editais de inovação compatíveis com a área do meu projeto, para não perder oportunidades de financiamento. | E-mail em até 24 h após publicação; inclui título, fonte (FINEP/CNPq/SEBRAE), prazo e link; banner "URGENTE" quando prazo < 7 dias | Should have | Equivalente ao US21 para o contexto de inovação; alto valor para empreendedores |
-| US41 | Como **empreendedor**, quero agendar sessão de mentoria com mentor disponível pela plataforma, para receber orientação sem troca de e-mails. | Lista de mentores filtráveis por área; calendário exibe horários livres; confirmação por e-mail a ambos; lembrete 24 h antes da sessão | Should have | Rede de mentores é componente central do Hub |
-| US42 | Como **empreendedor**, quero registrar pedido de proteção de propriedade intelectual via plataforma, para iniciar o processo junto ao NIT-UFCA sem ir presencialmente. | Formulário para patente, registro de software e marca; upload de até 5 arquivos (máx. 10 MB cada); status no painel; NIT-UFCA notificado | Could have | Depende de integração com o NIT-UFCA; alto valor mas pode aguardar versão seguinte |
-
----
-
-## 6.5 Noticiário e Oportunidades
+## 6.4 Noticiário e Oportunidades
 
 | ID | User Story | Critério (síntese) | MoSCoW | Justificativa |
 |---|---|---|---|---|
@@ -80,7 +68,7 @@
 
 ---
 
-## 6.6 Perfil e Autenticação
+## 6.5 Perfil e Autenticação
 
 | ID | User Story | Critério (síntese) | MoSCoW | Justificativa |
 |---|---|---|---|---|
@@ -455,78 +443,7 @@ E disponibiliza botão "Exportar lista de presença (CSV)" por trilha
 
 ---
 
-### 6.4 Hub de Inovação
-
-#### US38 — Cadastro de projeto na vitrine
-```
-DADO QUE o empreendedor está logado e acessa o Hub de Inovação
-QUANDO preenche nome "AgroSmart UFCA", descrição (450 caracteres), equipe (3 integrantes), estágio "MVP" e área "Tecnologia"
-E clica em "Enviar para aprovação"
-ENTÃO a candidatura vai para análise do secretário PRPI com status "Em análise"
-E o projeto é publicado na vitrine pública em até 48 horas após aprovação
-
-CENÁRIO DE ERRO: DADO QUE a descrição tem mais de 500 caracteres
-QUANDO o empreendedor tenta enviar
-ENTÃO o sistema exibe contador "502 / 500 caracteres" em vermelho e bloqueia o envio
-```
-
-#### US39 — Candidatura à incubação
-```
-DADO QUE o empreendedor acessa o formulário de candidatura à incubação
-QUANDO preenche as 3 etapas: (1) descrição da ideia e equipe, (2) Business Model Canvas, (3) declaração de autoria e vínculo UFCA
-E clica em "Enviar candidatura"
-ENTÃO a candidatura é submetida com status "Em análise" no painel do empreendedor
-E o secretário PRPI recebe e-mail com link para revisar em até 24 horas
-
-CENÁRIO ALTERNATIVO: DADO QUE o empreendedor quer salvar e continuar depois
-QUANDO clica em "Salvar rascunho" na Etapa 2
-ENTÃO o progresso é salvo e ao reabrir, as etapas 1 e 2 aparecem preenchidas
-
-CENÁRIO DE ERRO: DADO QUE a candidatura está incompleta (canvas com menos de 4 campos preenchidos)
-QUANDO o empreendedor tenta enviar na Etapa 3
-ENTÃO o sistema exibe "Seção Canvas incompleta. Volte à Etapa 2 e preencha pelo menos 4 dos 9 campos."
-```
-
-#### US40 — Notificação de edital compatível (Hub)
-```
-DADO QUE o empreendedor tem projeto cadastrado na área "Tecnologia Agrícola"
-QUANDO o secretário PRPI publica edital CNPq "Inovação no Agronegócio" com prazo em 15 dias
-ENTÃO o sistema envia e-mail ao empreendedor em até 24 horas com: título, fonte (CNPq), prazo e link
-
-CENÁRIO DE URGÊNCIA: DADO QUE o prazo do edital é em 5 dias
-QUANDO o sistema envia a notificação
-ENTÃO o assunto do e-mail inclui "URGENTE: prazo em 5 dias" com banner de destaque no corpo
-```
-
-#### US41 — Agendamento de mentoria
-```
-DADO QUE o empreendedor acessa a rede de mentores e filtra por "Finanças"
-QUANDO seleciona mentor "Prof. Carlos", escolhe data e horário disponível, descreve o tema (máx. 300 caracteres) e confirma
-ENTÃO o sistema registra a sessão
-E envia confirmação por e-mail a ambos com: data, horário, tema e link da plataforma
-E envia lembrete automático a ambos 24 horas antes da sessão
-
-CENÁRIO DE ERRO: DADO QUE o horário foi ocupado por outro empreendedor simultaneamente
-QUANDO o sistema tenta registrar
-ENTÃO exibe "Horário não disponível. Escolha outro horário no calendário do mentor."
-```
-
-#### US42 — Registro de propriedade intelectual
-```
-DADO QUE o empreendedor acessa a seção de Propriedade Intelectual no Hub
-QUANDO seleciona "Registro de Software", preenche nome e descrição e faz upload do código-fonte (arquivo .zip, 8 MB)
-E confirma o envio
-ENTÃO o pedido é registrado com status "Recebido pelo NIT-UFCA" visível no painel
-E o responsável NIT-UFCA recebe e-mail com dados do pedido e link para download do arquivo
-
-CENÁRIO DE ERRO: DADO QUE o arquivo enviado excede 10 MB
-QUANDO o empreendedor tenta enviar
-ENTÃO o sistema exibe "Arquivo excede o limite de 10 MB. Comprima o arquivo ou divida em partes."
-```
-
----
-
-### 6.5 Noticiário e Oportunidades
+### 6.4 Noticiário e Oportunidades
 
 #### US21 — Notificação de edital compatível
 ```
@@ -595,7 +512,7 @@ ENTÃO o modal exibe "Evento lotado. Entrar na lista de espera?" com opção de 
 
 ---
 
-### 6.6 Perfil e Autenticação
+### 6.5 Perfil e Autenticação
 
 #### US26 — Preferências de notificação
 ```

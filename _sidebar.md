@@ -11,7 +11,6 @@
 - [Assistente com IA](Modulo-Assistente)
 - [Gestão de Vínculos](Modulo-Gestao-Vinculos)
 - [Gestão de Eventos](Modulo-Gestao-Eventos)
-- [Hub de Inovação](Modulo-Hub-Inovacao)
 - [Noticiário](Modulo-Noticiario)
 
 **Pesquisa**

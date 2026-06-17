@@ -1,6 +1,6 @@
 # Modelagem do Processo (BPMN) e Rastreabilidade
 
-> Promessa 02 — Entregáveis 5 e 7 (revisado v1.5.0)
+> Promessa 02 — Entregáveis 5 e 7 (revisado v1.6.0)
 > Equipe 11 · Antônio Lô · Vinicius Ramon · Engenharia de Requisitos · 2026
 
 ---
@@ -253,122 +253,6 @@ flowchart TD
 
 ---
 
-### Processo 5: Candidatura à Incubação no Hub de Inovação
-
-**Atores:** Empreendedor · Sistema · Secretário PRPI
-
-```mermaid
-flowchart TD
-    classDef e fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-    classDef s fill:#fef9c3,stroke:#ca8a04,color:#713f12
-    classDef sec fill:#dcfce7,stroke:#16a34a,color:#14532d
-    classDef ev fill:#f8fafc,stroke:#475569,color:#0f172a
-    classDef gw fill:#fff7ed,stroke:#ea580c,color:#7c2d12
-
-    I1([Início]):::ev --> E1[Preenche Etapa 1\ndescrição da ideia e equipe]:::e
-    E1 --> G0{Salvar rascunho?}:::gw
-    G0 -- Sim --> S0[Rascunho salvo\ncom data]:::s --> E1
-    G0 -- Não --> E2[Preenche Etapa 2\nBusiness Model Canvas]:::e
-    E2 --> G1{Canvas com mín.\n4 dos 9 campos?}:::gw
-    G1 -- Não --> E2a[Completa campos\nnecessários]:::e --> G1
-    G1 -- Sim --> E3[Preenche Etapa 3\ndeclaração de autoria e vínculo UFCA]:::e
-    E3 --> G2{Formulário\ncompleto?}:::gw
-    G2 -- Não --> E4[Corrige seção\nincompleta indicada]:::e --> E3
-    G2 -- Sim --> S1[Status: Em análise]:::s
-    S1 --> Sec1[Recebe e-mail com\nlink para revisão]:::sec
-    Sec1 --> G3{Aprovar, Solicitar\nAjuste ou Rejeitar?}:::gw
-    G3 -- Solicitar Ajuste --> Sec2[Registra observação\nobrigatória]:::sec
-    Sec2 --> S2[Notifica empreendedor\ncom observação]:::s
-    S2 --> E5[Corrige e reenvia]:::e --> Sec1
-    G3 -- Aprovar --> Sec3[Avança para\netapa de pitch]:::sec
-    Sec3 --> S3[Notifica empreendedor]:::s --> F1([Fim — aprovado para pitch]):::ev
-    G3 -- Rejeitar --> Sec4[Registra justificativa\nobrigatória]:::sec
-    Sec4 --> S4[Notifica empreendedor\ncom justificativa]:::s --> F2([Fim — candidatura rejeitada]):::ev
-```
-
-**Referência textual (swimlane):**
-
-| Empreendedor | Sistema | Secretário PRPI |
-|---|---|---|
-| ○ Preenche Etapa 1: descrição da ideia e equipe | Valida preenchimento mínimo | — |
-| ◇ Deseja salvar rascunho? | — | — |
-| Sim → rascunho salvo | Confirma salvamento com data | — |
-| Preenche Etapa 2: Business Model Canvas | — | — |
-| ◇ Canvas com mín. 4 dos 9 campos? | — | — |
-| Não → completa campos necessários | — | — |
-| Preenche Etapa 3: declaração de autoria e vínculo UFCA | — | — |
-| ◇ Formulário completo? | — | — |
-| Não → corrige seção indicada | — | — |
-| Sim → status "Em análise" | Notifica secretário PRPI por e-mail | — |
-| Acompanha status no painel | — | — |
-| — | — | Revisa candidatura |
-| — | — | ◇ Aprovar, Solicitar Ajuste ou Rejeitar? |
-| — | — | Ajuste → observação obrigatória |
-| — | Notifica empreendedor com observação | — |
-| Corrige e reenvia | — | — |
-| — | — | Aprovar → avança para pitch |
-| — | Notifica empreendedor | — |
-| ● Fim — aprovado para pitch | — | — |
-| — | — | Rejeitar → justificativa obrigatória |
-| — | Notifica empreendedor com justificativa | — |
-| ● Fim — candidatura rejeitada | — | — |
-
----
-
-### Processo 6: Agendamento de Mentoria
-
-**Atores:** Empreendedor · Sistema · Mentor
-
-```mermaid
-flowchart TD
-    classDef e fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-    classDef s fill:#fef9c3,stroke:#ca8a04,color:#713f12
-    classDef m fill:#dcfce7,stroke:#16a34a,color:#14532d
-    classDef ev fill:#f8fafc,stroke:#475569,color:#0f172a
-    classDef gw fill:#fff7ed,stroke:#ea580c,color:#7c2d12
-
-    I1([Início]):::ev --> E1[Filtra mentores\npor área de expertise]:::e
-    E1 --> S1[Exibe mentores\ncom disponibilidade]:::s
-    S1 --> E2[Seleciona mentor\ne clica em Agendar sessão]:::e
-    E2 --> S2[Exibe calendário com\nhorários livres do mentor]:::s
-    S2 --> E3[Seleciona data e horário\nDescreve tema — máx. 300 caracteres]:::e
-    E3 --> G1{Horário ainda\ndisponível?}:::gw
-    G1 -- Não --> E4[Seleciona\nnovo horário]:::e --> G1
-    G1 -- Sim --> S3[Registra agendamento\nBloqueia horário no calendário]:::s
-    S3 --> S4[Envia confirmação por e-mail\na empreendedor e mentor]:::s
-    S4 --> M1[Recebe notificação\nde nova sessão agendada]:::m
-    S4 --> S5[Envia lembrete a ambos\n24 horas antes da sessão]:::s
-    S5 --> E5[Participa da sessão\nna data agendada]:::e
-    S5 --> M2[Participa da sessão]:::m
-    M2 --> M3[Acessa Registrar Ata\nno painel após a sessão]:::m
-    M3 --> M4[Preenche e salva\nata da mentoria]:::m
-    M4 --> S6[Salva ata no histórico\ndo projeto]:::s
-    S6 --> E6[Acessa ata\nno painel do projeto]:::e
-    E6 --> F1([Fim — sessão registrada com ata]):::ev
-```
-
-**Referência textual (swimlane):**
-
-| Empreendedor | Sistema | Mentor |
-|---|---|---|
-| ○ Filtra mentores por área de expertise | Exibe mentores com disponibilidade | — |
-| Seleciona mentor e clica em "Agendar sessão" | — | — |
-| — | Exibe calendário com horários livres | — |
-| Seleciona data e horário; descreve tema | — | — |
-| ◇ Horário ainda disponível? | — | — |
-| Não → seleciona novo horário | — | — |
-| — | Sim → registra agendamento; bloqueia horário | — |
-| — | Envia confirmação por e-mail a ambos | — |
-| — | — | Recebe notificação de nova sessão |
-| — | [24 h antes] Envia lembrete a ambos | — |
-| Participa da sessão | — | Participa da sessão |
-| — | — | Preenche e salva ata da mentoria |
-| — | Salva ata no histórico do projeto | — |
-| Acessa ata no painel do projeto | — | — |
-| ● Fim — sessão registrada com ata | — | — |
-
----
-
 ## Matriz de Rastreabilidade — Requisitos × Técnicas
 
 > Legenda: E1/E2/E3 = Entrevistas · SV = Survey · BM = Benchmarking · HTA = Modelo de Tarefas · SB = Storyboard · BP = BPMN
@@ -412,8 +296,3 @@ flowchart TD
 | US35 | Inscrição por tipo de participante | ✓ | | | ✓ | ✓ | ✓ | | ✓ |
 | US36 | Lista de espera + notificação de vaga | ✓ | | | ✓ | ✓ | | | ✓ |
 | US37 | Painel organizador em tempo real | | | | | ✓ | ✓ | | ✓ |
-| US38 | Cadastro de projeto na vitrine do Hub | | ✓ | | ✓ | ✓ | ✓ | | ✓ |
-| US39 | Candidatura à incubação online | | ✓ | | ✓ | ✓ | ✓ | | ✓ |
-| US40 | Notif. edital compatível (Hub) | | ✓ | | ✓ | ✓ | ✓ | ✓ | |
-| US41 | Agendamento de mentoria | | ✓ | | ✓ | ✓ | ✓ | | ✓ |
-| US42 | Registro de propriedade intelectual | | | | | ✓ | ✓ | | |

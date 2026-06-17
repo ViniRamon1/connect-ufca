@@ -1,5 +1,21 @@
 # Histórico de Versões
 
+## v1.6.0 — Redução de Escopo (Hub de Inovação removido)
+**Data:** 17/06/2026  
+**Autor:** Vinicius Ramon  
+**Tag:** `escopo-reduzido`
+
+### O que foi feito
+- Equipe reduzida de 4 para 2 integrantes (Antônio Lô · Vinicius Ramon) — Hub de Inovação excluído do produto
+- **User Stories:** US38–US42 removidas; total passa de 42 para **37 histórias**; seções 6.4 (Hub) excluída, 6.5 e 6.6 renumeradas para 6.4 e 6.5
+- **BPMN:** Processos 5 (Candidatura à Incubação) e 6 (Agendamento de Mentoria) removidos; produto fica com 4 processos
+- **Matriz de rastreabilidade:** US38–US42 removidas; passa a 37 requisitos × 8 técnicas
+- **Análise de entrevistas:** linha do Hub removida do benchmarking; seção de requisitos emergentes do Hub excluída
+- **Navegação (home e sidebar):** link para Módulo Hub de Inovação removido
+- **Módulos restantes:** Assistente com IA · Gestão de Projetos e Vínculos · Gestão de Eventos · Noticiário e Oportunidades
+
+---
+
 ## v1.5.0 — Promessa 02 Revisada
 **Data:** 15/06/2026  
 **Autor:** Vinicius Ramon  
@@ -9,15 +25,13 @@
 - Documento único da Promessa 02 consolidando todos os entregáveis (PDF + DOCX)
 - BPMN: modelagem inicial dos 3 processos (relatório de atividades, assistente com IA, inscrição e certificação em evento)
 - User Stories: partindo de 15 histórias iniciais, expandidas para **42 histórias** cobrindo todos os módulos
-- Hub de Inovação coberto do zero: US38 (vitrine), US39 (incubação), US40 (edital Hub), US41 (mentoria), US42 (propriedade intelectual)
-- Módulos existentes completados: tutorial do assistente (US28), horas via assistente (US29), prazo de relatório (US30), dashboards do bolsista e do orientador (US31, US32), comentário em kanban (US33), trilhas de evento (US34), tipo de participante (US35), lista de espera (US36), painel do organizador (US37)
+- Módulos completados: tutorial do assistente (US28), horas via assistente (US29), prazo de relatório (US30), dashboards do bolsista e do orientador (US31, US32), comentário em kanban (US33), trilhas de evento (US34), tipo de participante (US35), lista de espera (US36), painel do organizador (US37); Hub de Inovação (US38–US42, posteriormente removido em v1.6.0)
 - Critérios de aceitação reescritos em **Gherkin estrito** para todas as 42 histórias, com dados concretos (tempos em segundos, caracteres mínimos, percentuais)
 - Cenários alternativos e de erro modelados para cada história
 - Classificação **MoSCoW com justificativa** adicionada (Must have: 22 · Should have: 16 · Could have: 4)
-- BPMN expandido com 3 novos processos: Criação e Publicação de Evento, Candidatura à Incubação, Agendamento de Mentoria
+- BPMN expandido com 3 novos processos: Criação e Publicação de Evento, Candidatura à Incubação, Agendamento de Mentoria (últimos dois removidos em v1.6.0)
 - Processos 1–3 revisados: caminhos de erro e saídas definidas em todos os fluxos
 - Matriz de rastreabilidade atualizada: 42 requisitos × 8 técnicas
-- Benchmarking expandido com Hub de Inovação (Product Hunt · F6S)
 - Seção de requisitos emergentes reestruturada por módulo (16 requisitos com referência às user stories)
 - Wiki atualizada: links quebrados corrigidos, histórico de versões e seção de atualização na home
 
