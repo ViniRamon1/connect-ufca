@@ -1,5 +1,20 @@
 # Histórico de Versões
 
+## v1.9.0 — Reorganização da Wiki · US38–US40 · Rastreabilidade Completa
+**Data:** 18/06/2026  
+**Autores:** Vinicius Ramon · Antônio Lô  
+**Tag:** `wiki-reorganizacao-us40`
+
+### O que foi feito
+- **Reorganização de arquivos:** todos os arquivos da raiz movidos para pastas `projeto/`, `modulos/` e `pesquisa/` com nomes limpos (sem acentos ou caracteres especiais)
+- **Sidebar e home atualizados:** todos os links corrigidos com os novos caminhos de pasta
+- **US38–US40 criadas:** canal de mensagens orientador–bolsista (US38), validação de horas antes do envio (US39), prorrogação de relatório expirado (US40) — com Gherkin completo e matriz atualizada
+- **Rastreabilidade corrigida:** atores das US alinhados às personas corretas em todos os artefatos; periodicidade mensal corrigida no E3; padrões E2 do informe UFCA atualizados
+- **HTA e Storytelling:** visual atualizado com árvores ASCII, storyboard em cards e tabela de rastreabilidade HTA × personas
+- **Personas:** revisão de linguagem em todos os CHATYs; 6 fichas completas com US corrigidas
+
+---
+
 ## v1.8.0 — Personas PATHY 4.1 + CHATY 2.0
 **Data:** 17/06/2026  
 **Autores:** Vinicius Ramon · Antônio Lô  

@@ -2,29 +2,29 @@
 
 **Projeto**
 - [Home](home)
-- [Visão Geral](Visao-Geral)
-- [Contexto Institucional](Contexto-Institucional)
-- [Arquitetura](Arquitetura)
-- [Roles e Permissões](Roles-e-Permissoes)
+- [Visão Geral](projeto/visao-geral)
+- [Contexto Institucional](projeto/contexto-institucional)
+- [Arquitetura](projeto/arquitetura)
+- [Roles e Permissões](projeto/roles-permissoes)
 
 **Módulos**
-- [Assistente com IA](Modulo-Assistente)
-- [Gestão de Vínculos](Modulo-Gestao-Vinculos)
-- [Gestão de Eventos](Modulo-Gestao-Eventos)
-- [Noticiário](Modulo-Noticiario)
+- [Assistente com IA](modulos/assistente)
+- [Gestão de Vínculos](modulos/gestao-vinculos)
+- [Gestão de Eventos](modulos/gestao-eventos)
+- [Noticiário](modulos/noticiario)
 
 **Pesquisa**
-- [Stakeholders](Stakeholders)
-- [Perfis de Usuário](Perfis-de-Usuario)
-- [Benchmarking](Benchmarking)
-- [Roteiros de Entrevista](Roteiros-de-Entrevista)
+- [Stakeholders](pesquisa/stakeholders)
+- [Perfis de Usuário](pesquisa/perfis-usuario)
+- [Benchmarking](pesquisa/benchmarking)
+- [Roteiros de Entrevista](pesquisa/roteiros-entrevista)
 - [Análise das Entrevistas](pesquisa/analise-entrevistas)
 - [HTA e Storytelling](pesquisa/hta-storytelling)
+- [Personas](pesquisa/personas-empatia)
 - [User Stories](pesquisa/user-stories)
 - [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
-- [Personas](pesquisa/personas-empatia)
 
 **Processo**
-- [Roadmap](Roadmap)
+- [Roadmap](projeto/roadmap)
 - [Changelog](Changelog)
-- [Declaração de IA](Declaracao-IA)
+- [Declaração de IA](projeto/declaracao-ia)
