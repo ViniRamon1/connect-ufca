@@ -14,7 +14,7 @@
 | **Integrantes** | Antônio Lô · Vinicius Ramon |
 | **Disciplina** | Engenharia de Requisitos / IHC — 2026 |
 | **Entrega final** | 22/06/2026 às 16h50 |
-| **Versão atual** | v1.7.0 |
+| **Versão atual** | v1.8.0 |
 
 ---
 
@@ -41,6 +41,7 @@
 - [HTA e Storytelling](pesquisa/hta-storytelling)
 - [User Stories](pesquisa/user-stories)
 - [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
+- [Personas](pesquisa/personas-empatia)
 
 ### Processo
 - [Roadmap do TPI](Roadmap)
@@ -70,7 +71,8 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 
 | Versão | Data | Autor | Descrição |
 |---|---|---|---|
-| v1.7.0 | 17/06/2026 | Vinicius Ramon | Entrevista 4 (Professor Orientador); matriz 37×9; padrões e personas atualizados |
+| v1.8.0 | 17/06/2026 | Vinicius Ramon · Antônio Lô | Personas e PATHY 4.1 + CHATY 2.0 — 6 personas com personagens de Naruto |
+| v1.7.0 | 17/06/2026 | Vinicius Ramon · Antônio Lô | Entrevista 4 (Professor Orientador); matriz 37×9; padrões e personas atualizados |
 | v1.6.0 | 17/06/2026 | Vinicius Ramon | Redução de escopo: Hub de Inovação removido; 37 histórias; 4 processos BPMN |
 | v1.5.0 | 15/06/2026 | Vinicius Ramon | User Stories expandidas para 42 histórias; 6 processos BPMN; Gherkin completo |
 | v1.4.0 | 15/06/2026 | Vinicius Ramon | Promessa 02: BPMN, 27 User Stories, matriz de rastreabilidade |
@@ -82,6 +84,10 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 > Ver histórico completo em [Changelog](Changelog)
 
 ---
+
+## O que foi atualizado na v1.8.0
+
+Personas e PATHY 4.1 + CHATY 2.0 criados em `pesquisa/personas-empatia.md`. Modelo PATHY 4.1 (Ferreira et al.) aplicado às 4 entrevistas com formato de texto corrido (Q1/C1/E1/P1/S1), seguindo o template do experimento. CHATY 2.0 adicionado para todas as 6 personas, cobrindo perfil, interação com chatbot, expectativas de resposta, comportamento emocional e design da conversa. Duas novas personas por papel no sistema: Shizune (Secretária de Atendimento — US05/06/26–28) e Tenten (Organizadora de Eventos — US16–19/34–37). Personagens de Naruto usados como identidade das personas: Naruto Uzumaki (calouro), Sakura Haruno (bolsista), Iruka Umino (servidor PROCULT), Kakashi Hatake (orientador extensão). Mapa de empatia comparativo atualizado para 6 personas.
 
 ## O que foi atualizado na v1.7.0
 

@@ -1,8 +1,24 @@
 # Histórico de Versões
 
+## v1.8.0 — Personas PATHY 4.1 + CHATY 2.0
+**Data:** 17/06/2026  
+**Autores:** Vinicius Ramon · Antônio Lô  
+**Tag:** `personas-pathy-chaty`
+
+### O que foi feito
+- **Arquivo criado:** `pesquisa/personas-empatia.md` — entregável da Promessa 03 Etapa 1
+- **PATHY 4.1 (Ferreira et al.):** modelo aplicado às 4 entrevistas no formato de texto corrido com seções QUEM · CONTEXTO · EXPERIÊNCIAS PRÉVIAS/PREFERÊNCIAS · PROBLEMAS/NECESSIDADES/DESEJOS · SOLUÇÕES EXISTENTES (Q1–Q4, C1, E1–E7, P1–P2, S1–S3)
+- **CHATY 2.0:** adicionado para todas as 6 personas — cobre Sobre a Persona, Perfil e Contexto, Soluções e Oportunidades, Interação com o Chatbot, Expectativas de Respostas, Comportamento Emocional e Design da Conversa
+- **2 novas personas por papel no sistema:** Shizune (Secretária de Atendimento — US05, US06, US26–US28) e Tenten (Organizadora de Eventos — US16–US19, US34–US37)
+- **Identidade das personas:** personagens de Naruto — Naruto Uzumaki (calouro E1), Sakura Haruno (bolsista E2), Iruka Umino (servidor PROCULT E3), Kakashi Hatake (orientador extensão E4), Shizune (secretária), Tenten (org. eventos)
+- **Mapa de empatia comparativo:** atualizado para 6 personas em duas tabelas (entrevistadas + por papel)
+- **Navegação:** link `pesquisa/personas-empatia` adicionado em `home.md` e `_sidebar.md`
+
+---
+
 ## v1.7.0 — Entrevista 4 (Professor Orientador Acadêmico)
 **Data:** 17/06/2026  
-**Autor:** Vinicius Ramon  
+**Autores:** Vinicius Ramon · Antônio Lô
 **Tag:** `entrevista-4`
 
 ### O que foi feito

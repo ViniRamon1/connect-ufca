@@ -22,6 +22,7 @@
 - [HTA e Storytelling](pesquisa/hta-storytelling)
 - [User Stories](pesquisa/user-stories)
 - [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
+- [Personas](pesquisa/personas-empatia)
 
 **Processo**
 - [Roadmap](Roadmap)

@@ -1,7 +1,10 @@
 # HTA — Modelo Hierárquico de Tarefas e Storytelling
 
-> Promessa 02 — Entregável 2  
+> Promessa 02 — Entregável 2 (atualizado v1.8.0 — 4 entrevistas)  
 > Equipe 11 · Antônio Lô · Vinicius Ramon · Engenharia de Requisitos · 2026
+
+> **Personas com base em entrevista:** Naruto Uzumaki (E1), Sakura Haruno (E2), Iruka Umino (E3), Kakashi Hatake (E4)  
+> **Personas por papel no sistema (sem entrevista):** Shizune (Secretária de Atendimento), Tenten (Organizadora de Eventos)
 
 ---
 
@@ -9,27 +12,27 @@
 
 ### Narrativa
 
-A história representa dois perfis centrais — **João** (bolsista de pesquisa) e o **Professor Carlos** (orientador) — ilustrando a jornada do estado atual de dificuldades até o estado futuro com o UFCA Connect.
+A história representa dois perfis centrais — **Sakura Haruno** (bolsista de pesquisa, E2) e **Kakashi Hatake** (professor orientador de extensão, E4) — ilustrando a jornada do estado atual de dificuldades até o estado futuro com o UFCA Connect.
 
-João está sobrecarregado com assinaturas, e-mails e prazos dispersos. Ao tentar resolver uma pendência com o Professor Carlos nos corredores da UFCA, recebe a resposta padrão: *"Mande por e-mail"*. O professor, rodeado por quatro orientandos, não consegue rastrear quem enviou, qual tarefa está travada ou qual prazo está vencendo.
+Sakura está sobrecarregada com assinaturas, e-mails e prazos dispersos. Ao tentar resolver uma pendência com Kakashi nos corredores da UFCA, recebe a resposta padrão: *"Mande por e-mail"*. O professor, responsável por mais de 20 voluntários de extensão em 3 projetos simultâneos, não consegue rastrear quem enviou, qual tarefa está travada ou qual prazo está vencendo.
 
-A comunicação informal via WhatsApp — mensagens sobre e-mail da PRPI mudado, anexos não visualizados e revisões sem resposta — reforça o caos identificado nas entrevistas.
+A comunicação informal via WhatsApp — mensagens sobre e-mail da PRPI mudado, anexos não visualizados e revisões sem resposta — reforça o caos identificado nas 4 entrevistas.
 
-A virada ocorre com o UFCA Connect. João registra atividades pelo celular na biblioteca. O professor cria tarefas por comando ao assistente. O kanban é atualizado automaticamente. No final: zero pendências.
+A virada ocorre com o UFCA Connect. Sakura registra atividades pelo celular na biblioteca. Kakashi cria tarefas por comando ao assistente. O kanban é atualizado automaticamente. No final: zero pendências.
 
 ### Descrição dos Quadros
 
 | Quadro | Título | Descrição |
 |---|---|---|
-| 1 | O Labirinto Burocrático | João rodeado de planilhas, assinaturas e prazos. Evidencia múltiplas ferramentas sem integração (E2) |
-| 2 | A Busca pelo Professor | João intercepta o Professor Carlos no corredor para assinatura do relatório PRPI. Resposta: "Mande por e-mail" |
-| 3 | O Professor e seus 4 Orientandos | Sem visibilidade: quem enviou? Prazos PRPI? Revisão travada? Valida a dor da Entrevista E3 |
-| 4 | A Comunicação era um Caos | Troca de mensagens no WhatsApp sem rastreamento — padrão recorrente nas 3 entrevistas |
+| 1 | O Labirinto Burocrático | Sakura rodeada de planilhas, assinaturas e prazos. Evidencia múltiplas ferramentas sem integração (E2) |
+| 2 | A Busca pelo Professor | Sakura intercepta Kakashi no corredor para assinatura do relatório PRPI. Resposta: "Mande por e-mail" |
+| 3 | Kakashi e seus 20+ Orientandos | Sem visibilidade: quem enviou? Prazos PRPI? Revisão travada? Valida a dor da Entrevista E4 |
+| 4 | A Comunicação era um Caos | Troca de mensagens no WhatsApp sem rastreamento — padrão recorrente nas 4 entrevistas |
 | 5 | O Futuro Chegou: UFCA Connect | Ponto de virada da narrativa: descoberta do sistema |
-| 6 | A Segunda-Feira Sem Estresse | Professor usa o assistente: "Cria uma tarefa de Revisão Bibliográfica para o João com prazo sexta." Sistema executa |
-| 7 | Na Biblioteca UFCA | João registra atividades pelo celular diretamente no sistema |
+| 6 | A Segunda-Feira Sem Estresse | Kakashi usa o assistente: "Cria uma tarefa de Revisão Bibliográfica para a Sakura com prazo sexta." Sistema executa |
+| 7 | Na Biblioteca UFCA | Sakura registra atividades pelo celular diretamente no sistema |
 | 8 | Kanban Atualizado | Card "Análise de Dados" movendo para "Concluído". Sem Excel |
-| 9 | O Controle Absoluto | Professor consulta pendências. Resposta: 0. "Sem estresse, sem papelada, sem e-mails perdidos." |
+| 9 | O Controle Absoluto | Kakashi consulta pendências. Resposta: 0. "Sem estresse, sem papelada, sem e-mails perdidos." |
 
 ---
 
@@ -81,14 +84,14 @@ A virada ocorre com o UFCA Connect. João registra atividades pelo celular na bi
 
 ---
 
-## HTA 2 — Assistente com IA e Hub de Inovação
+## HTA 2 — Assistente com IA e Noticiário
 
 ### Assistente com IA
 
 **Objetivo raiz:** Responder dúvidas e executar ações via linguagem natural  
 **Plano 0:** Capturar Entrada (1) > Processar (2) > Agir (3)
 
-**1. Capturar entrada (voz ou texto)** — Plano: 1.1 ou 1.2
+**1. Capturar entrada** — Plano: 1.1 ou 1.2
 - 1.1  Usuário digita dúvida ou comando em linguagem natural
 - 1.2  (alternativa) Entrada por voz com transcrição automática
 
@@ -100,23 +103,19 @@ A virada ocorre com o UFCA Connect. João registra atividades pelo celular na bi
 - 3.1  Quando implica ação (criar tarefa, mover card, registrar horas): executa via API interna
 - 3.2  Quando não resolve: escala para secretário do setor com resumo automático do atendimento
 
-### Hub de Inovação
+### Noticiário e Oportunidades
 
-**Objetivo raiz:** Promover ecossistema via vitrines, incubação e mentorias  
-**Plano 0:** Itens 1, 2, 3 e 4 executados paralelamente conforme demanda
+**Objetivo raiz:** Descobrir editais e eventos institucionais relevantes sem busca manual  
+**Plano 0:** Configurar (1) > Receber (2) > Agir (3)
 
-**1. Vitrine de Startups** — Plano: 1.1 > 1.2
-- 1.1  Acessa catálogo público de projetos e startups da UFCA
-- 1.2  Filtra por área, estágio de maturidade ou status
+**1. Configurar preferências** — Plano: 1.1 > 1.2
+- 1.1  Selecionar categorias de interesse (pesquisa, extensão, eventos, bolsas)
+- 1.2  Ativar alertas por e-mail para prazos críticos (≤ 7 dias)
 
-**2. Programa de Incubação** — Plano: 2.1 > 2.2
-- 2.1  Submete candidatura com formulário e canvas de negócio
-- 2.2  Sistema encaminha para banca avaliadora e registra resultado
+**2. Consumir o feed** — Plano: 2.1 / 2.2
+- 2.1  Acessar feed unificado de editais e notícias filtrado por perfil e vínculo ativo
+- 2.2  Aplicar filtros adicionais por categoria, pró-reitoria ou intervalo de prazo
 
-**3. Radar de Editais** — Plano: 3.1 > 3.2
-- 3.1  Sistema agrega editais (FINEP, SEBRAE, CNPq, FUNCAP) por área
-- 3.2  Notificação automática quando edital compatível com o perfil é publicado
-
-**4. Rede de Mentores** — Plano: 4.1 > 4.2
-- 4.1  Consulta perfis de mentores com expertise e disponibilidade
-- 4.2  Agenda sessão pelo sistema — ata registrada ao final
+**3. Agir a partir do feed** — Plano: 3.1 / 3.2
+- 3.1  Inscrever-se em evento pelo card do feed sem sair da tela (US25)
+- 3.2  Orientador recebe alerta segmentado de editais de pesquisa e extensão separados do informe geral (E4)

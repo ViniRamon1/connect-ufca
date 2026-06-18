@@ -37,6 +37,9 @@
 | US31 | Como **bolsista**, quero visualizar meu dashboard com horas registradas, tarefas abertas e próximos prazos, para ter visão consolidada na primeira tela após o login. | Carrega em até 2 s; exibe: horas do mês vs. meta, 3 tarefas mais urgentes, data do próximo relatório e status do último relatório | Must have | Primeira tela pós-login; orienta toda a sessão do bolsista |
 | US32 | Como **orientador**, quero visualizar dashboard com todos os orientandos, status de vínculo e alertas de atraso, para acompanhar sem cobranças manuais. | Lista de orientandos com indicador visual (verde/amarelo/vermelho); clique expande: último lançamento, horas do mês, tarefas abertas | Must have | Substitui cobranças via WhatsApp; dor central de E3 |
 | US33 | Como **bolsista**, quero comentar em cards do kanban para registrar atualizações de progresso sem alterar o status da tarefa. | Campo de comentário em cada card; salvo com data, hora e autor; histórico em ordem cronológica | Should have | Comunicação assíncrona sem e-mail externo; não é bloqueador do MVP |
+| US38 | Como **bolsista**, quero enviar mensagens ao orientador dentro do sistema, para ter comunicação formal com histórico rastreável sem depender do WhatsApp. | Mensagem registrada com timestamp e remetente; orientador notificado por e-mail em até 5 min; histórico completo preservado | Should have | Canal formal pedido explicitamente por E2; WhatsApp sem histórico foi padrão recorrente nas 4 entrevistas |
+| US39 | Como **bolsista**, quero que o sistema me avise quando o campo de horas não foi preenchido antes de enviar o relatório, para não ter o relatório devolvido por erro de preenchimento. | Envio bloqueado se campo de horas = 0 ou vazio; campo destacado com mensagem "Preencha o total de horas antes de enviar" | Must have | Dor central de E4; listado como requisito de alta prioridade em analise-entrevistas; elimina causa de relatórios devolvidos por omissão |
+| US40 | Como **orientador**, quero acionar a solicitação de correção de relatório expirado diretamente pelo sistema, para não precisar contatar a ProEx manualmente. | Botão "Solicitar prorrogação" em relatórios com prazo expirado; sistema gera protocolo e notifica a ProEx; orientador recebe número de protocolo | Could have | Workaround atual é e-mail manual à ProEx; dor específica de E4; raro mas de alto impacto quando ocorre |
 
 ---
 
@@ -48,11 +51,11 @@
 | US17 | Como **participante**, quero baixar meu certificado em PDF com QR Code de validação, para usá-lo em currículo. | QR Code incorporado redireciona para página de verificação pública da UFCA; URL ativa por no mínimo 5 anos | Must have | Validade institucional do certificado; E1 |
 | US18 | Como **organizador**, quero controle automático de vagas e lista de espera, para não usar Google Forms. | Lista de espera ativada ao atingir capacidade; posição na fila exibida; notificação em até 30 min quando vaga abrir | Must have | Processo crítico de inscrição; E1, BM |
 | US19 | Como **organizador**, quero realizar check-in por QR Code, para substituir controle em papel. | QR lido em até 2 s; presença registrada em tempo real; funciona offline com sincronização automática | Must have | Operação no dia do evento; E1, HTA, BM |
-| US20 | Como **organizador**, quero acompanhar o check-in em tempo real por trilha, para saber a lotação de cada sessão. | Atualização automática a cada 30 s; exibe confirmados/inscritos por trilha; contador geral visível | Should have | Gestão operacional; não bloqueia a operação do evento |
+| US20 | Como **organizador**, quero ver o contador de check-ins confirmados por trilha durante o evento, para controlar a entrada de participantes enquanto o evento acontece. | Contador de confirmados/inscritos por trilha atualizado a cada 30 s; contador geral visível; sem alertas de gestão | Should have | Visão operacional de check-in durante a entrada; não bloqueia a operação básica do evento |
 | US34 | Como **organizador**, quero criar um evento com múltiplas trilhas simultâneas, para gerir semanas acadêmicas sem planilha externa. | Formulário permite N trilhas; cada trilha tem: nome, capacidade, horário e sala próprios; inscrição por trilha funciona independentemente | Should have | Semanas acadêmicas têm trilhas; evento simples (palestra) funciona sem isso |
 | US35 | Como **participante**, quero me inscrever com tipo específico (ouvinte, apresentador ou voluntário), para que o certificado reflita minha função correta no evento. | 3 tipos disponíveis; tipo registrado vinculado à presença; certificado inclui função no texto; apresentador tem campo extra para título da apresentação | Must have | Tipo de participação impacta o texto do certificado; certificado é entregável central |
 | US36 | Como **participante**, quero entrar na lista de espera quando o evento estiver lotado e ser notificado automaticamente quando uma vaga abrir, para não monitorar manualmente. | E-mail em até 30 minutos após liberação de vaga; link para confirmar com prazo de 48 horas; posição na fila exibida no painel | Must have | Caso comum em eventos populares; já modelado no BPMN de inscrição |
-| US37 | Como **organizador**, quero painel em tempo real com taxa de presença por trilha, total geral e lista de confirmados, para tomar decisões no dia. | Atualização a cada 30 s; alerta visual se presença < 50% após 30 min do início da sessão; lista exportável em CSV | Should have | Gestão do dia; expande US20 com alertas e exportação |
+| US37 | Como **organizador**, quero painel estratégico com taxa de presença por trilha, alertas de baixa adesão e lista exportável, para tomar decisões de realocação no dia do evento. | Atualização a cada 30 s; alerta visual (amarelo) se presença < 50% após 30 min do início; lista exportável em CSV por trilha | Should have | Gestão gerencial do evento — complementa US20 adicionando alertas de decisão e exportação |
 
 ---
 
@@ -332,6 +335,48 @@ E aparece no histórico do card em ordem cronológica (mais recente no topo)
 CENÁRIO DE ERRO: DADO QUE o campo de comentário está vazio
 QUANDO o bolsista clica em "Comentar"
 ENTÃO o sistema exibe "Digite um comentário antes de enviar." e não salva
+```
+
+#### US38 — Canal de comunicação orientador–bolsista
+```
+DADO QUE o bolsista está logado com vínculo ativo
+QUANDO envia a mensagem "Finalizei a revisão do relatório — posso enviar?" ao orientador
+ENTÃO a mensagem é registrada com: texto, data, hora e remetente
+E o orientador recebe e-mail em até 5 minutos com o texto da mensagem e link para responder no sistema
+
+CENÁRIO ALTERNATIVO: DADO QUE o orientador responde no sistema
+QUANDO o bolsista acessa o histórico de conversa
+ENTÃO exibe todas as mensagens em ordem cronológica com identificação do remetente
+
+CENÁRIO DE ERRO: DADO QUE o vínculo do bolsista está encerrado
+QUANDO tenta enviar mensagem
+ENTÃO o sistema exibe "O envio de mensagens está disponível somente durante a vigência do vínculo."
+```
+
+#### US39 — Validação de horas antes do envio do relatório
+```
+DADO QUE o bolsista abre o formulário de envio do relatório mensal
+QUANDO tenta enviar com o campo de horas não preenchido (vazio)
+ENTÃO o sistema bloqueia o envio, destaca o campo em vermelho e exibe "Preencha o total de horas antes de enviar."
+
+CENÁRIO ALTERNATIVO: DADO QUE o bolsista preenche o campo de horas com 0 (zero)
+QUANDO tenta enviar
+ENTÃO o sistema exibe "O total de horas não pode ser zero. Verifique os lançamentos do período."
+
+CENÁRIO DE SUCESSO: DADO QUE o campo de horas está preenchido com valor maior que zero
+QUANDO o bolsista clica em enviar
+ENTÃO o sistema prossegue com o envio para aprovação do orientador normalmente
+```
+
+#### US40 — Solicitação de prorrogação de relatório expirado
+```
+DADO QUE o orientador acessa o perfil do orientando e localiza relatório com prazo expirado
+QUANDO clica em "Solicitar prorrogação" e confirma a ação
+ENTÃO o sistema gera protocolo de prorrogação, notifica a ProEx por e-mail e exibe: "Protocolo #[número] enviado à ProEx. Aguardando resposta em até 5 dias úteis."
+
+CENÁRIO DE ERRO: DADO QUE já existe solicitação de prorrogação aberta para o mesmo relatório
+QUANDO o orientador tenta solicitar novamente
+ENTÃO o sistema exibe "Já existe uma solicitação aberta. Protocolo: #[número]." e bloqueia nova solicitação
 ```
 
 ---

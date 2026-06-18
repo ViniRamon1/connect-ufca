@@ -1,6 +1,6 @@
 # Modelagem do Processo (BPMN) e Rastreabilidade
 
-> Promessa 02 — Entregáveis 5 e 7 (revisado v1.6.0)
+> Promessa 02 — Entregáveis 5 e 7 (atualizado v1.7.0 — 4 entrevistas)
 > Equipe 11 · Antônio Lô · Vinicius Ramon · Engenharia de Requisitos · 2026
 
 ---
@@ -259,7 +259,7 @@ flowchart TD
 
 | ID | Descrição | E1 | E2 | E3 | E4 | SV | BM | HTA | SB | BP |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| US01 | Assistente resp. dúvidas institucionais | ✓ | | ✓ | ✓ | ✓ | ✓ | ✓ | | ✓ |
+| US01 | Assistente resp. dúvidas institucionais | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | | ✓ |
 | US02 | Assistente cria tasks por comando | | ✓ | | ✓ | ✓ | ✓ | ✓ | ✓ | |
 | US03 | Assistente move cards por comando | | ✓ | | | ✓ | ✓ | ✓ | ✓ | |
 | US04 | Assistente lista pendências de bolsistas | | | ✓ | ✓ | ✓ | | ✓ | ✓ | |
@@ -282,7 +282,7 @@ flowchart TD
 | US21 | Notif. edital compatível | ✓ | ✓ | | ✓ | ✓ | ✓ | | ✓ | ✓ |
 | US22 | Filtrar feed por categoria | ✓ | | | ✓ | ✓ | ✓ | | | |
 | US23 | Orientação passo a passo para calouro | ✓ | | | | ✓ | | ✓ | ✓ | |
-| US24 | Publicação de editais no feed | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓ |
+| US24 | Publicação de editais no feed | | | ✓ | ✓ | ✓ | ✓ | | | ✓ |
 | US25 | Inscrição em evento pelo card do feed | | | | | | ✓ | | | |
 | US26 | Preferências de notificação | | | | | ✓ | ✓ | | | |
 | US27 | Perfil pré-preenchido via SIGAA | ✓ | | | | | ✓ | | | |
@@ -290,9 +290,12 @@ flowchart TD
 | US29 | Registrar horas via assistente | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | US30 | Alerta de prazo de relatório (3 dias) | | ✓ | ✓ | ✓ | ✓ | | ✓ | ✓ | ✓ |
 | US31 | Dashboard do bolsista | | ✓ | | | ✓ | ✓ | ✓ | ✓ | |
-| US32 | Dashboard do orientador | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | |
+| US32 | Dashboard do orientador | | | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | |
 | US33 | Comentar em card do kanban | | ✓ | ✓ | | | ✓ | ✓ | | |
 | US34 | Criar evento com múltiplas trilhas | ✓ | | | | ✓ | ✓ | ✓ | | ✓ |
 | US35 | Inscrição por tipo de participante | ✓ | | | | ✓ | ✓ | ✓ | | ✓ |
 | US36 | Lista de espera + notificação de vaga | ✓ | | | | ✓ | ✓ | | | ✓ |
 | US37 | Painel organizador em tempo real | | | | | | ✓ | ✓ | | ✓ |
+| US38 | Canal de mensagens orientador–bolsista | | ✓ | | ✓ | ✓ | | | ✓ | |
+| US39 | Validação de horas antes do envio do relatório | | ✓ | | ✓ | ✓ | | ✓ | | ✓ |
+| US40 | Solicitação de prorrogação de relatório expirado | | | | ✓ | | | | | |

@@ -56,14 +56,14 @@
 ### E3 — Servidor PROCULT (Gestor de Bolsistas)
 
 **Pontos de dor:**
-- Sem sistema centralizado para relatórios semanais, histórico e relatório final
+- Sem sistema centralizado para relatórios mensais, histórico e relatório final
 - Dependência de cobranças manuais pelo WhatsApp para evitar atrasos
 - Impossibilidade de reconstruir histórico quando relatório final diverge do semestre
 - Checagens manuais de matrícula ativa e pendências no SIGAA
 
 **Necessidades:**
 - Histórico de atividades com alerta automático de atraso
-- Geração automática do relatório final a partir dos semanais aprovados
+- Geração automática do relatório final a partir dos mensais aprovados
 - Dashboard centralizado com status de cada bolsista
 
 > *"Se o sistema me avisasse automaticamente quando um bolsista não entregou o relatório semanal, eu já conseguiria agir antes de virar um problema maior."*
@@ -109,7 +109,7 @@
 | Ausência de histórico organizado de atividades | — | Sim | Sim | Sim | Alto |
 | Processos burocráticos sem orientação passo a passo | Sim | — | — | — | Médio |
 | Pendências institucionais não registradas gerando bloqueios | — | Sim | Sim | Sim | Alto |
-| Sobrecarga do canal de notificação institucional (informe UFCA) | — | Sim | — | Sim | Alto |
+| Sobrecarga do canal de notificação institucional (informe UFCA) | — | — | — | Sim | Alto |
 
 ---
 
