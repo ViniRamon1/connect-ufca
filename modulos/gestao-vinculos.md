@@ -40,7 +40,7 @@ Cada projeto tem um board Kanban próprio.
 
 **Criação de tarefas:**
 - Pelo orientador: interface gráfica ou comando ao assistente
-- Pelo assistente: "Cria uma tarefa de revisão bibliográfica para o João com prazo sexta"
+- Pelo assistente: "Cria uma tarefa de revisão bibliográfica para a Sakura com prazo sexta"
 
 **Campos de uma tarefa:**
 | Campo | Descrição |

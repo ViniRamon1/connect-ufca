@@ -27,8 +27,7 @@ Admin Geral
     ├── Estudante
     │       ├── Bolsista
     │       ├── Estagiário
-    │       ├── Extensionista
-    │       └── Empreendedor
+    │       └── Extensionista
     │
     └── Estudante de Pós-Graduação
 ```
@@ -117,7 +116,6 @@ Todo estudante matriculado na UFCA.
 - ✅ Agenda de eventos
 - ✅ Central de oportunidades
 - ❌ Módulo de vínculos (sem vínculo ativo)
-- ❌ Hub de inovação (sem projeto cadastrado)
 
 ---
 
@@ -138,36 +136,19 @@ Estudante com vínculo ativo em bolsa, estágio ou extensão.
 
 ---
 
-### Empreendedor / Integrante de Startup
-Estudante com projeto cadastrado no Hub de Inovação.
-
-**Responsabilidades:**
-- Gerenciar roadmap e milestones do projeto
-- Agendar mentorias e registrar atas
-- Monitorar editais de fomento
-
-**Acesso:**
-- ✅ Hub de inovação — seu projeto
-- ✅ Rede de mentores (agendamento)
-- ✅ Radar de editais
-- ❌ Projetos de outras equipes (visão privada)
-
----
-
 ## Matriz de Permissões Resumida
 
-| Funcionalidade | Admin | Secretário | Orientador | Organizador | Estudante | Bolsista | Empreendedor |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Assistente (usar) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Base de conhecimento (editar) | ✅ | ✅* | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Kanban (criar tarefas) | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅* |
-| Kanban (atualizar status) | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| Relatório (enviar) | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ |
-| Relatório (aprovar) | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Evento (criar) | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Evento (inscrever-se) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Publicar no feed | ✅ | ✅* | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Dashboard agregado | ✅ | ✅* | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Hub de inovação (gerenciar projeto) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Funcionalidade | Admin | Secretário | Orientador | Organizador | Estudante | Bolsista |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Assistente (usar) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Base de conhecimento (editar) | ✅ | ✅* | ❌ | ❌ | ❌ | ❌ |
+| Kanban (criar tarefas) | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Kanban (atualizar status) | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
+| Relatório (enviar) | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Relatório (aprovar) | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Evento (criar) | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
+| Evento (inscrever-se) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Publicar no feed | ✅ | ✅* | ❌ | ❌ | ❌ | ❌ |
+| Dashboard agregado | ✅ | ✅* | ❌ | ❌ | ❌ | ❌ |
 
 > `*` restrito ao escopo do próprio setor ou projeto

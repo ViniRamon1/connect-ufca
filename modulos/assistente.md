@@ -95,12 +95,6 @@ O assistente não é um FAQ com respostas pré-cadastradas. É um **agente ativo
 - Bolsas CAPES e CNPq disponíveis
 - Fluxo de qualificação e defesa
 
-### Inovação e Empreendedorismo
-- Como cadastrar um projeto no Hub de Inovação
-- Processo de candidatura à incubação
-- Editais de fomento abertos (FINEP, SEBRAE, CNPq)
-- Como registrar propriedade intelectual na UFCA
-
 ---
 
 ## Ações que o Assistente Executa
@@ -109,9 +103,9 @@ O assistente não é um FAQ com respostas pré-cadastradas. É um **agente ativo
 
 | Comando | Ação executada |
 |---|---|
-| "Cria uma tarefa de revisão para o João com prazo sexta" | Cria task no Kanban, atribui ao aluno, define prazo |
+| "Cria uma tarefa de revisão para a Sakura com prazo sexta" | Cria task no Kanban, atribui ao aluno, define prazo |
 | "Quais bolsistas não enviaram relatório esse mês?" | Puxa relatório consolidado |
-| "Resume as atividades do João nos últimos 30 dias" | Gera resumo dos relatórios aprovados |
+| "Resume as atividades da Sakura nos últimos 30 dias" | Gera resumo dos relatórios aprovados |
 | "Manda lembrete de entrega para meus orientandos" | Dispara e-mail para o grupo |
 
 ### Para o aluno / bolsista

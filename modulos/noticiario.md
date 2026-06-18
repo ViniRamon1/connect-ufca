@@ -16,7 +16,6 @@ Camada compartilhada que mantém toda a comunidade acadêmica informada, conecta
 | Feed de notícias | Publicações dos setores filtráveis por curso e categoria |
 | Agenda de eventos | Calendário institucional com inscrição direta |
 | Central de oportunidades | Vagas abertas filtráveis por tipo e área |
-| Radar de inovação | Novidades do ecossistema empreendedor da UFCA |
 | Notificações por e-mail | Alertas personalizados por vínculo e preferência |
 
 ---
@@ -68,22 +67,9 @@ Vagas e programas abertos no momento, com filtros por perfil.
 | Monitoria | Disciplinas com vagas de monitoria remunerada ou voluntária |
 | Extensão | PIBEX e projetos de extensão com vagas |
 | Estágio | Convênios com empresas com vagas disponíveis |
-| Incubação | Processo seletivo da incubadora aberto |
 | Bolsas culturais | Seleções da PROCULT abertas |
 
 **Filtros:** por área, tipo de bolsa, remuneração, período e curso.
-
----
-
-## Radar de Inovação
-
-Destaque para o ecossistema empreendedor da UFCA.
-
-- Startups lançadas recentemente
-- Patentes registradas ou aprovadas
-- Prêmios conquistados por equipes da UFCA
-- Editais de inovação abertos (FINEP, SEBRAE, CNPq)
-- Eventos do Hub de Inovação
 
 ---
 
@@ -98,7 +84,6 @@ Destaque para o ecossistema empreendedor da UFCA.
 | Vaga de monitoria na disciplina cursada | Estudante elegível |
 | Relatório vencendo em 3 dias | Bolsista com vínculo ativo |
 | Certificado disponível após evento | Participante confirmado |
-| Startup do radar ganhou edital | Seguidores do projeto |
 
 **Controle de preferências:** cada usuário define quais categorias quer receber por e-mail. O sistema respeita as preferências — sem spam institucional.
 

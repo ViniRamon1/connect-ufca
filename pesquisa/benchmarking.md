@@ -83,20 +83,6 @@ O benchmarking do UFCA Connect **não compara sistemas inteiros** com concorrent
 
 ---
 
-## Hub de Inovação
-
-| Referência | O que fazem bem | Gap identificado |
-|---|---|---|
-| **Product Hunt** | Vitrine pública com votação e visibilidade; lançamento de produtos | Sem processo de incubação estruturado |
-| **AngelList (Wellfound)** | Perfil estruturado de startup com equipe e estágio de maturidade | Voltado para captação de investimento |
-| **F6S** | Processo de candidatura a aceleradoras; plataforma de ecossistema universitário | Interface datada; sem kanban de projeto |
-
-**Padrão a atingir:** vitrine (Product Hunt) + perfil de equipe (AngelList) + processo de incubação (F6S)
-
-**Diferencial do UFCA Connect:** tudo vinculado à identidade acadêmica do estudante. A startup nasce dentro da universidade e tem visibilidade no ecossistema do Cariri.
-
----
-
 ## Feed Institucional e Notificações
 
 | Referência | O que fazem bem | Gap identificado |
@@ -120,5 +106,4 @@ O benchmarking do UFCA Connect **não compara sistemas inteiros** com concorrent
 | Relatórios | Clockify + Harvest | Retroativo + descrição de atividades (não só horas) |
 | Eventos | Sympla + Eventbrite | Integração institucional nativa |
 | Certificados | Certifier + Hotmart | Automático pós-check-in, sem solicitação |
-| Hub de inovação | Product Hunt + F6S | Vínculo com identidade acadêmica |
 | Feed | LinkedIn + Slack | Personalização por perfil e vínculo |

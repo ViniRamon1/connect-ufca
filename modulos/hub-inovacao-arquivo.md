@@ -1,7 +1,9 @@
 ---
 title: Modulo-Hub-Inovacao
 ---
-# Módulo — Hub de Inovação e Startups
+> **Módulo arquivado — removido do escopo em v1.6.0.** Este documento é preservado apenas como histórico da visão inicial do produto. A equipe foi reduzida de 4 para 2 integrantes e o Hub de Inovação não faz parte do UFCA Connect atual.
+
+# Módulo — Hub de Inovação e Startups *(arquivado)*
 
 ## O que é
 

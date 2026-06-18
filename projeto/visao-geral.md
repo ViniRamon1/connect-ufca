@@ -10,8 +10,8 @@ A vida acadêmica na UFCA é fragmentada. Cada pró-reitoria opera de forma inde
 - Estudantes não sabem qual setor procurar para dúvidas básicas
 - Bolsistas gerenciam horas e tarefas em planilhas enviadas por e-mail
 - Certificados de eventos chegam dias depois, por solicitação individual
-- Startups e projetos de inovação nascidos na universidade não têm visibilidade
-- Cada edital abre em um site diferente, sem notificação centralizada
+- Editais abrem em sites dispersos sem notificação centralizada ou personalizada
+- Orientadores rastreiam orientandos via WhatsApp, sem visibilidade consolidada
 
 > **"A informação existe. O problema é que ninguém sabe onde ela está."**
 
@@ -26,15 +26,13 @@ O UFCA Connect é uma plataforma digital integrada composta por quatro módulos 
 | **Assistente com IA** | Responde dúvidas em linguagem natural e executa ações dentro do sistema |
 | **Gestão de Vínculos** | Kanban + relatório de atividades para bolsistas, estagiários e extensionistas |
 | **Gestão de Eventos** | Inscrição, check-in por QR Code e certificados automáticos |
-| **Hub de Inovação** | Vitrine de startups, incubação, radar de editais e rede de mentores |
-
-Todos os módulos compartilham uma camada de **noticiário e oportunidades** com feed personalizado por perfil.
+| **Noticiário e Oportunidades** | Feed personalizado de editais, eventos e oportunidades por perfil e vínculo |
 
 ---
 
 ## Questão de Pesquisa
 
-> Como uma solução interativa centrada no usuário e apoiada por um agente conversacional baseado em texto pode ajudar estudantes, professores e servidores da UFCA a navegar pela vida acadêmica, gerenciar vínculos institucionais e desenvolver projetos de inovação?
+> Como uma solução interativa centrada no usuário e apoiada por um agente conversacional baseado em texto pode ajudar estudantes, professores e servidores da UFCA a navegar pela vida acadêmica, gerenciar vínculos institucionais e descobrir oportunidades acadêmicas de forma centralizada?
 
 ---
 
@@ -65,7 +63,6 @@ O assistente não é um FAQ. Ele conhece o perfil do usuário logado, seus vínc
 | Noticiário e Oportunidades | ✅ Escopo do TPI |
 | Gestão de Projetos e Vínculos | 🔵 Visão de produto — documentado, fora do protótipo |
 | Gestão de Eventos | 🔵 Visão de produto — documentado, fora do protótipo |
-| Hub de Inovação | 🔵 Visão de produto — documentado, fora do protótipo |
 
 ---
 

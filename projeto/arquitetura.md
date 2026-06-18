@@ -21,10 +21,6 @@ title: Arquitetura
 │  │   Noticiário · Oportunidades · Notificações por e-mail│   │
 │  └───────────────────────────────────────────────────────┘   │
 │                                                             │
-│  ┌──────────────────────────────────────────────────────┐   │
-│  │              Hub de Inovação                          │   │
-│  │   Startups · Incubação · Editais · Mentores           │   │
-│  └──────────────────────────────────────────────────────┘   │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -107,26 +103,6 @@ Criação ──▶ Inscrições ──▶ Check-in (QR) ──▶ Certificado a
 
 ---
 
-## Módulo 4 — Hub de Inovação
-
-**Responsabilidade:** ecossistema empreendedor da UFCA.
-
-```
-Ideia ──▶ Candidatura ──▶ Incubação ──▶ Startup ativa
-              │               │
-              ▼               ▼
-         Canvas +         Kanban de
-         Pitch            milestones
-```
-
-**Componentes:**
-- Vitrine pública de startups e projetos
-- Radar de editais (FINEP, SEBRAE, CNPq, FUNCAP)
-- Rede de mentores com agendamento
-- Registro de propriedade intelectual
-
----
-
 ## Camada Compartilhada — Noticiário
 
 **Responsabilidade:** manter toda a comunidade acadêmica informada.
@@ -135,7 +111,7 @@ Ideia ──▶ Candidatura ──▶ Incubação ──▶ Startup ativa
 |---|---|
 | Feed de notícias | Publicações dos setores filtráveis por curso e categoria |
 | Agenda de eventos | Calendário com inscrição direta e lembrete automático |
-| Central de oportunidades | IC · Monitoria · Estágio · Extensão · Incubação |
+| Central de oportunidades | IC · Monitoria · Estágio · Extensão · Bolsas culturais |
 | Notificações por e-mail | Alertas automáticos por vínculo ativo e prazo |
 
 ---

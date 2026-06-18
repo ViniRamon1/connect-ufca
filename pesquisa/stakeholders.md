@@ -53,7 +53,6 @@ Usam resultados do sistema ou colaboram diretamente com os usuários primários.
 | **Secretário de setor (PRAE, PRPI, PROEX, PROCULT)** | Mantém base de conhecimento do assistente; gerencia atendimentos escalados |
 | **Organizador de eventos** | Cria e gerencia eventos, check-in e certificados |
 | **Coordenador de curso** | Acessa visão agregada dos projetos do departamento |
-| **Empreendedor / startup** | Gerencia projeto no Hub de Inovação |
 
 ---
 
@@ -65,7 +64,6 @@ Definem regras, validam processos e são responsáveis pelo conteúdo institucio
 |---|---|
 | **Pró-reitorias (PRAE, PRPI, PROEX, PROCULT, PROGRAD)** | Origem das regras e conteúdo de cada domínio |
 | **Reitoria / CONSUNI** | Aprovação de regulamentos que definem o escopo |
-| **Rede de mentores** | Parceiros do Hub de Inovação |
 | **Empresas parceiras** | Concedentes de estágio e apoiadores de eventos |
 
 ---

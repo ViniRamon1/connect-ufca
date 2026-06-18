@@ -15,12 +15,16 @@ title: Roteiros-de-Entrevista
 
 ## Distribuição da Equipe
 
-| Integrante | Perfil 1 | Perfil 2 |
+**Equipe atual:** Vinicius Ramon e Antônio Lô (equipe reduzida de 4 para 2 integrantes em v1.6.0)
+
+**Entrevistas realizadas:**
+
+| Integrante | Entrevista | Perfil entrevistado |
 |---|---|---|
-| Vinicius Silva | Organizador de evento | Servidor da PRAE |
-| Alberto Ribeiro | Estudante de graduação (calouro) | Professor orientador |
-| Antônio Lô | Bolsista PIBIC / PIBITI | Estudante de extensão (PIBEX) |
-| Isaías Fernandes | Estudante de pós-graduação | Secretário / coordenador de curso |
+| Vinicius Ramon | E1 — Naruto Uzumaki | Estudante de graduação (calouro) |
+| Vinicius Ramon | E2 — Sakura Haruno | Bolsista FUNCAP (PIBIC) |
+| Vinicius Ramon | E3 — Iruka Umino | Servidor da PROCULT |
+| Antônio Lô | E4 — Kakashi Hatake | Professor orientador de extensão |
 
 ---
 
