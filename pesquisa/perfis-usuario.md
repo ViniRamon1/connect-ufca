@@ -24,7 +24,7 @@ Os perfis abaixo foram identificados na etapa de Onion Model e validados nas 4 e
 - **Contexto:** PIBIC, PIBITI, PIBIC-AF ou PIVIC; tem orientador e carga horária definida
 - **Objetivos:** registrar atividades, acompanhar tarefas do projeto, manter comunicação com orientador
 - **Ponto de dor principal:** gerencia horas em planilhas por e-mail; não tem visibilidade de prazos; comunicação via WhatsApp sem histórico
-- **Persona construída:** [Sakura Haruno](pesquisa/personas-empatia) — bolsista FUNCAP de Sistemas de Informação, `E2`
+- **Persona construída:** [Sakura Haruno](pesquisa/personas-empatia) — bolsista FUNCAP (PIBIC-AF), `E2`
 
 ### Perfil 3 — Professor Orientador
 
@@ -60,9 +60,9 @@ Os perfis abaixo foram identificados na etapa de Onion Model e validados nas 4 e
 
 | Perfil | Persona | Entrevista | US principais |
 |---|---|:---:|---|
-| Estudante de Graduação | Naruto Uzumaki | `E1` | US01, US16, US17, US21, US23, US25 |
+| Estudante de Graduação | Naruto Uzumaki | `E1` | US01, US16, US17, US21, US23, US25, US28 |
 | Bolsista de Pesquisa | Sakura Haruno | `E2` | US02, US03, US07–US09, US29–US31, US38, US39 |
-| Professor Orientador | Kakashi Hatake | `E4` | US04, US10, US11, US22, US24, US32, US40 |
+| Professor Orientador | Kakashi Hatake | `E4` | US01, US04, US10, US11, US21, US22, US24, US32, US40 |
 | Servidor de Setor | Iruka Umino | `E3` | US04, US10, US12, US14, US15 |
 | Secretária de Atendimento | Shizune | — | US05, US06, US26 |
 | Organizadora de Eventos | Tenten | — | US18, US19, US20, US34–US37 |

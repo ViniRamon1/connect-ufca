@@ -59,6 +59,7 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 - [Personas — PATHY 4.1 + CHATY 2.0](pesquisa/personas-empatia)
 - [User Stories](pesquisa/user-stories)
 - [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
+- [Regras de Negócio e RNF](pesquisa/regras-rnf)
 
 ### Processo
 - [Roadmap do TPI](projeto/roadmap)

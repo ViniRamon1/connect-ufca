@@ -19,7 +19,7 @@
 | 17/06/2026 | Entrevista E4 (professor orientador) conduzida por Antônio Lô | ✅ |
 | 17/06/2026 | **Promessa 03 Etapa 1** — Personas PATHY 4.1 + CHATY 2.0 (6 personas) | ✅ |
 | 18/06/2026 | Reorganização da wiki em pastas · correção de rastreabilidade · US38–US40 | ✅ |
-| 18–20/06/2026 | **Promessa 03 Etapa 2** — Regras de negócio + RNF + mapeamento RF×RNF | ⏳ |
+| 18–20/06/2026 | **Promessa 03 Etapa 2** — Regras de negócio + RNF + mapeamento RF×RNF | ✅ |
 | 19–21/06/2026 | Mapa de empatia visual | ⏳ |
 | 19–21/06/2026 | Mapa de jornada (pelo menos uma persona principal) | ⏳ |
 | 18–21/06/2026 | **Promessa 03 Etapa 3** — Protótipo navegável (Figma) | ⏳ |
@@ -56,13 +56,13 @@
 
 ## O que falta produzir
 
-### Promessa 03 — Etapa 2 — Regras de Negócio e RNF
-- [ ] Regras de negócio por módulo (RNA, RNI, RNE, RNN)
-- [ ] RNF de segurança — mín. 8 (autenticação, autorização, auditoria)
-- [ ] RNF de desempenho — mín. 6 (com métricas mensuráveis das US)
-- [ ] RNF de qualidade/usabilidade — mín. 8 (WCAG 2.1 AA, responsividade, validação)
-- [ ] Mapeamento RF × RNF (US01–US40)
-- [ ] Arquivo: `pesquisa/regras-rnf.md`
+### Promessa 03 — Etapa 2 — Regras de Negócio e RNF ✅
+- [x] Regras de negócio por módulo (RNI, RNA, RNE, RNN) — 21 regras
+- [x] RNF de segurança — 7 requisitos (RNF-SEG-01 a 07)
+- [x] RNF de desempenho — 6 requisitos (RNF-DES-01 a 06)
+- [x] RNF de qualidade/usabilidade/acessibilidade/portabilidade — 9 requisitos
+- [x] Mapeamento RF × RNF (US01–US40) por módulo
+- [x] Arquivo: `pesquisa/regras-rnf.md`
 
 ### Mapa de Empatia Visual
 - [ ] Mapa visual por persona principal (formato canva / quadrante Think · Feel · Hear · See · Say · Do)

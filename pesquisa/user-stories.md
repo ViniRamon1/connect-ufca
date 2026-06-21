@@ -1,6 +1,6 @@
 # Especificação de Requisitos — User Stories
 
-> Promessa 02 — Entregável 6 (revisado v1.6.0 — 37 histórias)
+> Promessa 02 — Entregável 6 (revisado v1.9.0 — 40 histórias)
 > Equipe 11 · Antônio Lô · Vinicius Ramon · Engenharia de Requisitos · 2026
 
 ---

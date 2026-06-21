@@ -23,6 +23,7 @@
 - [Personas](pesquisa/personas-empatia)
 - [User Stories](pesquisa/user-stories)
 - [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
+- [Regras de Negócio e RNF](pesquisa/regras-rnf)
 
 **Processo**
 - [Roadmap](projeto/roadmap)

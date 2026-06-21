@@ -144,7 +144,7 @@ A comunicação informal via WhatsApp — mensagens sobre e-mail da PRPI mudado,
     ├──  1. Configurar preferências
     │    │   Plano: 1.1 > 1.2
     │    ├── 1.1  Selecionar categorias de interesse (pesquisa · extensão · eventos · bolsas)
-    │    └── 1.2  Ativar alertas por e-mail para prazos críticos (≤ 7 dias)
+    │    └── 1.2  Ativar alertas por e-mail para prazos críticos (< 7 dias)
     │
     ├──  2. Consumir o feed
     │    │   Plano: 2.1 / 2.2

@@ -280,10 +280,10 @@ flowchart TD
 | US19 | Check-in por QR Code (online e offline) | ✓ | | | | ✓ | ✓ | ✓ | | ✓ |
 | US20 | Check-in em tempo real por trilha | | | | | | ✓ | ✓ | | ✓ |
 | US21 | Notif. edital compatível | ✓ | ✓ | | ✓ | ✓ | ✓ | | ✓ | ✓ |
-| US22 | Filtrar feed por categoria | ✓ | | | ✓ | ✓ | ✓ | | | |
+| US22 | Filtrar feed por categoria | | ✓ | | ✓ | ✓ | ✓ | | | |
 | US23 | Orientação passo a passo para calouro | ✓ | | | | ✓ | | ✓ | ✓ | |
 | US24 | Publicação de editais no feed | | | ✓ | ✓ | ✓ | ✓ | | | ✓ |
-| US25 | Inscrição em evento pelo card do feed | | | | | | ✓ | | | |
+| US25 | Inscrição em evento pelo card do feed | ✓ | | | | | ✓ | | | |
 | US26 | Preferências de notificação | | | | | ✓ | ✓ | | | |
 | US27 | Perfil pré-preenchido via SIGAA | ✓ | | | | | ✓ | | | |
 | US28 | Tutorial contextual no assistente | ✓ | | | | ✓ | ✓ | ✓ | | |
