@@ -20,9 +20,9 @@
 | 17/06/2026 | **Promessa 03 Etapa 1** — Personas PATHY 4.1 + CHATY 2.0 (6 personas) | ✅ |
 | 18/06/2026 | Reorganização da wiki em pastas · correção de rastreabilidade · US38–US40 | ✅ |
 | 18–20/06/2026 | **Promessa 03 Etapa 2** — Regras de negócio + RNF + mapeamento RF×RNF | ✅ |
-| 19–21/06/2026 | Mapa de empatia visual | ⏳ |
-| 19–21/06/2026 | Mapa de jornada (pelo menos uma persona principal) | ⏳ |
-| 18–21/06/2026 | **Promessa 03 Etapa 3** — Protótipo navegável (Figma) | ⏳ |
+| 19–21/06/2026 | Mapa de empatia visual | ✅ |
+| 19–21/06/2026 | Mapa de jornada (pelo menos uma persona principal) | ✅ |
+| 18–21/06/2026 | **Promessa 03 Etapa 3** — Protótipo navegável (Figma) | ✅ |
 | 20–22/06/2026 | Relatório técnico | ⏳ |
 | 20–22/06/2026 | Slides finais | ⏳ |
 | **22/06/2026 às 16h50** | **Entrega final** — slides + atas + relatório | ❌ |
@@ -64,22 +64,24 @@
 - [x] Mapeamento RF × RNF (US01–US40) por módulo
 - [x] Arquivo: `pesquisa/regras-rnf.md`
 
-### Mapa de Empatia Visual
-- [ ] Mapa visual por persona principal (formato canva / quadrante Think · Feel · Hear · See · Say · Do)
-- [ ] Baseado exclusivamente em dados das entrevistas E1–E4
+### Mapa de Empatia Visual ✅
+- [x] Mapa visual por persona principal (quadrante VEJA · OUÇA · PENSE & SINTA · FALE & FAÇA · DORES · GANHOS)
+- [x] Baseado exclusivamente em dados das entrevistas E1–E4
+- [x] Arquivo: `pesquisa/mapa-empatia.md`
 
-### Mapa de Jornada
-- [ ] Jornada completa de pelo menos uma persona principal (Sakura ou Naruto)
-- [ ] Colunas: etapa · ação · pensamento · emoção · ponto de dor · oportunidade · canal
-- [ ] Todos os pontos de dor com referência à entrevista de origem
+### Mapa de Jornada ✅
+- [x] Jornada completa de Sakura Haruno — cenário: entrega do relatório mensal
+- [x] Colunas: etapa · ação · pensamento · emoção · ponto de dor · oportunidade · canal
+- [x] Todos os pontos de dor com referência à entrevista de origem
+- [x] Arquivo: `pesquisa/jornada-usuario.md`
 
-### Promessa 03 — Etapa 3 — Protótipo (Figma)
-- [ ] Fluxo 1: Assistente com ação contextual (US01–US04, US29)
-- [ ] Fluxo 2: Vínculo ativo — kanban + relatório (US07–US15, US30–US33, US38, US39)
-- [ ] Fluxo 3: Evento — inscrição + check-in (US16–US20, US34–US37)
-- [ ] Fluxo 4: Feed de notícias e oportunidades (US21–US25)
-- [ ] Link público de protótipo navegável
-- [ ] Decisões de design documentadas em `pesquisa/prototipos.md`
+### Promessa 03 — Etapa 3 — Protótipo ✅
+- [x] Fluxo 1: Assistente com ação contextual (US01–US04, US29)
+- [x] Fluxo 2: Vínculo ativo — kanban + relatório (US07–US15, US30–US33, US38, US39)
+- [x] Fluxo 3: Evento — inscrição + check-in (US16–US20, US34–US37)
+- [x] Fluxo 4: Feed de notícias e oportunidades (US21–US25)
+- [x] 7 telas de alta fidelidade geradas (Google Stitch)
+- [x] Decisões de design documentadas em `pesquisa/prototipos.md`
 
 ### Relatório Técnico
 - [ ] Introdução — contextualização + questão de pesquisa

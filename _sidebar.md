@@ -24,6 +24,9 @@
 - [User Stories](pesquisa/user-stories)
 - [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
 - [Regras de Negócio e RNF](pesquisa/regras-rnf)
+- [Mapa de Empatia](pesquisa/mapa-empatia)
+- [Mapa de Jornada](pesquisa/jornada-usuario)
+- [Protótipos](pesquisa/prototipos)
 
 **Processo**
 - [Roadmap](projeto/roadmap)
