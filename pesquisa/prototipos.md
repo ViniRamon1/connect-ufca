@@ -183,7 +183,39 @@ inscrito → lista de espera → vaga aberta → notificado (48h) → confirma �
 
 ---
 
-## Seção 4 — Protótipo de Alta Fidelidade
+## Seção 4 — Wireflow de Navegação
+
+O wireflow documenta o fluxo de navegação entre as 7 telas, conectando as ações do usuário às telas de destino. Fonte editável: [`uploads/wireflow.drawio`](uploads/wireflow.drawio).
+
+![Wireflow de Navegação — UFCA Connect](uploads/wireflow.png)
+
+```mermaid
+flowchart TD
+    T1["**T1 — Login**\n[ E-mail ] [ Senha ]\n[ ENTRAR ]"]
+    T2["**T2 — Dashboard Geral**\n Naruto Uzumaki \n🔲 Assistente 🔲 Vínculo\n🔲 Eventos   🔲 Noticiário"]
+    T3["**T3 — Assistente com IA**\nSakura Haruno\nChat + card de resposta"]
+    T4["**T4 — Dashboard do Bolsista**\nSakura Haruno\n42h/80h · Kanban 3 colunas"]
+    T5["**T5 — Dashboard do Orientador**\nKakashi Hatake\nLista de orientandos + status"]
+    T6["**T6 — Gestão de Eventos**\nNaruto Uzumaki\nCards de eventos + inscrição"]
+    T7["**T7 — Noticiário e Oportunidades**\nNaruto Uzumaki\nFeed com filtros + card URGENTE"]
+
+    T1 -- "Entrar →" --> T2
+
+    T2 -- "Módulo Assistente →" --> T3
+    T2 -- "Módulo Vínculo →" --> T4
+    T2 -. "Perfil orientador →" .-> T5
+    T2 -- "Módulo Eventos →" --> T6
+    T2 -- "Módulo Noticiário →" --> T7
+
+    T3 -. "Criar tarefa via IA →" .-> T4
+    T4 -. "Canal de mensagens →" .-> T5
+```
+
+> Seta sólida `-->` = navegação direta · Seta tracejada `-.->` = navegação condicional/contextual
+
+---
+
+## Seção 5 — Protótipo de Alta Fidelidade
 
 > **Ferramenta:** Google Stitch
 > **Versão:** v1.0 — Promessa 03
@@ -210,3 +242,39 @@ inscrito → lista de espera → vaga aberta → notificado (48h) → confirma �
 | Badge visual (verde/amarelo/vermelho) por orientando | E3 e E4: cobranças manuais substituídas por visibilidade automática | US10, US32 |
 | Card URGENTE com borda vermelha para editais com prazo < 7 dias | E1: prazo não comunicado custou um período letivo | US21, US23 |
 | Grid de 4 módulos no dashboard geral com atalho rápido | E1: múltiplos sites para uma resposta — centralização de acesso | US01, US28 |
+
+---
+
+## Seção 5 — Wireframes de Baixa Fidelidade
+
+> **Ferramenta:** Google Stitch
+> **Projeto:** UFCA Connect — Wireframes Baixa Fidelidade (`17295132352421177311`)
+> **Design system:** Blueprint Functionalist — exclusivamente cinza/preto/branco, sem sombras, cantos vivos, X-boxes para imagens
+> **Versão:** v1.1 — Promessa 03 (baixa fidelidade)
+
+Os wireframes de baixa fidelidade representam a estrutura da interface sem elementos visuais de estilo — apenas hierarquia de informação, posicionamento de componentes e fluxo de navegação. Gerados para demonstrar a arquitetura das telas antes da decisão de estética visual.
+
+### Telas geradas
+
+| # | Tela | Persona | Screen ID | Status |
+|---|---|---|---|---|
+| 1 | Login UFCA Connect | — | `d39541d34d304386813450e61c28f366` | ✅ |
+| 2 | Dashboard Geral | Naruto Uzumaki | — | ⏳ pendente |
+| 3 | Assistente com IA | Sakura Haruno | `6435eea0d9144cf788f3df248bb6b13f` | ✅ |
+| 4 | Dashboard do Bolsista — Meu Vínculo | Sakura Haruno | `428a850442bd41e3a6e76408588c2f66` | ✅ |
+| 5 | Dashboard do Orientador — Meus Orientandos | Kakashi Hatake | — | ⏳ pendente |
+| 6 | Gestão de Eventos | Naruto Uzumaki | `8e185d3ecfea4b268d90c9ac35ca0833` | ✅ |
+| 7 | Noticiário e Oportunidades | Naruto Uzumaki | `7444cd13f2ec4b80a206ba89b81efbbf` | ✅ |
+
+### Princípios do wireframe (Blueprint Functionalist)
+
+| Característica | Aplicação |
+|---|---|
+| Paleta | Exclusivamente preto (#333333), cinza claro (#CCCCCC) e branco (#FFFFFF) |
+| Fundo | Cinza neutro (#F0F0F0) — efeito "planta baixa" |
+| Bordas | 1px sólido para superfícies; 2–4px para hierarquia/ênfase |
+| Imagens | Retângulos com X de canto a canto (placeholder padrão wireframe) |
+| Tipografia | Inter — hierarquia por peso e tamanho, sem cor |
+| Sombras | Ausentes — profundidade por espessura de borda |
+| Bordas arredondadas | Ausentes — cantos 0px |
+| Botões | Primário: fundo #333 + texto branco · Secundário: borda 2px + texto escuro |
