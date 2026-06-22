@@ -215,56 +215,26 @@ flowchart TD
 
 ---
 
-## Seção 5 — Protótipo de Alta Fidelidade
-
-> **Ferramenta:** Google Stitch
-> **Versão:** v1.0 — Promessa 03
-> **Fluxos incluídos:** Assistente · Vínculo · Evento · Feed
-
-### Telas geradas
-
-| Tela | Persona | Módulo |
-|---|---|---|
-| Login UFCA Connect | — | Acesso |
-| Dashboard Geral | Naruto Uzumaki | Visão geral |
-| Assistente com IA | Sakura Haruno | Assistente com IA |
-| Dashboard do Bolsista — Meu Vínculo | Sakura Haruno | Gestão de Vínculos |
-| Dashboard do Orientador — Meus Orientandos | Kakashi Hatake | Gestão de Vínculos |
-| Gestão de Eventos | Naruto Uzumaki | Gestão de Eventos |
-| Noticiário e Oportunidades | Naruto Uzumaki | Noticiário e Oportunidades |
-
-### Decisões de design documentadas
-
-| Decisão | Justificativa | US / Evidência |
-|---|---|---|
-| Campo de input do assistente em destaque na tela inicial | E2 e E4: ação mais frequente de bolsista e orientador | US02, US29 |
-| Status do relatório e prazo no topo do dashboard do bolsista | E2: pendências bloqueiam pagamento — visibilidade imediata | US30, US31 |
-| Badge visual (verde/amarelo/vermelho) por orientando | E3 e E4: cobranças manuais substituídas por visibilidade automática | US10, US32 |
-| Card URGENTE com borda vermelha para editais com prazo < 7 dias | E1: prazo não comunicado custou um período letivo | US21, US23 |
-| Grid de 4 módulos no dashboard geral com atalho rápido | E1: múltiplos sites para uma resposta — centralização de acesso | US01, US28 |
-
----
-
 ## Seção 5 — Wireframes de Baixa Fidelidade
 
-> **Ferramenta:** Google Stitch
-> **Projeto:** UFCA Connect — Wireframes Baixa Fidelidade (`17295132352421177311`)
+> **Ferramenta:** draw.io
+> **Arquivo fonte:** [`uploads/wireflow.drawio`](uploads/wireflow.drawio)
 > **Design system:** Blueprint Functionalist — exclusivamente cinza/preto/branco, sem sombras, cantos vivos, X-boxes para imagens
 > **Versão:** v1.1 — Promessa 03 (baixa fidelidade)
 
-Os wireframes de baixa fidelidade representam a estrutura da interface sem elementos visuais de estilo — apenas hierarquia de informação, posicionamento de componentes e fluxo de navegação. Gerados para demonstrar a arquitetura das telas antes da decisão de estética visual.
+Os wireframes de baixa fidelidade representam a estrutura da interface sem elementos visuais de estilo — apenas hierarquia de informação, posicionamento de componentes e fluxo de navegação. Gerados no draw.io para demonstrar a arquitetura das telas antes da decisão de estética visual.
 
 ### Telas geradas
 
-| # | Tela | Persona | Screen ID | Status |
-|---|---|---|---|---|
-| 1 | Login UFCA Connect | — | `d39541d34d304386813450e61c28f366` | ✅ |
-| 2 | Dashboard Geral | Naruto Uzumaki | — | ⏳ pendente |
-| 3 | Assistente com IA | Sakura Haruno | `6435eea0d9144cf788f3df248bb6b13f` | ✅ |
-| 4 | Dashboard do Bolsista — Meu Vínculo | Sakura Haruno | `428a850442bd41e3a6e76408588c2f66` | ✅ |
-| 5 | Dashboard do Orientador — Meus Orientandos | Kakashi Hatake | — | ⏳ pendente |
-| 6 | Gestão de Eventos | Naruto Uzumaki | `8e185d3ecfea4b268d90c9ac35ca0833` | ✅ |
-| 7 | Noticiário e Oportunidades | Naruto Uzumaki | `7444cd13f2ec4b80a206ba89b81efbbf` | ✅ |
+| # | Tela | Persona | Status |
+|---|---|---|---|
+| 1 | Login UFCA Connect | — | ✅ |
+| 2 | Dashboard Geral | Naruto Uzumaki | ✅ |
+| 3 | Assistente com IA | Sakura Haruno | ✅ |
+| 4 | Dashboard do Bolsista — Meu Vínculo | Sakura Haruno | ✅ |
+| 5 | Dashboard do Orientador — Meus Orientandos | Kakashi Hatake | ✅ |
+| 6 | Gestão de Eventos | Naruto Uzumaki | ✅ |
+| 7 | Noticiário e Oportunidades | Naruto Uzumaki | ✅ |
 
 ### Princípios do wireframe (Blueprint Functionalist)
 

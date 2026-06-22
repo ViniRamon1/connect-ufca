@@ -22,7 +22,7 @@
 | 18–20/06/2026 | **Promessa 03 Etapa 2** — Regras de negócio + RNF + mapeamento RF×RNF | ✅ |
 | 19–21/06/2026 | Mapa de empatia visual | ✅ |
 | 19–21/06/2026 | Mapa de jornada (pelo menos uma persona principal) | ✅ |
-| 18–21/06/2026 | **Promessa 03 Etapa 3** — Protótipo navegável (Figma) | ✅ |
+| 18–21/06/2026 | **Promessa 03 Etapa 3** — Wireframes de baixa fidelidade (draw.io) | ✅ |
 | 20–22/06/2026 | Relatório técnico | ⏳ |
 | 20–22/06/2026 | Slides finais | ⏳ |
 | **22/06/2026 às 16h50** | **Entrega final** — slides + atas + relatório | ❌ |
@@ -80,7 +80,7 @@
 - [x] Fluxo 2: Vínculo ativo — kanban + relatório (US07–US15, US30–US33, US38, US39)
 - [x] Fluxo 3: Evento — inscrição + check-in (US16–US20, US34–US37)
 - [x] Fluxo 4: Feed de notícias e oportunidades (US21–US25)
-- [x] 7 telas de alta fidelidade geradas (Google Stitch)
+- [x] 7 wireframes de baixa fidelidade gerados (draw.io · Blueprint Functionalist)
 - [x] Decisões de design documentadas em `pesquisa/prototipos.md`
 
 ### Relatório Técnico
