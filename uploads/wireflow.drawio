@@ -1,197 +1,157 @@
-<mxGraphModel dx="1422" dy="762" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1200" pageHeight="750" math="0" shadow="0">
-  <root>
-    <mxCell id="0" />
-    <mxCell id="1" parent="0" />
-
-    <!-- FUNDO -->
-    <mxCell id="bg" value="" style="rounded=0;fillColor=#f0f0f0;strokeColor=none;pointerEvents=0;" vertex="1" parent="1">
-      <mxGeometry x="-30" y="-30" width="1260" height="790" as="geometry" />
-    </mxCell>
-
-    <!-- TÍTULO -->
-    <mxCell id="title" value="&lt;b style=&quot;font-size:15px&quot;&gt;UFCA Connect — Wireflow de Navegação&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
-      <mxGeometry x="0" y="8" width="1200" height="26" as="geometry" />
-    </mxCell>
-    <mxCell id="sub" value="&lt;span style=&quot;color:#888;font-size:9px;letter-spacing:1px&quot;&gt;PROMESSA 03 · EQUIPE 11 · ANTÔNIO LÔ · VINICIUS RAMON · BAIXA FIDELIDADE · BLUEPRINT FUNCTIONALIST&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
-      <mxGeometry x="0" y="32" width="1200" height="16" as="geometry" />
-    </mxCell>
-
-    <!-- LEGENDA -->
-    <mxCell id="leg_line" value="—— Navegação direta" style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=10;fontColor=#333333;" vertex="1" parent="1">
-      <mxGeometry x="370" y="54" width="160" height="16" as="geometry" />
-    </mxCell>
-    <mxCell id="leg_dash" value="- - - Navegação condicional / por perfil" style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
-      <mxGeometry x="545" y="54" width="260" height="16" as="geometry" />
-    </mxCell>
-
-    <!-- ========================= T1 — LOGIN ========================= -->
-    <mxCell id="t1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-      <mxGeometry x="490" y="80" width="220" height="140" as="geometry" />
-    </mxCell>
-    <mxCell id="t1_nav" value="UFCA Connect" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=8;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="490" y="80" width="220" height="20" as="geometry" />
-    </mxCell>
-    <mxCell id="t1_body" value="&lt;table width=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;table width=&quot;100%&quot;&gt;&lt;tr&gt;&lt;td width=&quot;30&quot; rowspan=&quot;3&quot; style=&quot;padding:3px&quot;&gt;&lt;div style=&quot;border:1px solid #ccc;width:26px;height:26px;position:relative;overflow:hidden&quot;&gt;&lt;svg width=&quot;26&quot; height=&quot;26&quot;&gt;&lt;line x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;26&quot; y2=&quot;26&quot; stroke=&quot;#ccc&quot; stroke-width=&quot;1&quot;/&gt;&lt;line x1=&quot;26&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;26&quot; stroke=&quot;#ccc&quot; stroke-width=&quot;1&quot;/&gt;&lt;/svg&gt;&lt;/div&gt;&lt;/td&gt;&lt;td&gt;&lt;div style=&quot;font-size:7px;color:#aaa;margin-bottom:1px&quot;&gt;E-mail institucional&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;height:11px;margin-bottom:4px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:7px;color:#aaa;margin-bottom:1px&quot;&gt;Senha&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;height:11px&quot;&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;div style=&quot;background:#333;height:14px;display:flex;align-items:center;justify-content:center;margin:5px 0&quot;&gt;&lt;span style=&quot;color:white;font-size:7px;font-weight:bold&quot;&gt;ENTRAR&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;text-align:center;font-size:7px;color:#888;text-decoration:underline&quot;&gt;Esqueci minha senha&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
-      <mxGeometry x="490" y="100" width="220" height="120" as="geometry" />
-    </mxCell>
-    <mxCell id="t1_badge" value="1" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="479" y="69" width="22" height="22" as="geometry" />
-    </mxCell>
-    <mxCell id="t1_lbl" value="&lt;b&gt;T1 — Login&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" vertex="1" parent="1">
-      <mxGeometry x="490" y="224" width="220" height="18" as="geometry" />
-    </mxCell>
-
-    <!-- ========================= T2 — DASHBOARD GERAL ========================= -->
-    <mxCell id="t2" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-      <mxGeometry x="395" y="278" width="410" height="150" as="geometry" />
-    </mxCell>
-    <mxCell id="t2_nav" value="UFCA Connect  ·  Módulos ▼  ·  Naruto Uzumaki" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=8;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="395" y="278" width="410" height="20" as="geometry" />
-    </mxCell>
-    <mxCell id="t2_body" value="&lt;div style=&quot;margin-bottom:5px&quot;&gt;&lt;b style=&quot;font-size:9px&quot;&gt;Bom dia, Naruto&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:3px solid #333;background:#f5f5f5;padding:3px 5px;font-size:7px;margin-bottom:6px&quot;&gt;📢 2 editais com prazo em 7 dias → Ver editais&lt;/div&gt;&lt;table width=&quot;100%&quot; cellspacing=&quot;3&quot;&gt;&lt;tr&gt;&lt;td style=&quot;border:1px solid #ccc;padding:5px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:10px&quot;&gt;💬&lt;/div&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Assistente&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:5px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:10px&quot;&gt;📋&lt;/div&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Vínculo&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:5px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:10px&quot;&gt;📅&lt;/div&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Eventos&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:5px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:10px&quot;&gt;📰&lt;/div&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Noticiário&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=6;spacingRight=6;" vertex="1" parent="1">
-      <mxGeometry x="395" y="298" width="410" height="130" as="geometry" />
-    </mxCell>
-    <mxCell id="t2_badge" value="2" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="384" y="267" width="22" height="22" as="geometry" />
-    </mxCell>
-    <mxCell id="t2_lbl" value="&lt;b&gt;T2 — Dashboard Geral&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Naruto Uzumaki)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" vertex="1" parent="1">
-      <mxGeometry x="395" y="432" width="410" height="26" as="geometry" />
-    </mxCell>
-
-    <!-- ========================= T3 — ASSISTENTE ========================= -->
-    <mxCell id="t3" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-      <mxGeometry x="15" y="496" width="195" height="155" as="geometry" />
-    </mxCell>
-    <mxCell id="t3_nav" value="Assistente com IA · Sakura" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="15" y="496" width="195" height="18" as="geometry" />
-    </mxCell>
-    <mxCell id="t3_body" value="&lt;div style=&quot;background:#f0f0f0;border:1px solid #ccc;padding:3px 4px;font-size:7px;color:#555;margin-bottom:4px&quot;&gt;Qual o prazo do relatório PROCULT?&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:2.5px solid #333;padding:3px 4px;font-size:7px;margin-bottom:5px&quot;&gt;&lt;b&gt;Prazo: 30/06/2026&lt;/b&gt;&lt;br&gt;Fonte: Resolução PRPI 04/2026&lt;/div&gt;&lt;div style=&quot;display:flex;gap:3px;margin-bottom:4px&quot;&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;height:11px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;background:#333;width:28px;height:11px;display:flex;align-items:center;justify-content:center&quot;&gt;&lt;span style=&quot;color:white;font-size:7px&quot;&gt;→&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1.5px solid #333;height:13px;display:flex;align-items:center;justify-content:center;font-size:6px&quot;&gt;Falar com secretário da PRPI&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
-      <mxGeometry x="15" y="514" width="195" height="137" as="geometry" />
-    </mxCell>
-    <mxCell id="t3_badge" value="3" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="4" y="485" width="22" height="22" as="geometry" />
-    </mxCell>
-    <mxCell id="t3_lbl" value="&lt;b&gt;T3 — Assistente com IA&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Sakura Haruno)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" vertex="1" parent="1">
-      <mxGeometry x="15" y="655" width="195" height="26" as="geometry" />
-    </mxCell>
-
-    <!-- ========================= T4 — DASHBOARD BOLSISTA ========================= -->
-    <mxCell id="t4" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-      <mxGeometry x="228" y="496" width="235" height="155" as="geometry" />
-    </mxCell>
-    <mxCell id="t4_nav" value="Meu Vínculo · Sakura Haruno" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="228" y="496" width="235" height="18" as="geometry" />
-    </mxCell>
-    <mxCell id="t4_body" value="&lt;table width=&quot;100%&quot; cellspacing=&quot;2&quot; style=&quot;margin-bottom:4px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;border:1px solid #ccc;padding:3px&quot;&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;Horas este mês&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1&quot;&gt;42h&lt;/div&gt;&lt;div style=&quot;background:#ccc;height:5px;margin:2px 0;position:relative&quot;&gt;&lt;div style=&quot;background:#333;width:52%;height:100%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;Meta: 80h mensais&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:3px&quot;&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;Próximo relatório&lt;/div&gt;&lt;div style=&quot;font-size:9px;font-weight:bold&quot;&gt;30/06/2026&lt;/div&gt;&lt;div style=&quot;border:1.5px solid #333;height:12px;display:flex;align-items:center;justify-content:center;font-size:6px;margin-top:3px&quot;&gt;Ver relatório&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;div style=&quot;font-size:6px;color:#888;margin-bottom:2px&quot;&gt;Minhas Tarefas&lt;/div&gt;&lt;table width=&quot;100%&quot; cellspacing=&quot;1&quot;&gt;&lt;tr&gt;&lt;td style=&quot;border:1px solid #ccc;padding:2px;font-size:5px;font-weight:bold;color:#555&quot;&gt;A FAZER&lt;div style=&quot;border:1px solid #ccc;padding:1px;margin-top:2px;font-weight:normal&quot;&gt;Relatório Junho&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:2px;font-size:5px;font-weight:bold;color:#555&quot;&gt;ANDAMENTO&lt;div style=&quot;border:1.5px solid #333;padding:1px;margin-top:2px;font-weight:normal&quot;&gt;Dev. Portal&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:2px;font-size:5px;font-weight:bold;color:#555&quot;&gt;CONCLUÍDO&lt;div style=&quot;border:1px solid #ccc;padding:1px;margin-top:2px;opacity:.5;text-decoration:line-through;font-weight:normal&quot;&gt;Reunião&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
-      <mxGeometry x="228" y="514" width="235" height="137" as="geometry" />
-    </mxCell>
-    <mxCell id="t4_badge" value="4" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="217" y="485" width="22" height="22" as="geometry" />
-    </mxCell>
-    <mxCell id="t4_lbl" value="&lt;b&gt;T4 — Dashboard do Bolsista&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Sakura Haruno)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" vertex="1" parent="1">
-      <mxGeometry x="228" y="655" width="235" height="26" as="geometry" />
-    </mxCell>
-
-    <!-- ========================= T5 — DASHBOARD ORIENTADOR (pendente) ========================= -->
-    <mxCell id="t5" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#999999;strokeWidth=1.5;dashed=1;dashPattern=8 4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-      <mxGeometry x="481" y="496" width="220" height="155" as="geometry" />
-    </mxCell>
-    <mxCell id="t5_nav" value="Meus Orientandos · Kakashi" style="rounded=0;fillColor=#999999;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="481" y="496" width="220" height="18" as="geometry" />
-    </mxCell>
-    <mxCell id="t5_body" value="&lt;table width=&quot;100%&quot; cellspacing=&quot;2&quot; style=&quot;margin-bottom:5px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;border:1px solid #ccc;padding:3px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1&quot;&gt;3&lt;/div&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;orientandos&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:3px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1&quot;&gt;1&lt;/div&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;pendente&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:3px solid #ccc;padding:2px 4px;margin-bottom:3px&quot;&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Sakura Haruno&lt;/div&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;Em dia&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:3px solid #333;padding:2px 4px;margin-bottom:5px&quot;&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Rock Lee&lt;/div&gt;&lt;div style=&quot;display:inline-block;background:#333;color:white;font-size:6px;padding:0 3px&quot;&gt;ATRASADO&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align:center;font-size:7px;color:#999;font-style:italic&quot;&gt;⏳ tela pendente de geração&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
-      <mxGeometry x="481" y="514" width="220" height="137" as="geometry" />
-    </mxCell>
-    <mxCell id="t5_badge" value="5" style="ellipse;fillColor=#999999;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="470" y="485" width="22" height="22" as="geometry" />
-    </mxCell>
-    <mxCell id="t5_lbl" value="&lt;b style=&quot;color:#999&quot;&gt;T5 — Dash. Orientador&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Kakashi Hatake)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" vertex="1" parent="1">
-      <mxGeometry x="481" y="655" width="220" height="26" as="geometry" />
-    </mxCell>
-
-    <!-- ========================= T6 — GESTÃO DE EVENTOS ========================= -->
-    <mxCell id="t6" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-      <mxGeometry x="719" y="496" width="215" height="155" as="geometry" />
-    </mxCell>
-    <mxCell id="t6_nav" value="Gestão de Eventos · Naruto" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="719" y="496" width="215" height="18" as="geometry" />
-    </mxCell>
-    <mxCell id="t6_body" value="&lt;div style=&quot;display:flex;gap:3px;margin-bottom:5px&quot;&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;padding:1px 3px;font-size:6px;color:#aaa&quot;&gt;Categoria ▼&lt;/div&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;padding:1px 3px;font-size:6px;color:#aaa&quot;&gt;Período ▼&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;margin-bottom:4px&quot;&gt;&lt;div style=&quot;background:#f0f0f0;padding:2px 4px;font-size:7px;font-weight:bold;border-bottom:1px solid #ccc&quot;&gt;Semana de TI UFCA 2026&lt;/div&gt;&lt;div style=&quot;padding:2px 4px;font-size:6px;color:#888&quot;&gt;01/07 · Auditório · 120 vagas&lt;/div&gt;&lt;div style=&quot;background:#333;color:white;font-size:6px;text-align:center;padding:2px;margin:2px 4px&quot;&gt;Inscrever-se&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc&quot;&gt;&lt;div style=&quot;background:#f0f0f0;padding:2px 4px;font-size:7px;font-weight:bold;border-bottom:1px solid #ccc&quot;&gt;Workshop Git e GitHub&lt;/div&gt;&lt;div style=&quot;padding:2px 4px;font-size:6px;color:#888&quot;&gt;10/07 · Lab 3 · 30 vagas&lt;/div&gt;&lt;div style=&quot;border:1.5px solid #333;font-size:6px;text-align:center;padding:2px;margin:2px 4px&quot;&gt;Inscrever-se&lt;/div&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
-      <mxGeometry x="719" y="514" width="215" height="137" as="geometry" />
-    </mxCell>
-    <mxCell id="t6_badge" value="6" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="708" y="485" width="22" height="22" as="geometry" />
-    </mxCell>
-    <mxCell id="t6_lbl" value="&lt;b&gt;T6 — Gestão de Eventos&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Naruto Uzumaki)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" vertex="1" parent="1">
-      <mxGeometry x="719" y="655" width="215" height="26" as="geometry" />
-    </mxCell>
-
-    <!-- ========================= T7 — NOTICIÁRIO ========================= -->
-    <mxCell id="t7" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-      <mxGeometry x="952" y="496" width="220" height="155" as="geometry" />
-    </mxCell>
-    <mxCell id="t7_nav" value="Noticiário e Oportunidades" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="952" y="496" width="220" height="18" as="geometry" />
-    </mxCell>
-    <mxCell id="t7_body" value="&lt;div style=&quot;display:flex;gap:3px;margin-bottom:5px&quot;&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;padding:1px 3px;font-size:6px;color:#aaa&quot;&gt;Categoria ▼&lt;/div&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;padding:1px 3px;font-size:6px;color:#aaa&quot;&gt;Pró-Reitoria ▼&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:3px solid #333;background:#f5f5f5;margin-bottom:4px&quot;&gt;&lt;div style=&quot;padding:2px 4px&quot;&gt;&lt;span style=&quot;background:#333;color:white;font-size:6px;padding:0 2px&quot;&gt;● URGENTE&lt;/span&gt; &lt;span style=&quot;border:1px solid #ccc;font-size:6px;padding:0 2px&quot;&gt;EDITAL&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:0 4px;font-size:7px;font-weight:bold&quot;&gt;Edital PROCULT 2026&lt;/div&gt;&lt;div style=&quot;padding:0 4px;font-size:6px;color:#888&quot;&gt;Vence em 9 dias&lt;/div&gt;&lt;div style=&quot;background:#333;color:white;font-size:6px;text-align:center;padding:2px;margin:2px 4px&quot;&gt;Ver edital →&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc&quot;&gt;&lt;div style=&quot;padding:2px 4px&quot;&gt;&lt;span style=&quot;border:1px solid #ccc;font-size:6px;padding:0 2px&quot;&gt;COMUNICADO&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:0 4px;font-size:7px&quot;&gt;Calendário Pagamento Auxílios&lt;/div&gt;&lt;div style=&quot;border:1.5px solid #333;font-size:6px;text-align:center;padding:2px;margin:2px 4px&quot;&gt;Ver comunicado →&lt;/div&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
-      <mxGeometry x="952" y="514" width="220" height="137" as="geometry" />
-    </mxCell>
-    <mxCell id="t7_badge" value="7" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
-      <mxGeometry x="941" y="485" width="22" height="22" as="geometry" />
-    </mxCell>
-    <mxCell id="t7_lbl" value="&lt;b&gt;T7 — Noticiário e Oportunidades&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Naruto Uzumaki)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" vertex="1" parent="1">
-      <mxGeometry x="952" y="655" width="220" height="26" as="geometry" />
-    </mxCell>
-
-    <!-- ========================= ARROWS ========================= -->
-
-    <!-- T1 → T2 -->
-    <mxCell id="e12" value="Entrar →" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" edge="1" source="t1" target="t2" parent="1">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-
-    <!-- T2 → T3 -->
-    <mxCell id="e23" value="Assistente →" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" edge="1" source="t2" target="t3" parent="1">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-
-    <!-- T2 → T4 -->
-    <mxCell id="e24" value="Meu Vínculo →" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" edge="1" source="t2" target="t4" parent="1">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-
-    <!-- T2 → T5 (condicional — dashed) -->
-    <mxCell id="e25" value="Orientador (perfil) →" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#888888;strokeWidth=1.5;dashed=1;dashPattern=8 4;fontStyle=2;fontSize=8;fontColor=#888888;labelBackgroundColor=#f0f0f0;" edge="1" source="t2" target="t5" parent="1">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-
-    <!-- T2 → T6 -->
-    <mxCell id="e26" value="Eventos →" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" edge="1" source="t2" target="t6" parent="1">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-
-    <!-- T2 → T7 -->
-    <mxCell id="e27" value="Noticiário →" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" edge="1" source="t2" target="t7" parent="1">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-
-    <!-- T3 → T4 (condicional — dashed) -->
-    <mxCell id="e34" value="Criar tarefa →" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#888888;strokeWidth=1.5;dashed=1;dashPattern=8 4;fontStyle=2;fontSize=8;fontColor=#888888;labelBackgroundColor=#f0f0f0;" edge="1" source="t3" target="t4" parent="1">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-
-    <!-- T4 → T5 (condicional — dashed) -->
-    <mxCell id="e45" value="Canal →" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#888888;strokeWidth=1.5;dashed=1;dashPattern=8 4;fontStyle=2;fontSize=8;fontColor=#888888;labelBackgroundColor=#f0f0f0;" edge="1" source="t4" target="t5" parent="1">
-      <mxGeometry relative="1" as="geometry" />
-    </mxCell>
-
-    <!-- ========================= FOOTER ========================= -->
-    <mxCell id="footer_l" value="Equipe 11 · Antônio Lô · Vinicius Ramon · Engenharia de Requisitos · UFCA · 2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=8;fontColor=#aaaaaa;" vertex="1" parent="1">
-      <mxGeometry x="15" y="692" width="580" height="16" as="geometry" />
-    </mxCell>
-    <mxCell id="footer_r" value="Google Stitch · Projeto 17295132352421177311 · Blueprint Functionalist" style="text;html=0;strokeColor=none;fillColor=none;align=right;fontSize=8;fontColor=#aaaaaa;" vertex="1" parent="1">
-      <mxGeometry x="600" y="692" width="570" height="16" as="geometry" />
-    </mxCell>
-
-  </root>
-</mxGraphModel>
+<mxfile host="app.diagrams.net">
+  <diagram id="bmSTXTdl65IWYthPm2PM" name="Página-1">
+    <mxGraphModel dx="2285" dy="1391" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1200" pageHeight="750" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" parent="1" style="rounded=0;fillColor=#f0f0f0;strokeColor=none;pointerEvents=0;" value="" vertex="1">
+          <mxGeometry height="790" width="1260" x="-30" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b style=&quot;font-size:15px&quot;&gt;UFCA Connect — Wireflow de Navegação&lt;/b&gt;" vertex="1">
+          <mxGeometry height="26" width="1200" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color:#888;font-size:9px;letter-spacing:1px&quot;&gt;PROMESSA 03 · EQUIPE 11 · ANTÔNIO LÔ · VINICIUS RAMON · BAIXA FIDELIDADE · BLUEPRINT FUNCTIONALIST&lt;/span&gt;" vertex="1">
+          <mxGeometry height="16" width="1200" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_line" parent="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=10;fontColor=#333333;" value="—— Navegação direta" vertex="1">
+          <mxGeometry height="16" width="160" x="370" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_dash" parent="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=10;fontColor=#888888;" value="- - - Navegação condicional / por perfil" vertex="1">
+          <mxGeometry height="16" width="260" x="545" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="220" x="490" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_nav" parent="1" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=8;fontStyle=1;align=center;verticalAlign=middle;" value="UFCA Connect" vertex="1">
+          <mxGeometry height="20" width="220" x="490" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_body" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" value="&lt;table width=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt;&lt;table width=&quot;100%&quot;&gt;&lt;tr&gt;&lt;td width=&quot;30&quot; rowspan=&quot;3&quot; style=&quot;padding:3px&quot;&gt;&lt;div style=&quot;border:1px solid #ccc;width:26px;height:26px;position:relative;overflow:hidden&quot;&gt;&lt;svg width=&quot;26&quot; height=&quot;26&quot;&gt;&lt;line x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;26&quot; y2=&quot;26&quot; stroke=&quot;#ccc&quot; stroke-width=&quot;1&quot;/&gt;&lt;line x1=&quot;26&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;26&quot; stroke=&quot;#ccc&quot; stroke-width=&quot;1&quot;/&gt;&lt;/svg&gt;&lt;/div&gt;&lt;/td&gt;&lt;td&gt;&lt;div style=&quot;font-size:7px;color:#aaa;margin-bottom:1px&quot;&gt;E-mail institucional&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;height:11px;margin-bottom:4px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:7px;color:#aaa;margin-bottom:1px&quot;&gt;Senha&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;height:11px&quot;&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;div style=&quot;background:#333;height:14px;display:flex;align-items:center;justify-content:center;margin:5px 0&quot;&gt;&lt;span style=&quot;color:white;font-size:7px;font-weight:bold&quot;&gt;ENTRAR&lt;/span&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;text-align:center;font-size:7px;color:#888;text-decoration:underline&quot;&gt;Esqueci minha senha&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="120" width="220" x="490" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_badge" parent="1" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="22" width="22" x="479" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" value="&lt;b&gt;T1 — Login&lt;/b&gt;" vertex="1">
+          <mxGeometry height="18" width="220" x="490" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="150" width="410" x="395" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_nav" parent="1" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=8;fontStyle=1;align=center;verticalAlign=middle;" value="UFCA Connect  ·  Módulos ▼  ·  Naruto Uzumaki" vertex="1">
+          <mxGeometry height="20" width="410" x="395" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_body" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=6;spacingRight=6;" value="&lt;div style=&quot;margin-bottom:5px&quot;&gt;&lt;b style=&quot;font-size:9px&quot;&gt;Bom dia, Naruto&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:3px solid #333;background:#f5f5f5;padding:3px 5px;font-size:7px;margin-bottom:6px&quot;&gt;📢 2 editais com prazo em 7 dias → Ver editais&lt;/div&gt;&lt;table width=&quot;100%&quot; cellspacing=&quot;3&quot;&gt;&lt;tr&gt;&lt;td style=&quot;border:1px solid #ccc;padding:5px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:10px&quot;&gt;💬&lt;/div&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Assistente&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:5px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:10px&quot;&gt;📋&lt;/div&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Vínculo&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:5px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:10px&quot;&gt;📅&lt;/div&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Eventos&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:5px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:10px&quot;&gt;📰&lt;/div&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Noticiário&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="130" width="410" x="395" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_badge" parent="1" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" value="2" vertex="1">
+          <mxGeometry height="22" width="22" x="384" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" value="&lt;b&gt;T2 — Dashboard Geral&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Naruto Uzumaki)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="410" x="395" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="155" width="195" x="15" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_nav" parent="1" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" value="Assistente com IA · Sakura" vertex="1">
+          <mxGeometry height="18" width="195" x="15" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_body" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" value="&lt;div style=&quot;background:#f0f0f0;border:1px solid #ccc;padding:3px 4px;font-size:7px;color:#555;margin-bottom:4px&quot;&gt;Qual o prazo do relatório PROCULT?&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:2.5px solid #333;padding:3px 4px;font-size:7px;margin-bottom:5px&quot;&gt;&lt;b&gt;Prazo: 30/06/2026&lt;/b&gt;&lt;br&gt;Fonte: Resolução PRPI 04/2026&lt;/div&gt;&lt;div style=&quot;display:flex;gap:3px;margin-bottom:4px&quot;&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;height:11px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;background:#333;width:28px;height:11px;display:flex;align-items:center;justify-content:center&quot;&gt;&lt;span style=&quot;color:white;font-size:7px&quot;&gt;→&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1.5px solid #333;height:13px;display:flex;align-items:center;justify-content:center;font-size:6px&quot;&gt;Falar com secretário da PRPI&lt;/div&gt;" vertex="1">
+          <mxGeometry height="137" width="195" x="15" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_badge" parent="1" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" value="3" vertex="1">
+          <mxGeometry height="22" width="22" x="4" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" value="&lt;b&gt;T3 — Assistente com IA&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Sakura Haruno)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="195" x="15" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="155" width="235" x="228" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_nav" parent="1" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" value="Meu Vínculo · Sakura Haruno" vertex="1">
+          <mxGeometry height="18" width="235" x="228" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_body" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" value="&lt;table width=&quot;100%&quot; cellspacing=&quot;2&quot; style=&quot;margin-bottom:4px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;border:1px solid #ccc;padding:3px&quot;&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;Horas este mês&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1&quot;&gt;42h&lt;/div&gt;&lt;div style=&quot;background:#ccc;height:5px;margin:2px 0;position:relative&quot;&gt;&lt;div style=&quot;background:#333;width:52%;height:100%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;Meta: 80h mensais&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:3px&quot;&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;Próximo relatório&lt;/div&gt;&lt;div style=&quot;font-size:9px;font-weight:bold&quot;&gt;30/06/2026&lt;/div&gt;&lt;div style=&quot;border:1.5px solid #333;height:12px;display:flex;align-items:center;justify-content:center;font-size:6px;margin-top:3px&quot;&gt;Ver relatório&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;div style=&quot;font-size:6px;color:#888;margin-bottom:2px&quot;&gt;Minhas Tarefas&lt;/div&gt;&lt;table width=&quot;100%&quot; cellspacing=&quot;1&quot;&gt;&lt;tr&gt;&lt;td style=&quot;border:1px solid #ccc;padding:2px;font-size:5px;font-weight:bold;color:#555&quot;&gt;A FAZER&lt;div style=&quot;border:1px solid #ccc;padding:1px;margin-top:2px;font-weight:normal&quot;&gt;Relatório Junho&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:2px;font-size:5px;font-weight:bold;color:#555&quot;&gt;ANDAMENTO&lt;div style=&quot;border:1.5px solid #333;padding:1px;margin-top:2px;font-weight:normal&quot;&gt;Dev. Portal&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:2px;font-size:5px;font-weight:bold;color:#555&quot;&gt;CONCLUÍDO&lt;div style=&quot;border:1px solid #ccc;padding:1px;margin-top:2px;opacity:.5;text-decoration:line-through;font-weight:normal&quot;&gt;Reunião&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" vertex="1">
+          <mxGeometry height="137" width="235" x="228" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_badge" parent="1" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" value="4" vertex="1">
+          <mxGeometry height="22" width="22" x="217" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" value="&lt;b&gt;T4 — Dashboard do Bolsista&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Sakura Haruno)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="235" x="228" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#999999;strokeWidth=1.5;dashed=1;dashPattern=8 4;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="155" width="220" x="481" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t5_nav" parent="1" style="rounded=0;fillColor=#999999;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" value="Meus Orientandos · Kakashi" vertex="1">
+          <mxGeometry height="18" width="220" x="481" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t5_body" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" value="&lt;table width=&quot;100%&quot; cellspacing=&quot;2&quot; style=&quot;margin-bottom:5px&quot;&gt;&lt;tr&gt;&lt;td style=&quot;border:1px solid #ccc;padding:3px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1&quot;&gt;3&lt;/div&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;orientandos&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;border:1px solid #ccc;padding:3px;text-align:center&quot;&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1&quot;&gt;1&lt;/div&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;pendente&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:3px solid #ccc;padding:2px 4px;margin-bottom:3px&quot;&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Sakura Haruno&lt;/div&gt;&lt;div style=&quot;font-size:6px;color:#888&quot;&gt;Em dia&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:3px solid #333;padding:2px 4px;margin-bottom:5px&quot;&gt;&lt;div style=&quot;font-size:7px;font-weight:bold&quot;&gt;Rock Lee&lt;/div&gt;&lt;div style=&quot;display:inline-block;background:#333;color:white;font-size:6px;padding:0 3px&quot;&gt;ATRASADO&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align:center;font-size:7px;color:#999;font-style:italic&quot;&gt;⏳ tela pendente de geração&lt;/div&gt;" vertex="1">
+          <mxGeometry height="137" width="220" x="481" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="t5_badge" parent="1" style="ellipse;fillColor=#999999;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" value="5" vertex="1">
+          <mxGeometry height="22" width="22" x="470" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="t5_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" value="&lt;b style=&quot;color:#999&quot;&gt;T5 — Dash. Orientador&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Kakashi Hatake)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="481" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="t6" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="155" width="215" x="719" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t6_nav" parent="1" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" value="Gestão de Eventos · Naruto" vertex="1">
+          <mxGeometry height="18" width="215" x="719" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t6_body" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" value="&lt;div style=&quot;display:flex;gap:3px;margin-bottom:5px&quot;&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;padding:1px 3px;font-size:6px;color:#aaa&quot;&gt;Categoria ▼&lt;/div&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;padding:1px 3px;font-size:6px;color:#aaa&quot;&gt;Período ▼&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;margin-bottom:4px&quot;&gt;&lt;div style=&quot;background:#f0f0f0;padding:2px 4px;font-size:7px;font-weight:bold;border-bottom:1px solid #ccc&quot;&gt;Semana de TI UFCA 2026&lt;/div&gt;&lt;div style=&quot;padding:2px 4px;font-size:6px;color:#888&quot;&gt;01/07 · Auditório · 120 vagas&lt;/div&gt;&lt;div style=&quot;background:#333;color:white;font-size:6px;text-align:center;padding:2px;margin:2px 4px&quot;&gt;Inscrever-se&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc&quot;&gt;&lt;div style=&quot;background:#f0f0f0;padding:2px 4px;font-size:7px;font-weight:bold;border-bottom:1px solid #ccc&quot;&gt;Workshop Git e GitHub&lt;/div&gt;&lt;div style=&quot;padding:2px 4px;font-size:6px;color:#888&quot;&gt;10/07 · Lab 3 · 30 vagas&lt;/div&gt;&lt;div style=&quot;border:1.5px solid #333;font-size:6px;text-align:center;padding:2px;margin:2px 4px&quot;&gt;Inscrever-se&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="137" width="215" x="719" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="t6_badge" parent="1" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" value="6" vertex="1">
+          <mxGeometry height="22" width="22" x="708" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="t6_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" value="&lt;b&gt;T6 — Gestão de Eventos&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Naruto Uzumaki)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="215" x="719" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="t7" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="155" width="220" x="952" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t7_nav" parent="1" style="rounded=0;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=7;fontStyle=1;align=center;verticalAlign=middle;" value="Noticiário e Oportunidades" vertex="1">
+          <mxGeometry height="18" width="220" x="952" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="t7_body" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;spacingTop=4;spacingLeft=4;spacingRight=4;" value="&lt;div style=&quot;display:flex;gap:3px;margin-bottom:5px&quot;&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;padding:1px 3px;font-size:6px;color:#aaa&quot;&gt;Categoria ▼&lt;/div&gt;&lt;div style=&quot;flex:1;border:1px solid #ccc;padding:1px 3px;font-size:6px;color:#aaa&quot;&gt;Pró-Reitoria ▼&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc;border-left:3px solid #333;background:#f5f5f5;margin-bottom:4px&quot;&gt;&lt;div style=&quot;padding:2px 4px&quot;&gt;&lt;span style=&quot;background:#333;color:white;font-size:6px;padding:0 2px&quot;&gt;● URGENTE&lt;/span&gt; &lt;span style=&quot;border:1px solid #ccc;font-size:6px;padding:0 2px&quot;&gt;EDITAL&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:0 4px;font-size:7px;font-weight:bold&quot;&gt;Edital PROCULT 2026&lt;/div&gt;&lt;div style=&quot;padding:0 4px;font-size:6px;color:#888&quot;&gt;Vence em 9 dias&lt;/div&gt;&lt;div style=&quot;background:#333;color:white;font-size:6px;text-align:center;padding:2px;margin:2px 4px&quot;&gt;Ver edital →&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;border:1px solid #ccc&quot;&gt;&lt;div style=&quot;padding:2px 4px&quot;&gt;&lt;span style=&quot;border:1px solid #ccc;font-size:6px;padding:0 2px&quot;&gt;COMUNICADO&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;padding:0 4px;font-size:7px&quot;&gt;Calendário Pagamento Auxílios&lt;/div&gt;&lt;div style=&quot;border:1.5px solid #333;font-size:6px;text-align:center;padding:2px;margin:2px 4px&quot;&gt;Ver comunicado →&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="137" width="220" x="952" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="t7_badge" parent="1" style="ellipse;fillColor=#333333;strokeColor=none;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;" value="7" vertex="1">
+          <mxGeometry height="22" width="22" x="941" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="t7_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=10;rounded=0;" value="&lt;b&gt;T7 — Noticiário e Oportunidades&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;color:#888;font-size:9px&quot;&gt;(Naruto Uzumaki)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="220" x="952" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="t1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" target="t2" value="Entrar →">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" target="t3" value="Assistente →">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" target="t4" value="Meu Vínculo →">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#888888;strokeWidth=1.5;dashed=1;dashPattern=8 4;fontStyle=2;fontSize=8;fontColor=#888888;labelBackgroundColor=#f0f0f0;" target="t5" value="Orientador (perfil) →">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" target="t6" value="Eventos →">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="t2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#333333;strokeWidth=1.5;fontStyle=2;fontSize=8;labelBackgroundColor=#f0f0f0;" target="t7" value="Noticiário →">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="t3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#888888;strokeWidth=1.5;dashed=1;dashPattern=8 4;fontStyle=2;fontSize=8;fontColor=#888888;labelBackgroundColor=#f0f0f0;" target="t4" value="Criar tarefa →">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" edge="1" parent="1" source="t4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#888888;strokeWidth=1.5;dashed=1;dashPattern=8 4;fontStyle=2;fontSize=8;fontColor=#888888;labelBackgroundColor=#f0f0f0;" target="t5" value="Canal →">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="footer_l" parent="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;fontSize=8;fontColor=#aaaaaa;" value="Equipe 11 · Antônio Lô · Vinicius Ramon · Engenharia de Requisitos · UFCA · 2026" vertex="1">
+          <mxGeometry height="16" width="580" x="15" y="692" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

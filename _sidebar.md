@@ -27,6 +27,7 @@
 - [Mapa de Empatia](pesquisa/mapa-empatia)
 - [Mapa de Jornada](pesquisa/jornada-usuario)
 - [Protótipos](pesquisa/prototipos)
+- [Relatório Técnico](pesquisa/relatorio-tecnico)
 
 **Processo**
 - [Roadmap](projeto/roadmap)
