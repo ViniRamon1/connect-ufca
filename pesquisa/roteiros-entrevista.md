@@ -5,10 +5,10 @@ title: Roteiros-de-Entrevista
 
 ## Metodologia
 
-**Técnica:** entrevista semiestruturada  
-**Formato:** presencial ou remota assíncrona (WhatsApp, Messenger, Meet)  
-**Duração estimada:** 20 a 30 minutos  
-**Registro:** anotações textuais durante a conversa  
+**Técnica:** entrevista semiestruturada\
+**Formato:** presencial ou remota assíncrona (WhatsApp, Messenger, Meet)\
+**Duração estimada:** 20 a 30 minutos\
+**Registro:** anotações textuais durante a conversa\
 **Ética:** apresentar o projeto no início; garantir confidencialidade; não há respostas certas ou erradas
 
 ---
@@ -20,9 +20,9 @@ title: Roteiros-de-Entrevista
 **Entrevistas realizadas:**
 
 | Integrante | Entrevista | Perfil entrevistado |
-|---|---|---|
-| Vinicius Ramon | E1 — Naruto Uzumaki | Estudante de graduação (calouro) |
-| Vinicius Ramon | E2 — Sakura Haruno | Bolsista FUNCAP (PIBIC) |
+|------------|------------|---------------------|
+| Antônio Lô | E1 — Naruto Uzumaki | Estudante de graduação (calouro) |
+| Antônio Lô | E2 — Sakura Haruno | Bolsista FUNCAP (PIBIC) |
 | Vinicius Ramon | E3 — Iruka Umino | Servidor da PROCULT |
 | Antônio Lô | E4 — Kakashi Hatake | Professor orientador de extensão |
 
@@ -31,26 +31,31 @@ title: Roteiros-de-Entrevista
 ## Roteiro Genérico (base para todos os perfis)
 
 ### Bloco 1 — Apresentação (2 min)
-> "Oi [nome]! Sou [nome], estudante de Engenharia de Software na UFCA. Estou desenvolvendo um projeto chamado UFCA Connect — uma plataforma para centralizar processos acadêmicos da universidade. Queria te fazer algumas perguntas sobre sua experiência. Não tem resposta certa ou errada. Topa?"
+
+> "Oi \[nome\]! Sou \[nome\], estudante de Engenharia de Software na UFCA. Estou desenvolvendo um projeto chamado UFCA Connect — uma plataforma para centralizar processos acadêmicos da universidade. Queria te fazer algumas perguntas sobre sua experiência. Não tem resposta certa ou errada. Topa?"
 
 ### Bloco 2 — Contexto (5 min)
+
 1. Qual é seu curso, função ou cargo na UFCA?
 2. Há quanto tempo está na universidade?
 3. Quais sistemas ou ferramentas você usa no dia a dia para atividades acadêmicas?
 
 ### Bloco 3 — Problemas atuais (10 min)
+
 4. Me conta uma situação em que você perdeu tempo tentando descobrir como fazer algo na UFCA.
-5. Como você gerencia [bolsa / relatório / evento / dúvida sobre edital] hoje?
-6. Quais ferramentas usa para se comunicar com [orientador / setor / alunos]?
+5. Como você gerencia \[bolsa / relatório / evento / dúvida sobre edital\] hoje?
+6. Quais ferramentas usa para se comunicar com \[orientador / setor / alunos\]?
 7. O que mais te frustra nesses processos?
 
 ### Bloco 4 — Necessidades e expectativas (8 min)
-8. Se você pudesse resolver isso com uma plataforma, o que ela precisaria fazer?
-9. O que seria indispensável para você usar diariamente?
+
+ 8. Se você pudesse resolver isso com uma plataforma, o que ela precisaria fazer?
+ 9. O que seria indispensável para você usar diariamente?
 10. Tem algo que você faz manualmente hoje e que gostaria que fosse automático?
 11. Você usaria um assistente com IA que age dentro do sistema? Como imaginaria isso?
 
 ### Bloco 5 — Fechamento (5 min)
+
 12. Tem alguma coisa que eu não perguntei e que você acha importante?
 13. Você toparia participar de um teste do protótipo quando estiver pronto?
 
@@ -61,6 +66,7 @@ title: Roteiros-de-Entrevista
 Foco: gestão de tarefas, registro de atividades, comunicação com orientador
 
 **Perguntas adicionais (substituem / complementam o Bloco 3):**
+
 - Como você registra suas horas e atividades hoje? Usa planilha, Word, outro?
 - Como funciona a comunicação com seu orientador no dia a dia?
 - Já perdeu algum prazo de entrega de relatório? O que aconteceu?
@@ -74,6 +80,7 @@ Foco: gestão de tarefas, registro de atividades, comunicação com orientador
 Foco: dúvidas repetitivas, volume de atendimento, processos manuais
 
 **Perguntas adicionais:**
+
 - Quais são as dúvidas mais frequentes que você recebe dos estudantes?
 - Quando um estudante entra no cadastro de reserva, como ele fica sabendo?
 - Você consegue rastrear o histórico de atendimentos de um estudante?
@@ -87,6 +94,7 @@ Foco: dúvidas repetitivas, volume de atendimento, processos manuais
 Foco: acompanhamento de orientandos, aprovação de relatórios, visibilidade do progresso
 
 **Perguntas adicionais:**
+
 - Como você acompanha o que seus bolsistas estão fazendo no dia a dia?
 - Como funciona hoje o envio e aprovação dos relatórios?
 - Você consegue ver o progresso de todos os orientandos ao mesmo tempo?
@@ -100,6 +108,7 @@ Foco: acompanhamento de orientandos, aprovação de relatórios, visibilidade do
 Foco: inscrições, check-in, certificados, ferramentas usadas
 
 **Perguntas adicionais:**
+
 - Como você faz hoje para abrir as inscrições?
 - Como controla quem confirmou presença no dia?
 - Como emite os certificados? Quanto tempo isso leva?
@@ -113,6 +122,7 @@ Foco: inscrições, check-in, certificados, ferramentas usadas
 Foco: infraestrutura, sistemas existentes, viabilidade de integração
 
 **Perguntas adicionais:**
+
 - Quais sistemas os setores da UFCA mais usam hoje para se comunicar com estudantes?
 - Quando um setor adota uma ferramenta de terceiros sem passar pela DTI, isso causa problemas?
 - Qual é o tipo de demanda repetitiva que mais chega e que poderia ser evitada?
@@ -126,6 +136,7 @@ Foco: infraestrutura, sistemas existentes, viabilidade de integração
 Foco: gestão de bolsistas culturais, divulgação de oportunidades
 
 **Perguntas adicionais:**
+
 - Quantos bolsistas a PROCULT acompanha por semestre em média?
 - Como os estudantes ficam sabendo das oportunidades de bolsa da PROCULT?
 - Como é feito o controle de atividades dos bolsistas?
