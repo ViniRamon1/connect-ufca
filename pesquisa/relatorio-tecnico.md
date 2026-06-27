@@ -60,7 +60,7 @@ Foram conduzidas quatro entrevistas semiestruturadas com roteiros organizados em
 
 | Entrevista | Perfil | Conduzida por | Data |
 |---|---|---|---|
-| E1 | Estudante calouro · bolsista PIBID/PRAE | Vinicius Ramon | Jun/2026 |
+| E1 | Estudante calouro · Engenharia de Software | Vinicius Ramon | Jun/2026 |
 | E2 | Bolsista ativa · PIBIC-AF/FUNCAP | Vinicius Ramon | Jun/2026 |
 | E3 | Servidor técnico-administrativo · PROCULT | Vinicius Ramon | Jun/2026 |
 | E4 | Professor orientador · 3 projetos de extensão | Antônio Lô | 17/Jun/2026 |
@@ -117,18 +117,18 @@ Quatro sistemas foram avaliados por funcionalidade: SIGAA, Notion, Trello e Port
 
 ## 5. Personas
 
-As personas foram construídas com a metodologia **PATHY 4.1** (Ferreira et al.), que organiza o perfil em sete seções narrativas: Perfil, Ambiente, Tarefas, Habilidades, Yearnings (objetivos), Pain points. Para cada persona foi aplicada também a análise **CHATY 2.0**, que mapeia o comportamento de comunicação por canal — identificando o canal preferido, o canal necessário e os gaps entre ambos.
+As personas foram construídas com a metodologia **PATHY 4.1** (Ferreira et al.), que organiza o perfil em seções narrativas: Perfil, Ambiente, Tarefas, Habilidades, Yearnings (objetivos) e Pain points (barreiras e frustrações). Para cada persona foi aplicada também a análise **CHATY 2.0**, que mapeia o comportamento de comunicação por canal — identificando o canal preferido, o canal necessário e os gaps entre ambos.
 
 Foram produzidas 6 personas: 4 baseadas diretamente nas entrevistas (E1–E4) e 2 criadas por papel no sistema (Shizune — gestora de TI, Tenten — organizadora de eventos), validadas pelos processos BPMN P3 e P4.
 
 | Persona | Base | Perfil | US-chave |
 |---|---|---|---|
-| Naruto Uzumaki | E1 | Calouro bolsista PIBID | US01, US16–US25, US29 |
-| Sakura Haruno | E2 | Bolsista PIBIC-AF ativa | US07–US15, US30–US33, US38, US39 |
-| Iruka Umino | E3 | Servidor PROCULT | US14, US15 |
-| Kakashi Hatake | E4 | Professor orientador | US01–US04, US32 |
-| Shizune | Papel | Gestora de TI | RNF-SEG-01–07 |
-| Tenten | Papel | Organizadora de eventos | US34–US37 |
+| Naruto Uzumaki | E1 | Calouro · Engenharia de Software | US01, US16, US17, US21, US23, US25, US28 |
+| Sakura Haruno | E2 | Bolsista PIBIC-AF ativa | US02, US03, US07, US08, US09, US21, US22, US29, US30, US31, US38, US39 |
+| Iruka Umino | E3 | Servidor PROCULT | US04, US10, US12, US14, US15 |
+| Kakashi Hatake | E4 | Professor orientador | US01, US04, US10, US11, US21, US22, US24, US32, US40 |
+| Shizune | Papel | Servidora de Atendimento · Secretaria Acadêmica | US05, US06, US26 |
+| Tenten | Papel | Organizadora de eventos · PROEX/PROCULT | US18, US19, US20, US34, US35, US36, US37 |
 
 ### 5.1 Mapa de Empatia — Síntese
 
@@ -182,12 +182,12 @@ As User Stories foram especificadas com priorização MoSCoW e critérios de ace
 
 | Prioridade | Qtd | Módulos principais |
 |---|---|---|
-| Must Have | 22 | Assistente IA · relatório · check-in · feed de editais |
-| Should Have | 12 | Canal de mensagens · painel estratégico · lista de espera |
-| Could Have | 4 | Tutorial de primeiro acesso · exportação CSV |
-| Won't Have | 2 | App mobile nativo · integração bancária direta |
+| Must Have | 24 | Assistente IA · relatório · check-in · feed de editais · notificações |
+| Should Have | 14 | Canal de mensagens · painel estratégico · lista de espera · publicação no feed |
+| Could Have | 2 | Inscrição em evento pelo card do feed (US25) · prorrogação de relatório (US40) |
+| Won't Have | 0 | — |
 
-Todas as 22 Must Have foram rastreadas a pelo menos duas fontes independentes na matriz de rastreabilidade.
+Todas as 24 Must Have foram rastreadas a pelo menos duas fontes independentes na matriz de rastreabilidade.
 
 ### 8.2 BPMN — 4 Processos Modelados
 
@@ -208,26 +208,27 @@ As regras foram organizadas em 4 módulos funcionais:
 
 | Módulo | Sigla | Qtd | Exemplo |
 |---|---|---|---|
-| Interface / UX | RNI | 5 | RNI-01: resposta do assistente em ≤ 3 s |
-| Autenticação | RNA | 4 | RNA-01: apenas e-mail @ufca.edu.br |
-| Eventos | RNE | 6 | RNE-03: QR Code único por inscrição |
-| Notificações | RNN | 6 | RNN-01: alerta automático 3 dias antes do prazo |
+| Assistente com IA | RNI | 5 | RNI-01: domínio restrito ao contexto UFCA |
+| Gestão de Vínculos | RNA | 6 | RNA-03: horas validadas antes do envio |
+| Gestão de Eventos | RNE | 5 | RNE-01: QR Code único e intransferível por inscrição |
+| Noticiário | RNN | 5 | RNN-02: banner URGENTE para prazo < 7 dias |
 
-### 8.4 Requisitos Não-Funcionais — 22 RNFs
+### 8.4 Requisitos Não-Funcionais — 25 RNFs
 
-Os RNFs foram especificados em 5 categorias, com mapeamento direto às User Stories que os ativam:
+Os RNFs foram especificados em 6 categorias, com mapeamento direto às User Stories que os ativam:
 
 | Categoria | Sigla | Qtd | Exemplos-chave |
 |---|---|---|---|
-| Segurança | RNF-SEG | 7 | HTTPS/TLS 1.3 · conformidade LGPD · autenticação MFA |
-| Desempenho | RNF-DES | 6 | SLA 99,5% · resposta ≤ 3 s · carga de 500 usuários simultâneos |
-| Usabilidade / Acessibilidade | RNF-USA | 4 | WCAG 2.1 nível AA · suporte a leitores de tela |
-| Portabilidade | RNF-PORT | 3 | Responsivo em mobile, tablet e desktop |
-| Qualidade de código | RNF-QUA | 2 | Cobertura de testes ≥ 80% · revisão de código obrigatória |
+| Segurança | RNF-SEG | 7 | TLS 1.2+ · RBAC por perfil · conformidade LGPD · log de auditoria |
+| Desempenho | RNF-DES | 6 | SLA 99,5% · resposta geral ≤ 2 s · assistente ≤ 5 s · 500 usuários simultâneos |
+| Confiabilidade | RNF-CON | 3 | Recuperação em ≤ 4 h · backup diário (RPO ≤ 24 h) · isolamento de módulos |
+| Usabilidade | RNF-USA | 3 | Tarefa principal em ≤ 15 min sem treinamento · feedback visual ≤ 1 s |
+| Acessibilidade | RNF-ACE | 3 | WCAG 2.1 nível AA · ARIA em elementos interativos · contraste mínimo 4,5:1 |
+| Portabilidade | RNF-POR | 3 | Responsivo em mobile/tablet/desktop · acesso exclusivo via navegador |
 
 ### 8.5 Matriz de Rastreabilidade
 
-A matriz de rastreabilidade relaciona as 40 User Stories com 9 fontes de evidência: E1, E2, E3, E4, SV (stakeholders), BM (benchmarking), HTA, SB (storyboard) e BP (BPMN). O resultado: **100% das Must Have** apresentam rastreabilidade a pelo menos 2 fontes independentes, garantindo que nenhum requisito inegociável existe sem evidência empírica.
+A matriz de rastreabilidade relaciona as 40 User Stories com 9 fontes de evidência: E1, E2, E3, E4, SV (stakeholders), BM (benchmarking), HTA, SB (storyboard) e BP (BPMN). O resultado: **100% das 24 Must Have** apresentam rastreabilidade a pelo menos 2 fontes independentes, garantindo que nenhum requisito inegociável existe sem evidência empírica.
 
 ---
 
@@ -256,6 +257,8 @@ A ausência de elementos estéticos é intencional: o wireframe de baixa fidelid
 ### 9.3 Wireflow — 7 Telas
 
 O wireflow documenta o fluxo de navegação entre as 7 telas com dois tipos de seta: sólida (navegação direta) e tracejada (navegação condicional por perfil ou ação contextual).
+
+![Wireflow de Navegação — UFCA Connect](uploads/wireflow.png)
 
 | Tela | Persona | Fluxo |
 |---|---|---|
@@ -288,7 +291,7 @@ Todas as decisões de composição das telas foram rastreadas a evidências conc
 
 O trabalho demonstrou que os problemas de comunicação e rastreabilidade na UFCA não são falhas de comportamento dos usuários, mas consequências diretas de um ecossistema institucional não integrado. Os 4 perfis entrevistados desenvolveram as mesmas estratégias de adaptação — WhatsApp, planilhas, Trello — porque as ferramentas oficiais não entregam o que precisam: visibilidade de status, alertas automáticos e rastreabilidade das ações.
 
-O UFCA Connect foi especificado para resolver esse problema de forma sistêmica, não como uma camada adicional de complexidade, mas como substituição dos workarounds informais por um único ponto de entrada institucional. As 40 User Stories, 21 regras de negócio, 22 RNFs e 7 wireframes produzidos neste Marco 01 constituem a base de especificação para a etapa de prototipagem de alta fidelidade e, futuramente, implementação.
+O UFCA Connect foi especificado para resolver esse problema de forma sistêmica, não como uma camada adicional de complexidade, mas como substituição dos workarounds informais por um único ponto de entrada institucional. As 40 User Stories, 21 regras de negócio, 25 RNFs e 7 wireframes produzidos neste Marco 01 constituem a base de especificação para a etapa de prototipagem de alta fidelidade e, futuramente, implementação.
 
 A metodologia DCU adotada demonstrou valor concreto: cada decisão de design documentada nas seções anteriores tem rastreabilidade direta a uma evidência de entrevista. Essa rastreabilidade é a principal garantia de que o sistema sendo construído responde a problemas reais, não a suposições.
 
