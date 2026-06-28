@@ -17,7 +17,15 @@ O DCU adotado segue os princípios descritos por Barbosa e Silva (2010): o siste
 
 > Como uma solução interativa centrada no usuário e apoiada por um agente conversacional baseado em texto pode ajudar estudantes, professores e servidores da UFCA a navegar pela vida acadêmica, gerenciar vínculos institucionais e descobrir oportunidades acadêmicas de forma centralizada?
 
-### 1.2 Objetivos
+### 1.2 Justificativa da Relevância
+
+A comunidade acadêmica da UFCA enfrenta perdas concretas e mensuráveis decorrentes da fragmentação do ecossistema institucional: perda de períodos letivos por prazos não comunicados, suspensão de bolsas por pendências invisíveis e retrabalho sistemático de servidores que substituem manualmente o que deveria ser automatizado. Essas consequências não são percepções subjetivas — são episódios documentados nas entrevistas com evidências diretas dos afetados.
+
+Do ponto de vista acadêmico, o problema é relevante porque revela uma lacuna entre o que o SIGAA promete como sistema institucional e o que efetivamente entrega como experiência de uso: os usuários migram para ferramentas genéricas de terceiros (WhatsApp, Trello, planilhas Excel) para compensar o que o sistema oficial deveria oferecer nativamente. Esse fenômeno de workaround institucional é documentado na literatura de IHC como evidência de desalinhamento entre a necessidade do usuário e a proposta de valor do sistema (Barbosa; Silva, 2010).
+
+Do ponto de vista prático, a UFCA não possui atualmente nenhum canal centralizado que integre informações de múltiplas pró-reitorias com os perfis e vínculos dos usuários. O UFCA Connect preenche essa lacuna com uma abordagem de Design Centrado no Usuário que garante que cada decisão de design esteja ancorada em evidência empírica de campo.
+
+### 1.3 Objetivos
 
 **Objetivo geral:** Investigar e especificar os requisitos de uma plataforma digital integrada para a comunidade acadêmica da UFCA, com foco nos perfis de maior fricção identificados em pesquisa de campo.
 
@@ -62,6 +70,32 @@ Esses dois episódios revelam que o problema não é de usabilidade superficial 
 
 Em todos os perfis entrevistados, a estratégia de adaptação foi idêntica: adoção de ferramentas genéricas de terceiros como workaround institucional. Trello, planilhas Excel, WhatsApp e bloco de notas substituem funções que deveriam ser nativas do sistema institucional. Essa adaptação resolve o problema imediato mas introduz novos: ausência de histórico formal, desconexão com os processos oficiais e risco de perda de informação.
 
+### 2.4 Público-Alvo
+
+O UFCA Connect é dirigido a quatro perfis primários identificados nas entrevistas, com dois perfis secundários derivados de papéis institucionais:
+
+| Perfil | Vínculo institucional | Tamanho estimado |
+|---|---|---|
+| Estudantes de graduação | Todos os cursos e campi da UFCA | Principal |
+| Bolsistas (PIBIC · PIBIC-AF · FUNCAP · extensão) | PRPI · PROEX · PROCULT | Principal |
+| Professores orientadores | Todos os departamentos | Principal |
+| Servidores técnico-administrativos | Secretarias e pró-reitorias | Principal |
+| Secretários de atendimento | PRPI · PRAE · PROEX · PROCULT | Secundário |
+| Organizadores de eventos | PROEX · PROCULT | Secundário |
+
+### 2.5 Contexto de Uso
+
+O sistema será acessado predominantemente via dispositivos móveis (celular como dispositivo principal — evidenciado em E1 e E2), mas deve funcionar integralmente em desktop para perfis de gestão (E3 e E4). Os contextos de uso variam por perfil:
+
+- **Estudantes e bolsistas:** uso em movimento — biblioteca, sala de aula, transporte — com necessidade de respostas rápidas e ações em poucos toques
+- **Servidores e gestores:** uso em estação de trabalho fixa, contexto de análise e tomada de decisão, necessidade de dashboards consolidados
+- **Organizadores de eventos:** uso intenso no dia do evento com exigência de resposta em tempo real (check-in, painel de presença)
+- **Todos os perfis:** acesso em horário comercial e acadêmico (07h–22h), conforme SLA definido no RNF-DES-03
+
+### 2.6 Motivação para Escolha do Problema
+
+O problema foi identificado pela convergência de três fatores: (1) impacto documentado e mensurável — perda de período letivo e suspensão de bolsa são consequências objetivas já vivenciadas pelos entrevistados; (2) escala institucional — todos os 4 perfis entrevistados, independentemente do cargo ou curso, relataram o mesmo padrão de fragmentação; (3) ausência de solução existente — o benchmarking confirmou que nenhum sistema atualmente disponível cobre o ciclo completo de vínculo acadêmico com contexto institucional nativo da UFCA.
+
 ---
 
 ## 3. Metodologia de Investigação
@@ -78,7 +112,9 @@ A pesquisa seguiu o framework de Design Centrado no Usuário (DCU), estruturado 
 
 ### 3.1 Coleta de Dados — Entrevistas Semiestruturadas
 
-Foram conduzidas quatro entrevistas semiestruturadas com roteiros organizados em quatro dimensões temáticas: (1) fluxo atual de trabalho e ferramentas utilizadas, (2) pontos de dor e fricção com impacto na rotina, (3) canais de comunicação utilizados e suas limitações, e (4) visão do sistema ideal. Os roteiros foram adaptados por perfil para garantir relevância das perguntas ao contexto específico de cada entrevistado.
+**Justificativa da técnica:** A entrevista semiestruturada foi escolhida em detrimento de questionários fechados e grupos focais pelos seguintes motivos: (1) o problema investigado era inicialmente mal definido — não havia hipóteses prévias suficientemente sólidas para estruturar um questionário fechado; (2) o objetivo era explorar o contexto real de uso, não confirmar hipóteses — o que exige abertura para respostas não previstas; (3) os perfis entrevistados são heterogêneos (calouro · bolsista · servidor · orientador), e um instrumento único estruturado perderia a especificidade de cada papel; (4) grupos focais foram descartados por exigirem presença simultânea de perfis com relação hierárquica (orientador e bolsista no mesmo grupo) — o que poderia inibir respostas honestas sobre dores institucionais. A abordagem semiestruturada permitiu manter dimensões temáticas comuns para comparação cruzada, ao mesmo tempo em que abriu espaço para os episódios específicos que geraram as evidências mais ricas (Vazquez; Simões, 2016; Reinehr, 2020).
+
+Foram conduzidas quatro entrevistas com roteiros organizados em quatro dimensões temáticas: (1) fluxo atual de trabalho e ferramentas utilizadas, (2) pontos de dor e fricção com impacto na rotina, (3) canais de comunicação utilizados e suas limitações, e (4) visão do sistema ideal. Os roteiros foram adaptados por perfil para garantir relevância das perguntas ao contexto específico de cada entrevistado.
 
 | Entrevista | Perfil | Conduzida por | Data |
 |---|---|---|---|
@@ -88,6 +124,8 @@ Foram conduzidas quatro entrevistas semiestruturadas com roteiros organizados em
 | E4 | Professor / Orientador Acadêmico — 3 projetos de extensão simultâneos | Antônio Lô | 17/Jun/2026 |
 
 Cada entrevistado também respondeu a um survey quantitativo curto com 4 indicadores: dificuldade de localização de informações institucionais (escala 1–5), número de ferramentas utilizadas, situações problemáticas vivenciadas e avaliação do impacto potencial de um assistente com IA.
+
+**Procedimento de aplicação:** As entrevistas foram conduzidas individualmente, uma por perfil, com formato e registro variando por participante: E1 (calouro) e E2 (bolsista) por ligação via WhatsApp sem gravação, com anotações textuais durante a chamada; E3 (servidor PROCULT) de forma assíncrona via mensagem de texto no WhatsApp; E4 (professor orientador) de forma presencial com gravação de áudio. Duração estimada de 20 a 30 minutos para os formatos síncronos. O roteiro completo de cada entrevista está disponível no Apêndice B. Em nenhum momento foram coletados dados de identificação pessoal além do perfil acadêmico; os participantes foram informados sobre os objetivos do projeto e a natureza voluntária da participação antes do início da entrevista.
 
 ### 3.2 Análise dos Dados
 
@@ -162,6 +200,27 @@ O professor com 3 projetos de extensão simultâneos e mais de 20 voluntários r
 | Sobrecarga do canal institucional sem filtro por área | — | — | — | ✓ | Alto |
 
 A análise cruzada revela um padrão independente de perfil: **ausência de feedback automático do sistema**. Em todos os casos, a estratégia adaptativa foi idêntica — adoção de ferramentas genéricas de terceiros como workaround institucional.
+
+### 4.6 Necessidades Identificadas
+
+A síntese das entrevistas produziu cinco necessidades centrais, presentes em múltiplos perfis:
+
+1. **Visibilidade de status em tempo real** — saber sem busca manual se um relatório foi aprovado, uma pendência existe ou um prazo está próximo (E2 · E3 · E4)
+2. **Notificação proativa e personalizada** — receber alertas de editais e prazos compatíveis com o perfil e vínculo ativo, sem depender de canais informais (E1 · E2 · E4)
+3. **Canal formal de comunicação rastreável** — substituto do WhatsApp para comunicação orientador–bolsista com histórico formal (E2 · E3)
+4. **Centralização de acesso** — um único ponto de entrada para processos de múltiplas pró-reitorias, sem navegar por cinco sites diferentes (E1 · E3 · E4)
+5. **Automação de tarefas repetitivas** — relatórios, cobranças de pendências e certificados gerados automaticamente, eliminando retrabalho manual (E3 · E4)
+
+### 4.7 Expectativas dos Usuários
+
+| Perfil | Expectativa principal | US correspondente |
+|---|---|---|
+| Calouro | Orientação sequencial com próximo passo sempre visível | US01 · US28 |
+| Bolsista | Não ser pego de surpresa por pendências ou prazos | US30 · US31 · US39 |
+| Gestor de bolsistas | Dashboard único com alertas automáticos, sem cobranças manuais | US10 · US14 · US15 |
+| Orientador | Feed filtrado por área e visão consolidada de orientandos | US21 · US24 · US32 |
+| Secretária | Bot que resolve perguntas repetitivas antes de chegar ao balcão | US05 · US06 |
+| Organizador | Automação de check-in e certificado no dia do evento | US19 · US20 · US35 |
 
 ---
 
@@ -256,6 +315,25 @@ Foram produzidas 6 personas: 4 baseadas diretamente nas entrevistas (E1–E4) e 
 | **Diz e faz** | Vai ao site, não acha, pergunta a amigos, vai presencialmente, imprime formulário várias vezes | Cria cards no Trello, anota horas no bloco, manda WhatsApp para confirmar prazos | Manda WhatsApp para cobrar; entra no SIGAA por bolsista individualmente | Acessa sites da PRPI e PROEX, lê informe UFCA; delega ao estudante líder |
 | **Pontos de dor** | Prazo não comunicado; respostas parciais; fragmentação de canais | Pendências bloqueiam bolsa; comunicação sem histórico; editais tardios | Cobranças manuais sem rastreamento; histórico impossível de reconstruir | Canal sobrecarregado; campo de horas sem validação; delegação frágil |
 | **Ganhos esperados** | Orientação passo a passo; não perder prazos; saber onde encontrar tudo | Status de relatório visível; alertas antecipados; editais compatíveis na hora certa | Alertas automáticos; dashboard único; relatório final gerado automaticamente | Feed filtrado por área; dashboard de orientandos; validação automática de horas |
+
+### 5.5 Relação entre Dados Coletados e Personas
+
+Cada persona foi construída a partir de evidências concretas das entrevistas. A tabela abaixo explicita como achados específicos de cada entrevista moldaram os atributos definitivos de cada persona, garantindo que nenhuma característica seja especulativa.
+
+| Persona | Evidência de origem | Como o dado moldou a persona |
+|---|---|---|
+| **Naruto Uzumaki** (E1) | Relatou ter perdido um período letivo por prazo não comunicado em nenhum canal oficial | Pain point central: *"prazos críticos invisíveis"* → gerou US01 (assistente informa prazo vigente) e US21 (notificação de edital compatível com perfil) |
+| **Naruto Uzumaki** (E1) | Usa Instagram como canal primário de descoberta de eventos e oportunidades | Contexto CHATY: canal informal vs. canal necessário → gap que originou o módulo Noticiário |
+| **Sakura Haruno** (E2) | Bolsa bloqueada sem notificação prévia por pendência PRPI invisível | Pain point *"pendências bloqueiam bolsa sem aviso"* → US31 e US38 Must Have |
+| **Sakura Haruno** (E2) | Usava Trello + bloco de notas para compensar ausência de kanban integrado | Ferramentas atuais e contexto → módulo Gestão de Vínculos com kanban + lançamento de horas |
+| **Iruka Umino** (E3) | Relatou cobrar relatórios atrasados por WhatsApp individual diariamente | Pain point *"cobranças manuais sem rastreamento"* → dashboard + alerta automático por 7 dias sem atividade (US14) |
+| **Iruka Umino** (E3) | Histórico de atividades impossível de reconstruir quando relatório final divergia | Objetivo: *"relatório final gerado automaticamente dos aprovados"* → RNA06 |
+| **Kakashi Hatake** (E4) | Gerencia 20+ voluntários em 3 projetos simultâneos sem sistema unificado | Contexto *"sem visibilidade consolidada"* → dashboard de orientandos (US10 + US32) |
+| **Kakashi Hatake** (E4) | Canal de e-mail sobrecarregado; não distingue editais críticos de informes gerais | Pain point *"canal sobrecarregado"* → feed filtrado por área (US21 + US24) |
+| **Shizune** (papel no sistema) | Processos BPMN P2 revelaram ponto de escalonamento sem canal formal | Definição do papel: triagem → escalonamento → bot com *"Falar com secretaria"* visível |
+| **Tenten** (papel no sistema) | BPMN P3–P4 revelaram gargalo manual no check-in e emissão de certificados | Objetivos: automação de check-in + certificado automático pós-presença confirmada |
+
+A análise temática cruzada das quatro entrevistas revelou três padrões que aparecem em mais de uma persona: (1) **ausência de notificações proativas** — presente em Naruto, Sakura e Kakashi; (2) **WhatsApp como substituto de canal formal** — recorrente em E1, E2, E3 e E4; (3) **SIGAA percebido como ponto de dor, não de apoio** — em todos os perfis entrevistados. Esses padrões transversais fundamentaram os requisitos Must Have dos módulos Assistente com IA e Noticiário.
 
 ---
 
@@ -391,7 +469,7 @@ A curva emocional da jornada revela dois vales acentuados: nas etapas 1–2 (des
 
 ### 7.3 Storyboard — 9 Quadros
 
-O storyboard narra a transição do estado atual para o estado ideal, protagonizado por Sakura Haruno e Kakashi Hatake:
+O storyboard narra a transição do estado atual para o estado ideal, protagonizado por **Sakura Haruno** (persona E2 — bolsista) e **Kakashi Hatake** (persona E4 — orientador). A escolha dessas personas para a narrativa é direta: são os dois perfis com maior densidade de dores documentadas nas entrevistas e protagonizam os dois vales emocionais identificados no mapa de jornada (ansiedade nas etapas 1–2 e frustração nas etapas 5–6). Os quadros 6–9 do storyboard representam exatamente as intervenções propostas no mapa de jornada: alerta de prazo (US30), lançamento de horas (US07), atualização de kanban (US09) e aprovação sem WhatsApp (US11).
 
 | Quadro | Símbolo | Título | Evidência |
 |---|---|---|---|
@@ -404,6 +482,8 @@ O storyboard narra a transição do estado atual para o estado ideal, protagoniz
 | 7 | 📱 | Na Biblioteca UFCA — Sakura registra atividades pelo celular sem papel | US07 · US08 |
 | 8 | ✅ | Kanban Atualizado — card move para Concluído; sem Excel, sem e-mail | US09 |
 | 9 | 🎯 | O Controle Absoluto — Kakashi consulta pendências; resposta: **0**. Zero estresse, zero papelada | US11 · US32 |
+
+**Nota sobre representação visual:** Os quadros do storyboard existem na forma de descrições narrativas neste relatório. As ilustrações visuais foram produzidas na apresentação de slides do projeto (disponível na wiki em `uploads/`), que renderiza cada quadro como um frame ilustrado. A ausência de imagens embutidas neste documento decorre da limitação do formato Markdown para arquivos de imagem desenhados à mão — as descrições acima contêm o mesmo nível de detalhe narrativo exigido para a análise de design.
 
 ---
 
@@ -465,7 +545,21 @@ CENÁRIO ALTERNATIVO: campo preenchido com zero
 ENTÃO exibe "O total de horas não pode ser zero. Verifique os lançamentos do período"
 ```
 
-### 8.2 BPMN — 4 Processos Modelados
+### 8.2 Requisitos de Interação
+
+Os requisitos de interação especificam como o usuário se comunica com o sistema e os padrões de resposta esperados da interface:
+
+| ID | Requisito | Descrição | US |
+|---|---|---|---|
+| RI01 | Entrada por linguagem natural | O assistente aceita digitação em português informal; sem necessidade de comandos estruturados | US01–US06 |
+| RI02 | Interação por toque em cards | Módulos acessados por toque único em card na tela de dashboard; sem menus profundos | US16–US25 |
+| RI03 | Feedback visual imediato | Toda ação do usuário (toque, envio, movimentação de card) gera resposta visual em ≤ 1 s | RNF-USA-03 |
+| RI04 | Navegação hierárquica com retorno | Breadcrumb ou botão de retorno sempre visível; usuário nunca fica preso em uma tela | RNF-USA-01 |
+| RI05 | Kanban por arrastar ou via assistente | Card de tarefa movido por drag-and-drop (desktop) ou por comando ao assistente ("mover para Concluído") | US09 · US03 |
+| RI06 | Leitura de QR Code pela câmera | Check-in de evento realizado pela câmera do dispositivo; sem hardware adicional | US19 · US35 |
+| RI07 | Validação inline de formulários | Erros sinalizados campo a campo antes do envio; mensagem descritiva específica por tipo de erro | US39 · RNA03 |
+
+### 8.3 BPMN — 4 Processos Modelados
 
 Os processos foram modelados em notação BPMN 2.0 com raias por ator, cobrindo os fluxos críticos identificados nas entrevistas:
 
@@ -478,7 +572,7 @@ Os processos foram modelados em notação BPMN 2.0 com raias por ator, cobrindo 
 
 O processo P1 inclui dois caminhos documentados: o caminho feliz (`rascunho → enviado → aprovado → PDF gerado`) e o caminho de exceção (`enviado → devolvido → corrigido → reenviado → aprovado`), com a regra RNA05 exigindo observação mínima de 20 caracteres na devolução.
 
-### 8.3 Regras de Negócio — 21 Regras
+### 8.4 Regras de Negócio — 21 Regras
 
 #### Módulo Assistente com IA (RNI)
 
@@ -521,7 +615,7 @@ O processo P1 inclui dois caminhos documentados: o caminho feliz (`rascunho → 
 | RNN04 | Alertas segmentados por área | Orientador com área de pesquisa/extensão | Editais relevantes entregues separados do informe geral | US21 · US24 |
 | RNN05 | Publicação restrita ao setor | Secretário tenta publicar no feed | Publicação permitida somente no feed do setor vinculado à sua conta | US24 |
 
-### 8.4 Requisitos Não Funcionais — 25 RNFs
+### 8.5 Requisitos Não Funcionais — 25 RNFs
 
 #### Segurança (RNF-SEG · 7)
 
@@ -578,7 +672,7 @@ O processo P1 inclui dois caminhos documentados: o caminho feliz (`rascunho → 
 | RNF-POR-02 | Design responsivo | Funcional em smartphones, tablets e desktops sem perda de funcionalidade |
 | RNF-POR-03 | Acesso exclusivo via navegador | Sem instalação de software, plugin ou aplicativo nativo |
 
-### 8.5 Matriz de Rastreabilidade
+### 8.6 Matriz de Rastreabilidade
 
 A matriz relaciona as 40 User Stories com 9 fontes de evidência:
 
@@ -628,7 +722,11 @@ Os wireframes adotaram o design system **Blueprint Functionalist**, com os segui
 
 A ausência de elementos estéticos é intencional: o wireframe de baixa fidelidade deve comunicar estrutura e hierarquia sem influenciar decisões de estilo visual que pertencem à etapa de alta fidelidade.
 
-### 9.3 Wireflow — 7 Telas
+### 9.3 Ferramenta Utilizada
+
+Os protótipos foram produzidos com a ferramenta **draw.io** (diagrams.net), versão web, exportados em formato PNG para incorporação no relatório e mantidos em formato `.drawio` (XML mxGraph) no repositório da wiki para edição futura. A ferramenta foi escolhida por ser gratuita, acessível via navegador sem instalação e por suportar exportação em múltiplos formatos. O protótipo entregue é de **baixa fidelidade** — sem cores, fontes ou imagens reais — e não possui versão navegável interativa neste Marco 01. A versão navegável está prevista para a etapa de alta fidelidade no Figma (Seção 10.3).
+
+### 9.4 Wireflow — 7 Telas
 
 O wireflow documenta o fluxo de navegação entre as 7 telas. As setas partem de elementos de interface específicos (botões e cards) identificados nas telas de origem, seguindo a convenção de wireflow orientado a elementos (Barbosa; Silva, 2010). Setas sólidas indicam navegação direta; setas tracejadas indicam navegação condicional por perfil ou ação contextual.
 
@@ -657,7 +755,7 @@ O wireflow documenta o fluxo de navegação entre as 7 telas. As setas partem de
 | T6 — Gestão de Eventos | Naruto Uzumaki | Filtros de categoria e período · cards de evento com botão Inscrever-se integrado |
 | T7 — Noticiário e Oportunidades | Naruto Uzumaki | Filtros pró-reitoria/categoria · card URGENTE com badge destacado · comunicados |
 
-### 9.4 Decisões de Design Rastreadas
+### 9.5 Decisões de Design Rastreadas
 
 | Decisão | Evidência |
 |---|---|
@@ -690,14 +788,25 @@ Os artefatos produzidos neste Marco 01 constituem a base de especificação comp
 - **6 personas** PATHY 4.1 + CHATY 2.0 com base em 4 entrevistas
 - **7 wireframes** com wireflow orientado a elementos de interface
 
-### 10.2 Limitações
+### 10.2 Contribuições Esperadas para os Usuários
+
+| Perfil | Problema eliminado | Ganho concreto |
+|---|---|---|
+| Calouro | Prazo não comunicado e orientação parcial | Alertas automáticos antecipados + assistente com próximo passo sempre disponível |
+| Bolsista | Bolsa bloqueada por pendência invisível | Status do vínculo em destaque + notificação antes do prazo |
+| Gestor de bolsistas | Cobranças manuais semanais por WhatsApp | Dashboard único com alertas automáticos de inatividade |
+| Orientador | 20+ orientandos sem visibilidade consolidada | Painel com badge de status por orientando + feed filtrado por área |
+| Secretária | Perguntas repetitivas no balcão | Bot institucional com base de conhecimento atualizada centralmente |
+| Organizador | Check-in manual e certificados em papel | QR Code + certificado automático pós-presença, sem custo adicional |
+
+### 10.3 Limitações
 
 - As entrevistas foram conduzidas com 4 participantes, limitando a generalização dos achados para outros cursos e campi da UFCA
 - O protótipo de baixa fidelidade não foi submetido a teste de usabilidade com os participantes originais das entrevistas
 - A integração técnica com o SIGAA não foi especificada em nível de API neste Marco
 - A tela T5 (Dashboard do Orientador) foi marcada como condicional no wireflow — protótipo pendente de geração completa
 
-### 10.3 Trabalhos Futuros
+### 10.4 Trabalhos Futuros
 
 - Prototipagem de alta fidelidade no Figma com design system visual completo (cores, tipografia, ícones)
 - Sessões de teste de usabilidade com E1–E4 sobre o protótipo interativo (avaliação da curva de aprendizado — RNF-USA-01)
@@ -713,7 +822,9 @@ Os artefatos produzidos neste Marco 01 constituem a base de especificação comp
 - FERREIRA, B. et al. **PATHY 4.1 — Modelo de Análise de Personas com Hierarquia de Rendimento**. Anais do XXII Simpósio Brasileiro de Fatores Humanos em Sistemas Computacionais (IHC), 2022.
 - FERREIRA, B. et al. **CHATY 2.0 — Modelo de Análise de Canal para Rendimento**. Anais do XXIII Simpósio Brasileiro de Fatores Humanos em Sistemas Computacionais (IHC), 2023.
 - PRESSMAN, R. S.; MAXIM, B. **Engenharia de Software: Uma Abordagem Profissional**. 8. ed. Porto Alegre: AMGH, 2016.
-- SOMMERVILLE, I. **Engenharia de Software**. 10. ed. São Paulo: Pearson, 2019.
+- REINEHR, Sheila. **Engenharia de requisitos**. Porto Alegre, RS: Grupo A, 2020. E-book. ISBN 9786556900674.
+- SOMMERVILLE, Ian; QUEIROZ, Luiz Claudio. **Engenharia de software**. 10. ed. São Paulo: Pearson Education do Brasil, 2018. ISBN 9788543024974.
+- VAZQUEZ, Carlos Eduardo; SIMÕES, Guilherme Siqueira. **Engenharia de requisitos: software orientado ao negócio**. 1. ed. Rio de Janeiro: Brasport, 2016.
 - WAZLAWICK, R. S. **Análise e Projeto de Sistemas de Informação Orientados a Objetos**. 2. ed. Rio de Janeiro: Elsevier, 2011.
 - W3C. **Diretrizes de Acessibilidade para Conteúdo Web (WCAG) 2.1** — Tradução autorizada para o português brasileiro. 2020. Disponível em: https://www.w3.org/Translations/WCAG21-pt-BR/
 - OMG. **Business Process Model and Notation (BPMN) Versão 2.0**. Object Management Group, 2011.
@@ -741,10 +852,20 @@ Os artefatos produzidos neste Marco 01 constituem a base de especificação comp
 | Wireflow — arquivo-fonte (draw.io) | `uploads/wireflow.drawio` | 03 |
 | Wireflow — exportação (PNG) | `uploads/wireflow.png` | 03 |
 
-### Apêndice B — Equipe e Divisão de Trabalho
+### Apêndice B — Instrumentos de Pesquisa
+
+Os instrumentos utilizados na investigação com usuários estão disponíveis integralmente na wiki do projeto:
+
+| Instrumento | Localização | Descrição |
+|---|---|---|
+| Roteiros de entrevista (E1–E4) | `pesquisa/roteiros-entrevista.md` | Roteiros semiestruturados adaptados por perfil — 4 dimensões temáticas por entrevista |
+| Survey quantitativo | Aplicado ao final de cada entrevista | 4 indicadores: dificuldade de localização (1–5) · ferramentas utilizadas · situações problemáticas · impacto percebido do assistente com IA |
+| Análise temática | `pesquisa/analise-entrevistas.md` | Transcrição, padrões recorrentes e tabela de recorrência por entrevista |
+
+### Apêndice C — Equipe e Divisão de Trabalho
 
 | Integrante | Papel | Contribuições principais |
 |---|---|---|
-| Vinicius Ramon | Product Owner · Moderador de Entrevistas | Entrevistas E1–E3 · User Stories · BPMN · Wireflow · Issue Boards · Gestão da Wiki · Relatório Técnico |
-| Antônio Lô | Pesquisador | Entrevista E4 · Benchmarking · HTA · Storyboard · Regras de negócio · RNF · Atas de Reunião · Slides |
-| Ambos | — | Personas · Análise de entrevistas · Mapa de empatia · Mapa de jornada (contribuição conjunta) |
+| Vinicius Ramon | Product Owner · Moderador | User Stories · BPMN · Rastreabilidade · Wireflow · Protótipos · Stakeholders · Perfis de usuário · Issue Boards · Gestão da Wiki · Relatório Técnico |
+| Antônio Lô | Pesquisador | Benchmarking · HTA · Storyboard · Regras de negócio · RNF · Atas de Reunião · Slides |
+| Ambos | — | Entrevistas E1–E4 · Roteiros de entrevista · Personas · Análise de entrevistas · Mapa de empatia · Mapa de jornada (contribuição conjunta) |
