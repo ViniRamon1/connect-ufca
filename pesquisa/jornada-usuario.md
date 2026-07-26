@@ -39,6 +39,8 @@ Sakura Haruno é bolsista PROCULT (Engenharia de Software) com vínculo PIBIC-AF
 
 ### Curva Emocional
 
+![Curva Emocional — Sakura Haruno](../uploads/curva-emocional-sakura.svg)
+
 ```
 Alta  │                                              ● (7)
       │              ● (3)     ● (4)
@@ -53,6 +55,8 @@ Baixa └───────────────────────�
 - **Etapa 2:** Retroatividade clara elimina bloqueio do lançamento
 - **Etapa 5–6:** Canal formal com link direto substitui WhatsApp na devolução
 - **Etapa 8:** Status de pagamento elimina incerteza residual pós-aprovação
+
+**Momento da Verdade — Etapa 7:** primeira notificação de aprovação recebida pelo sistema, sem precisar perguntar à orientadora. Se o UFCA Connect falhar aqui, o bolsista volta ao WhatsApp como canal oficial de feedback — e a proposta de valor do produto colapsa nesse ponto.
 
 ---
 
@@ -83,6 +87,8 @@ Kakashi Hatake é professor orientador de extensão com 3 projetos simultâneos 
 
 ### Jornada
 
+> **Nota sobre contagem de etapas:** Este mapa tem 9 etapas. A etapa 9 (Visão geral do painel) cobre um comportamento distinto — gestão consolidada de todos os orientandos (US13) — que não pode ser mesclada sem perda de informação relevante para os requisitos. Desvio documentado da recomendação NNGroup de 5–7 etapas.
+
 | Etapa | Ação | Pensamento | Emoção | Ponto de dor | Oportunidade | Canal |
 |---|---|---|---|---|---|---|
 | **1. Notificação de envio** | Recebe mensagem da Sakura no WhatsApp avisando que enviou o relatório | "Ela enviou? Não recebi nada do sistema..." | Neutro · Desconforto | Sistema não notifica o orientador — bolsista avisa por WhatsApp (E4: "informação em 5 canais distintos") | Notificação automática ao orientador assim que o relatório é enviado, com link direto (US11) | WhatsApp → UFCA Connect |
@@ -99,6 +105,8 @@ Kakashi Hatake é professor orientador de extensão com 3 projetos simultâneos 
 
 ### Curva Emocional
 
+![Curva Emocional — Kakashi Hatake](../uploads/curva-emocional-kakashi.svg)
+
 ```
 Alta  │                              ● (6)          ● (8–9)
       │     ● (1)         ● (5)
@@ -114,6 +122,8 @@ Baixa └───────────────────────�
 - **Etapas 2–3:** Fila de aprovações e painel integrado eliminam busca manual no SIGAA
 - **Etapas 5–6:** Canal formal com observação vinculada à tarefa substitui WhatsApp
 - **Etapa 9:** Dashboard com status de todos os orientandos elimina planilha manual
+
+**Momento da Verdade — Etapa 6:** primeiro registro formal de devolução com observação vinculada à tarefa específica. Se Kakashi ainda precisar do WhatsApp para comunicar a devolução, o canal formal não substitui o informal — e o UFCA Connect não resolve a dor raiz documentada em E4.
 
 ---
 

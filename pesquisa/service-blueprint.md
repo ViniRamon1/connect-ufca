@@ -34,6 +34,13 @@ O Service Blueprint é o complemento do Mapa de Jornada: enquanto a jornada most
 | 🔴 | Ponto de falha no estado atual |
 | ⏱ | Tempo de espera |
 | ✅ | Comportamento implementado na solução |
+| «ext.» | Sistema ou serviço externo ao UFCA Connect (dependência de terceiros) |
+
+---
+
+## Visão Geral (Diagrama)
+
+![Service Blueprint — UFCA Connect](../uploads/service-blueprint-visual.svg)
 
 ---
 
@@ -49,7 +56,7 @@ O Service Blueprint é o complemento do Mapa de Jornada: enquanto a jornada most
 | **Ação de Sakura** | Descobre o prazo reativamente pelo WhatsApp | Recebe alerta proativo D-3; acessa dashboard pelo link |
 | **Frontstage** | — | Dashboard exibe badge "3 dias restantes" + link "Enviar relatório" |
 | **Backstage** | — | Job agendado diário: consulta bolsistas com prazo em ≤3 dias → dispara notificação |
-| **Processos de suporte** | — | BD vínculos (tabela de prazos) · Serviço de notificação (e-mail/push) |
+| **Processos de suporte** | — | BD vínculos (tabela de prazos) · Serviço de notificação «ext.» |
 | **Pontos de falha** | 🔴 Notificação não existe → bolsista descobre por acaso | ✅ Alerta automático elimina dependência de WhatsApp |
 
 ---
@@ -79,8 +86,9 @@ O Service Blueprint é o complemento do Mapa de Jornada: enquanto a jornada most
 | **Ação de Sakura** | Preenche horas, categorias e descrições; envia sem confirmação | Preenche formulário; vê tela de confirmação com resumo de horas; confirma envio |
 | **Frontstage** | SIGAA: sem validação de campo de horas (E4: "campo frequentemente esquecido") | Validação obrigatória: envio bloqueado se horas = 0, campo destacado em vermelho; tela de confirmação mostra resumo |
 | **Backstage** | — | Valida campos obrigatórios → cria registro de relatório (status: `AGUARDANDO_APROVACAO`) → dispara notificação ao orientador |
-| **Processos de suporte** | — | BD relatórios · BD atividades (consolida horas do período) · Serviço de notificação |
+| **Processos de suporte** | — | BD relatórios · BD atividades (consolida horas do período) · Serviço de notificação «ext.» |
 | **Pontos de falha** | 🔴 Campo de horas esquecido → relatório devolvido (E4) | ✅ Validação bloqueia envio com 0 horas |
+| **⏱ Tempo de espera** | Sakura aguarda revisão do orientador sem previsão de prazo | Alerta proativo ao orientador (etapa 4) + status "Aguardando aprovação" visível no dashboard de Sakura |
 
 ---
 
@@ -94,7 +102,7 @@ O Service Blueprint é o complemento do Mapa de Jornada: enquanto a jornada most
 | **Ação de Kakashi** | Recebe aviso por WhatsApp; navega pelo SIGAA para encontrar o relatório | Recebe notificação; clica no link; acessa fila de aprovações no dashboard |
 | **Frontstage** | SIGAA: sem fila centralizada de aprovações (E4) | Dashboard do orientador: fila de relatórios pendentes com badge "Novo", ordenados por prazo |
 | **Backstage** | — | Trigger ao salvar relatório: insere registro na fila de aprovação do orientador · marca notificação como enviada |
-| **Processos de suporte** | — | BD filas de aprovação · Serviço de e-mail/push · BD vínculos (relação bolsista–orientador) |
+| **Processos de suporte** | — | BD filas de aprovação · Serviço de e-mail/push «ext.» · BD vínculos (relação bolsista–orientador) |
 | **Pontos de falha** | 🔴 Orientador não é notificado → descobre por WhatsApp (E4: "informação em 5 canais distintos") | ✅ Notificação automática vinculada ao evento de envio |
 
 ---
@@ -125,7 +133,7 @@ O Service Blueprint é o complemento do Mapa de Jornada: enquanto a jornada most
 | **Ação de Kakashi** | Envia mensagem por WhatsApp com instrução de correção (sem histórico) | Clica "Devolver" → escreve observação vinculada à tarefa específica → confirma; ou clica "Aprovar" (→ vai para Etapa 8) |
 | **Frontstage** | WhatsApp: sem rastreabilidade (E4, E2) | Painel de aprovação: botões "Aprovar" e "Devolver" + formulário de observação com campo obrigatório |
 | **Backstage** | — | Se devolver: atualiza status → `DEVOLVIDO` · cria registro de devolução com timestamp e texto · dispara notificação para Sakura com link direto à tarefa |
-| **Processos de suporte** | — | BD relatórios · BD histórico de devoluções · Serviço de notificação |
+| **Processos de suporte** | — | BD relatórios · BD histórico de devoluções · Serviço de notificação «ext.» |
 | **Pontos de falha** | 🔴 Devolução por WhatsApp sem rastreabilidade; bolsista pode não entender o que corrigir (E2, E4) | ✅ Registro formal com timestamp; link direto na notificação elimina ambiguidade |
 
 ---
@@ -140,8 +148,9 @@ O Service Blueprint é o complemento do Mapa de Jornada: enquanto a jornada most
 | **Ação de Sakura** | Abre SIGAA; tenta localizar o campo a corrigir sem referência clara; corrige e reenvia | Clica no link do e-mail → abre diretamente a tarefa apontada → corrige → reenvia; vê confirmação "Aguardando revisão" |
 | **Frontstage** | SIGAA: sem destaque do item a corrigir | Tela de correção: tarefa problemática destacada; campo de correção em foco; botão "Reenviar para aprovação" |
 | **Backstage** | — | Atualiza status → `CORRIGIDO_AGUARDANDO` · versiona a correção · dispara notificação de reenvio ao orientador |
-| **Processos de suporte** | — | BD relatórios (versionamento de correções) · Serviço de notificação |
+| **Processos de suporte** | — | BD relatórios (versionamento de correções) · Serviço de notificação «ext.» |
 | **Pontos de falha** | 🔴 Reenvio sem confirmação explícita; orientador não sabe que foi reenviado (E4) | ✅ Notificação automática de reenvio ao orientador; status visível para ambos |
+| **⏱ Tempo de espera** | Orientador não sabe do reenvio; novo ciclo de espera indefinido | Notificação automática de reenvio aciona nova rodada de análise; status "Em revisão" visível para Sakura |
 
 ---
 
@@ -156,7 +165,7 @@ O Service Blueprint é o complemento do Mapa de Jornada: enquanto a jornada most
 | **Ação de Sakura** | Precisa perguntar à orientadora se foi aprovado | Recebe notificação automática; abre dashboard; baixa PDF |
 | **Frontstage** | SIGAA: sem notificação automática para o bolsista | Status muda para "Aprovado ✓"; PDF disponível para download; dashboard de pagamentos atualizado |
 | **Backstage** | PDF gerado manualmente em outra ferramenta (E4) | Gera PDF consolidado · registra aprovação com timestamp · notifica Sakura em ≤5 min · verifica pendências de pagamento no BD |
-| **Processos de suporte** | — | Gerador de PDF (ex.: Puppeteer/wkhtmltopdf) · BD relatórios · BD vínculos/pagamentos · Serviço de notificação |
+| **Processos de suporte** | — | Gerador de PDF · BD relatórios · BD vínculos/pagamentos · Serviço de notificação «ext.» |
 | **Pontos de falha** | 🔴 Bolsista não é notificada automaticamente; PDF manual | ✅ Pipeline automático: aprovação → PDF → notificação em ≤5 min (US11, US12) |
 
 ---
