@@ -48,15 +48,16 @@ Dois métodos de inspeção complementares foram selecionados com base nos padr�
 
 ### Tabela de Registro de Problemas
 
-> Preencher durante a avaliação do protótipo de alta fidelidade.
+> Preencher durante a avaliação do protótipo de alta fidelidade com **3–5 avaliadores independentes**. Os problemas identificados antes do protótipo estão na seção abaixo.
 
 | ID | Tela / Fluxo | Heurística violada | Descrição do problema | Severidade | Recomendação |
 |---|---|---|---|:---:|---|
-| HE-01 | — | — | — | — | — |
 
 ---
 
-### Avaliação Preliminar — Baseada nos Wireframes Documentados (P3 Etapa 3)
+### Inspeção Heurística Individual — Baseada nos Wireframes (pré-prototipagem)
+
+> **Nota metodológica:** Inspeção realizada por 1 avaliador sobre a documentação dos wireframes — **não é uma Avaliação Heurística formal de Nielsen**. Uma HE formal exige 3–5 avaliadores independentes para cobertura esperada de ~75% dos problemas; com 1 avaliador, a cobertura esperada é ~35%. Esta tabela serve como guia de prioridades para o protótipo hi-fi.
 
 Inspeção realizada sobre a documentação dos wireframes em `pesquisa/prototipos.md` antes da criação do protótipo de alta fidelidade. Serve como guia de prioridades para o design.
 
@@ -126,6 +127,32 @@ Para cada ação do usuário em um fluxo, responder as 4 perguntas prescritas po
 
 ---
 
+### Walkthrough — Fluxo 1: Primeira Interação com o Assistente com IA (Sakura Haruno)
+
+**Persona:** Sakura Haruno — bolsista de primeiro mês, nunca usou o Assistente com IA.
+**Objetivo:** Descobrir qual é o prazo de submissão do relatório PROCULT sem sair do sistema.
+**Pré-condição:** Sakura está no Dashboard Geral (T2), autenticada.
+
+| Passo | Ação esperada | P1: Intenção correta? | P2: Visibilidade? | P3: Mapeamento? | P4: Feedback? | Problema / Recomendação |
+|---|---|:---:|:---:|:---:|:---:|---|
+| 1 | Clicar no card "Assistente com IA" em T2 | ✅ Quer tirar dúvida institucional | ✅ Card visível no dashboard | ✅ Ícone + rótulo descritivo | ✅ T3 abre | — |
+| 2 | Ler o tutorial contextual (UC08 — primeiro acesso) | ✅ Curioso sobre o que o assistente faz | ✅ Tutorial aparece automaticamente | ⚠️ Pode não saber que pode dispensar | ✅ Progresso visual exibido | Indicar claramente o botão "Pular tutorial" no início, não apenas ao final |
+| 3 | Dispensar ou navegar até o fim do tutorial | ✅ Quer chegar à pergunta | ⚠️ Botão "Pular" pode não ser proeminente | ✅ "Pular" é semanticamente claro | ✅ Tutorial fecha, campo de texto em foco | **CW-04:** Botão "Pular tutorial" deve ter contraste suficiente e posição fixa (não no rodapé) |
+| 4 | Digitar a dúvida em linguagem natural no campo de texto | ✅ Campo de entrada visível | ✅ Placeholder com exemplo de pergunta | ⚠️ Usuário novo pode formular de forma muito genérica ("relatório") | ✅ Caracteres aparecem ao digitar | **CW-05:** Placeholder deve conter exemplo real: "Ex.: Qual é o prazo para envio do relatório PROCULT?" (HE-P10) |
+| 5 | Pressionar Enter ou clicar em "Enviar" | ✅ | ✅ Botão de envio visível | ✅ | ⚠️ Sem indicador de carregamento, os 3–5s de processamento parecem erro | **CW-06:** Indicador de digitação ("...") ou spinner obrigatório durante o processamento (HE-P04); RNF-DES-02 |
+| 6 | Ler a resposta com fonte citada | ✅ | ✅ Resposta visível na conversa | ⚠️ Usuário pode não perceber a fonte citada se estiver em texto corrido | ✅ Resposta completa exibida | Destacar visualmente a fonte: badge "[PROCULT]" em vez de texto corrido |
+| 7 | Clicar na fonte citada para verificar (opcional) | ✅ | ⚠️ Link da fonte pode não parecer clicável se não houver sublinhado ou ícone externo | ✅ Clique abre link ou painel de contexto | ✅ Contexto exibido | Usar ícone de link externo ao lado da fonte para indicar que é clicável |
+
+**Problemas identificados no walkthrough:**
+
+| ID | Passo | Pergunta | Problema | Severidade | Recomendação |
+|---|---|---|---|:---:|---|
+| CW-04 | 3 | P2 | Botão "Pular tutorial" pode não ser proeminente o suficiente | 2 | Posição fixa no canto superior direito desde a primeira tela do tutorial |
+| CW-05 | 4 | P3 | Usuário novo pode não saber como formular a pergunta | 2 | Placeholder com exemplo real de pergunta institucional |
+| CW-06 | 5 | P4 | Ausência de feedback durante 3–5s de processamento parece erro ou travamento | 3 | Indicador de digitação/spinner obrigatório (alinhado a HE-P04 e RNF-DES-02) |
+
+---
+
 ### Template — Cognitive Walkthrough para novos fluxos
 
 > Copiar esta tabela para cada fluxo a avaliar no protótipo de alta fidelidade.
@@ -148,14 +175,37 @@ Verificação cruzada: os artefatos produzidos são internamente consistentes?
 
 | Verificação | Status | Observação |
 |---|---|---|
-| Todas as US Must Have cobertas em pelo menos um wireframe/wireflow | ⏳ | Aguarda wireflow de Antônio para verificação completa |
+| Todas as US Must Have cobertas em pelo menos um wireframe/wireflow | ✅ | Wireflow de Antônio disponível: D1–D5 cobrem 37/40 US; 3 restantes (US06, US20, US37) cobertas no UCD (UC07, UC19/21) |
 | Todas as dores do Mapa de Jornada têm oportunidade mapeada para um fluxo | ✅ | Verificado nas tabelas de rastreabilidade dos dois mapas |
 | Todas as oportunidades do Mapa de Jornada mapeadas para uma US | ✅ | Colunas US nas tabelas de rastreabilidade preenchidas |
-| Todas as US mapeadas no Service Blueprint têm wireframe/tela correspondente | ⏳ | Aguarda protótipo hi-fi |
+| Todas as US mapeadas no Service Blueprint têm wireframe/tela correspondente | ⏳ | Wireflow cobre o cenário do Blueprint (P1); protótipo hi-fi pendente para verificação completa |
 | Service Blueprint consistente com BPMN P1 | ✅ | Seção de rastreabilidade do Blueprint confirma alinhamento |
 | Personas dos fluxos do protótipo correspondem às personas das US | ✅ | Verificado em `pesquisa/prototipos.md` |
 | RNF de desempenho (DES-02: ≤3s/≤5s) verificável no protótipo | ❌ | Indicadores de carregamento precisam estar presentes nas telas do assistente |
 | RNF de acessibilidade (USA-01: WCAG 2.1 AA) verificável no protótipo | ⏳ | Verificar contraste de cores e atributos ARIA no protótipo hi-fi |
+| Casos de uso descritivos consistentes com User Stories | ✅ | UC01–UC25 mapeados na [Matriz de Rastreabilidade](pesquisa/matriz-rastreabilidade); 3 UCs sem RNA formal identificados (UC04, UC12, UC15) — pendências documentadas |
+| Diagramas de fluxo consistentes com BPMN e UCD | ✅ | D1–D5 alinhados com P1–P4 e UC01–UC25; swim lanes pendentes em D3 e D4b para revisão futura |
+| Ator Administrador Geral com UCs correspondentes | ❌ | Administrador Geral declarado no UCD mas sem casos de uso específicos — UC de gestão de usuários/permissões está pendente de especificação |
+
+---
+
+### Correspondência US (Promessa 04) × UC (Antônio Lô)
+
+Ponte de rastreabilidade entre os User Stories referenciados nos Mapas de Jornada e no Service Blueprint e os Casos de Uso descritivos.
+
+| User Story | Oportunidade / Fluxo | Caso de Uso | Passo / Regra |
+|---|---|---|---|
+| US07 | Retroatividade de datas no lançamento | UC09 — Registrar e Enviar Relatório | Passo 3 + RNA01 |
+| US08 | Notificação de aprovação/devolução com texto | UC10 — Aprovar ou Devolver Relatório | Pós-condição; FA1 |
+| US09 | Linha do tempo de tarefas do período | UC13 — Atualizar e Comentar Progresso | Histórico obrigatório |
+| US10 | Alerta de inatividade ao orientador (7 dias) | UC14 — Consultar Dashboard de Vínculos | FA1 |
+| US11 | Painel do orientador + notificações automáticas | UC10, UC14 | Pós-condição UC10; fluxo principal UC14 |
+| US12 | Geração automática de PDF após aprovação | UC10 — Aprovar ou Devolver Relatório | Pós-condição (RNA04) |
+| US13 | Dashboard de status de todos os orientandos | UC14 — Consultar Dashboard de Vínculos | Fluxo principal |
+| US30 | Alerta proativo D-3 ao bolsista | UC09 — Registrar e Enviar Relatório | FA1 |
+| US31 | Dashboard com prazo em destaque | UC09 (passo 1) + UC14 | Passo 1; fluxo principal |
+| US38 | Devolução formal com observação rastreável | UC10 — Aprovar ou Devolver Relatório | FA1 (RNA05) |
+| US39 | Validação de horas antes do envio | UC09 — Registrar e Enviar Relatório | Passo 5 (RNA03); FE2 |
 
 ---
 
@@ -179,18 +229,28 @@ Verificação cruzada: os artefatos produzidos são internamente consistentes?
 - [x] Rastreabilidade Blueprint × Mapa de Jornada × BPMN
 - [ ] Diagrama visual gerado (Miro/FigJam) — ver instruções abaixo
 
+### Artefatos de Software (Promessa 03 — Antônio Lô)
+- [x] Diagrama de Casos de Uso — 6 diagramas (Visão Geral + Pacotes A–E), 9 atores, 25 UCs — [`pesquisa/diagrama-casos-de-uso`](pesquisa/diagrama-casos-de-uso)
+- [x] Casos de Uso Descritivos — 25 UCs no formato Cockburn com fluxos, regras e relações — [`pesquisa/casos-de-uso-descritivos`](pesquisa/casos-de-uso-descritivos)
+- [x] Diagrama de Fluxo de Interação — 5 diagramas (D1–D5) com notação Blueprint Functionalist e regras de negócio — [`pesquisa/diagrama-fluxo-interacao`](pesquisa/diagrama-fluxo-interacao)
+- [x] Matriz de Rastreabilidade — 40 US + 25 RNF × 6 artefatos; análise de cobertura — [`pesquisa/matriz-rastreabilidade`](pesquisa/matriz-rastreabilidade)
+- [ ] UCs do Administrador Geral (sem cobertura — pendência v1.0)
+- [ ] RNA formal para UC04 (integração SIGAA), UC12 (kanban), UC15 (canal mensagens)
+- [ ] Swim lanes em D3 (vínculos) e D4b (inscrição/certificação)
+
 ### Protótipos de Alta Fidelidade
-- [ ] 4 fluxos com interatividade no Figma
+- [ ] 4 fluxos com interatividade no Figma / ferramenta hi-fi
 - [ ] Design system com componentes e estados
 - [ ] Conteúdo real (não Lorem Ipsum)
 - [ ] Responsivo mobile (bolsista usa celular — E2)
 - [ ] Link navegável publicado em `pesquisa/prototipos.md`
 
 ### Validação e Verificação
-- [x] Avaliação heurística preliminar (10 problemas identificados nos wireframes)
-- [x] Cognitive walkthrough do Fluxo 2 (8 passos, 3 problemas identificados)
-- [ ] Avaliação heurística completa no protótipo hi-fi (preencher tabela HE-01+)
-- [ ] Cognitive walkthrough dos Fluxos 1, 3 e 4
+- [x] Inspeção heurística individual — pré-prototipagem (10 problemas, 1 avaliador)
+- [x] Cognitive walkthrough do Fluxo 1 — Assistente IA (7 passos, 3 problemas: CW-04, CW-05, CW-06)
+- [x] Cognitive walkthrough do Fluxo 2 — Relatório (8 passos, 3 problemas: CW-01, CW-02, CW-03)
+- [ ] Avaliação heurística formal no protótipo hi-fi (3–5 avaliadores independentes — preencher tabela HE-01+)
+- [ ] Cognitive walkthrough dos Fluxos 3 e 4
 - [ ] Verificação de consistência completa após wireflow e protótipo
 
 ---
