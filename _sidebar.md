@@ -26,7 +26,9 @@
 - [Regras de Negócio e RNF](pesquisa/regras-rnf)
 - [Mapa de Empatia](pesquisa/mapa-empatia)
 - [Mapa de Jornada](pesquisa/jornada-usuario)
+- [Service Blueprint](pesquisa/service-blueprint)
 - [Protótipos](pesquisa/prototipos)
+- [Validação e Verificação](pesquisa/validacao-artefatos)
 - [Relatório Técnico](pesquisa/relatorio-tecnico)
 
 **Processo**
