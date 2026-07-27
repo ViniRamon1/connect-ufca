@@ -40,11 +40,21 @@ Os diagramas seguem a notação UML 2.5.1 de casos de uso, com elementos represe
 | **«extend»** | Seta tracejada, da extensão → base | O caso de extensão insere comportamento opcional no base, sob condição específica |
 | **Generalização** | Seta com ponta vazada | Um ator mais específico herda todos os casos de uso do ator mais genérico |
 
+**Legenda de relacionamentos:**
+
+![Legenda de relacionamentos UCD](../uploads/ucd-legenda-relacionamentos.png)
+
+**Legenda de elementos:**
+
+![Legenda de elementos UCD](../uploads/ucd-legenda-elementos.png)
+
 ---
 
 ## Diagrama 1 — Visão Geral: Atores, Sistemas Externos e Pacotes
 
 Apresenta o mapa completo de atores do sistema, a generalização dos seis atores concretos para o ator abstrato **Usuário Autenticado**, e a relação de cada ator com os cinco pacotes de casos de uso. Neste nível de visão geral, as associações ligam atores a pacotes (não a casos de uso individuais); o detalhamento por caso de uso está nos Diagramas 2 a 6.
+
+![Diagrama UCD — Visão Geral](../uploads/ucd-visao-geral.png)
 
 **Notas de leitura:**
 
@@ -56,6 +66,8 @@ Apresenta o mapa completo de atores do sistema, a generalização dos seis atore
 ## Diagrama 2 — Pacote A: Autenticação e Perfil
 
 Cobre o acesso ao sistema e a gestão da sessão, comuns a todos os perfis, além do caso de uso de pré-preenchimento de perfil a partir do SIGAA.
+
+![Diagrama UCD — Pacote A: Autenticação e Perfil](../uploads/ucd-pacote-a-autenticacao.png)
 
 **Casos de uso:** `UC01` · `UC02` · `UC03` · `UC04`
 
@@ -72,6 +84,8 @@ Cobre o acesso ao sistema e a gestão da sessão, comuns a todos os perfis, alé
 
 Cobre a interação em linguagem natural com o assistente — tanto consultas informativas quanto comandos de ação — e os dois casos de uso de apoio ao secretário de setor: consulta ao relatório de dúvidas frequentes e recebimento de dúvidas escaladas.
 
+![Diagrama UCD — Pacote B: Assistente com IA](../uploads/ucd-pacote-b-assistente-ia.png)
+
 **Casos de uso:** `UC05` · `UC06` · `UC07` · `UC08`
 
 | UC | Nome | Ator principal | Relações |
@@ -86,6 +100,8 @@ Cobre a interação em linguagem natural com o assistente — tanto consultas in
 ## Diagrama 4 — Pacote C: Gestão de Vínculos
 
 O pacote mais extenso do sistema, cobrindo o ciclo completo de bolsas, estágios e projetos de extensão: lançamento e aprovação de relatórios, kanban de tarefas, dashboard de pendências, canal de comunicação orientador–bolsista e prorrogação de prazo.
+
+![Diagrama UCD — Pacote C: Gestão de Vínculos](../uploads/ucd-pacote-c-vinculos.png)
 
 **Casos de uso:** `UC09` · `UC10` · `UC11` · `UC12` · `UC13` · `UC14` · `UC15` · `UC16`
 
@@ -106,6 +122,8 @@ O pacote mais extenso do sistema, cobrindo o ciclo completo de bolsas, estágios
 
 Cobre o ciclo completo de um evento institucional, da criação pelo organizador até a emissão do certificado ao participante, incluindo o check-in por QR Code e o painel estratégico com indicadores em tempo real.
 
+![Diagrama UCD — Pacote D: Gestão de Eventos](../uploads/ucd-pacote-d-eventos.png)
+
 **Casos de uso:** `UC17` · `UC18` · `UC19` · `UC20` · `UC21`
 
 | UC | Nome | Ator principal | Relações |
@@ -121,6 +139,8 @@ Cobre o ciclo completo de um evento institucional, da criação pelo organizador
 ## Diagrama 6 — Pacote E: Noticiário e Oportunidades
 
 Cobre o consumo do feed institucional e a publicação de conteúdo pelo secretário de setor. O caso de uso "Inscrever-se em Evento pelo Card do Feed" estende a consulta ao feed e inclui obrigatoriamente o caso de uso "Inscrever-se em Evento" do Pacote D, evitando duplicar a lógica de inscrição.
+
+![Diagrama UCD — Pacote E: Noticiário e Oportunidades](../uploads/ucd-pacote-e-noticiario.png)
 
 **Casos de uso:** `UC22` · `UC23` · `UC24` · `UC25`
 

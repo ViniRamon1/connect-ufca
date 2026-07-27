@@ -185,9 +185,9 @@ inscrito → lista de espera → vaga aberta → notificado (48h) → confirma �
 
 ## Seção 4 — Wireflow de Navegação
 
-O wireflow documenta o fluxo de navegação entre as 7 telas, conectando as ações do usuário às telas de destino. Fonte editável: [`uploads/wireflow.drawio`](uploads/wireflow.drawio).
+O wireflow documenta o fluxo de navegação entre as 7 telas, conectando as ações do usuário às telas de destino. Fonte editável: [`../uploads/wireflow.drawio`](../uploads/wireflow.drawio).
 
-![Wireflow de Navegação — UFCA Connect](uploads/wireflow.png)
+![Wireflow de Navegação — UFCA Connect](../uploads/wireflow.png)
 
 ```mermaid
 flowchart TD
@@ -218,7 +218,7 @@ flowchart TD
 ## Seção 5 — Wireframes de Baixa Fidelidade
 
 > **Ferramenta:** draw.io
-> **Arquivo fonte:** [`uploads/wireflow.drawio`](uploads/wireflow.drawio)
+> **Arquivo fonte:** [`../uploads/wireflow.drawio`](../uploads/wireflow.drawio)
 > **Design system:** Blueprint Functionalist — exclusivamente cinza/preto/branco, sem sombras, cantos vivos, X-boxes para imagens
 > **Versão:** v1.1 — Promessa 03 (baixa fidelidade)
 

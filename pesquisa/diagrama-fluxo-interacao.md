@@ -18,6 +18,8 @@ Todos os diagramas seguem a mesma convenção visual, alinhada à paleta do desi
 | Dado de entrada/saída | Paralelogramo | Dado fornecido pelo usuário ou retornado pelo sistema |
 | Caminho de exceção | Retângulo tracejado | Bloqueios, erros, escalonamentos e casos de borda |
 
+![Legenda dos diagramas de fluxo](../uploads/dfi-legenda.png)
+
 > **Nota (v1.0):** Os Diagramas 3 (Gestão de Vínculos) e 4b (Inscrição/Certificação) são candidatos à adição de **raias (swim lanes)** em revisão futura, para tornar explícita a separação das responsabilidades entre Bolsista, Orientador e Sistema — especialmente nos pontos de aprovação/devolução de relatórios (RNA02, RNA05) e notificação da lista de espera (RNE03).
 
 ---
@@ -52,6 +54,10 @@ flowchart TD
     T2 -.-> G3
     G3 -- Sim --> F1([Fim — sessão encerrada\nautomaticamente]):::ev --> T1
 ```
+
+**Diagrama original (Antônio Lô):**
+
+![D1 — Visão Geral de Navegação](../uploads/dfi-d1-visao-geral.png)
 
 **Pontos de decisão e exceções:**
 
@@ -88,6 +94,10 @@ flowchart TD
     G4 -- Sim --> S4[(Resposta com fonte\nem até 3–5s RNF-DES-02)]
     S4 --> F1
 ```
+
+**Diagrama original (Antônio Lô):**
+
+![D2 — Assistente com IA](../uploads/dfi-d2-assistente-ia.png)
 
 **Pontos de decisão e exceções:**
 
@@ -131,6 +141,10 @@ flowchart TD
     S3 --> F1([Fim — relatório aprovado]):::ev
 ```
 
+**Diagrama original (Antônio Lô):**
+
+![D3 — Gestão de Vínculos](../uploads/dfi-d3-gestao-vinculos.png)
+
 **Pontos de decisão e exceções:**
 
 - **Decisões em cadeia:** (1) prazo expirado → prorrogação (`RNA01`/`RNA06`); (2) data dentro da vigência (`RNA01`); (3) horas preenchidas e maiores que zero (`RNA03`/US39); (4) orientador aprova ou devolve; (5) observação de devolução com ≥ 20 caracteres (`RNA05`).
@@ -162,6 +176,10 @@ flowchart TD
     G1 -- Não --> S2[Publica evento na agenda\ne no feed do Noticiário]:::sis
     S2 --> F1([Fim — evento publicado\nhabilita inscrições]):::ev
 ```
+
+**Diagrama original (Antônio Lô):**
+
+![D4a — Criação e Publicação de Evento](../uploads/dfi-d4a-criacao-evento.png)
 
 **Decisão e exceção:** conflito de sala/horário detectado → bloqueio com mensagem de conflito; ausência de conflito → publicação imediata.
 
@@ -201,6 +219,10 @@ flowchart TD
     G5 -- Sim --> S5[Gera certificado PDF automaticamente\ncom tipo de participação RNE05]:::sis
     S5 --> P3[Acessa e baixa certificado]:::p --> F1([Fim — certificado emitido]):::ev
 ```
+
+**Diagrama original (Antônio Lô):**
+
+![D4b — Inscrição, Check-in e Certificação](../uploads/dfi-d4b-inscricao-checkin.png)
 
 **Pontos de decisão e exceções:**
 
@@ -245,6 +267,10 @@ flowchart LR
     G5 -- Sim --> S5[Publica edital, aviso,\ncomunicado ou resultado]:::sec
     S5 --> F3([Fim — publicação no feed]):::ev
 ```
+
+**Diagrama original (Antônio Lô):**
+
+![D5 — Noticiário e Oportunidades](../uploads/dfi-d5-noticiario.png)
 
 **Pontos de decisão e exceções:**
 

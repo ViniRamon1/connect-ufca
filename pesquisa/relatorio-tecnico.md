@@ -730,7 +730,7 @@ Os protótipos foram produzidos com a ferramenta **draw.io** (diagrams.net), ver
 
 O wireflow documenta o fluxo de navegação entre as 7 telas. As setas partem de elementos de interface específicos (botões e cards) identificados nas telas de origem, seguindo a convenção de wireflow orientado a elementos (Barbosa; Silva, 2010). Setas sólidas indicam navegação direta; setas tracejadas indicam navegação condicional por perfil ou ação contextual.
 
-![Wireflow de Navegação — UFCA Connect](uploads/wireflow.png)
+![Wireflow de Navegação — UFCA Connect](../uploads/wireflow.png)
 
 | Tela | Elemento de origem | Destino | Tipo |
 |---|---|---|---|
