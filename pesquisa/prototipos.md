@@ -248,3 +248,97 @@ Os wireframes de baixa fidelidade representam a estrutura da interface sem eleme
 | Sombras | Ausentes — profundidade por espessura de borda |
 | Bordas arredondadas | Ausentes — cantos 0px |
 | Botões | Primário: fundo #333 + texto branco · Secundário: borda 2px + texto escuro |
+
+---
+
+## Seção 6 — Protótipo de Alta Fidelidade
+
+> Implementado após revisão dos wireframes da Seção 5. Versão atual: **v1.1** (pós code review).
+
+| Campo | Valor |
+|---|---|
+| **Ferramenta** | HTML + Vanilla JS — SPA (Single-Page Application) |
+| **Publicação** | Claude Artifact — [abrir protótipo](https://claude.ai/code/artifact/4750010b-c5f0-48e9-bc1d-1787f902b2f8) |
+| **Versão** | v1.1 (10 correções aplicadas após code review) |
+| **Personas cobertas** | Sakura Haruno (bolsista) · Naruto Uzumaki (estudante) · Kakashi Hatake (orientador) · Iruka Umino (servidor PROCULT) · Tenten (organizadora) |
+| **Telas implementadas** | 21 telas principais + estados: T3b (tutorial), T4b (prazo vencido), T9b (confirmação), T10 (revisão orientador), T13 (QR code) |
+| **Cobertura de requisitos** | 38 de 40 US · UC01–UC25 · US40/UC16/RNA06 (prorrogação de prazo) |
+
+### Design System
+
+| Token | Valor |
+|---|---|
+| `--primary` | `#1555A0` — azul institucional UFCA |
+| `--ink` | `#0F2745` — texto principal |
+| `--ground` | `#EFF3FA` — fundo da aplicação |
+| `--surface` | `#FFFFFF` — superfície de cards |
+| `--border` | `#C8D4E3` — bordas |
+| `--success` | `#1B6E2E` — estado aprovado |
+| `--warn` | `#B84E00` — estado pendente/atrasado |
+| `--danger` | `#A01818` — erros e prazos vencidos |
+| **Tipografia — títulos** | Georgia, serif |
+| **Tipografia — corpo** | system-ui, sans-serif |
+| **Tema** | Duplo: `prefers-color-scheme` + toggle `data-theme` |
+
+### Telas (T1–T21)
+
+| ID | Tela | Persona | Fluxo |
+|---|---|---|---|
+| T1 | Login — autenticação UFCA | — | — |
+| T2 | Dashboard Geral | Naruto | — |
+| T3 | Assistente com IA | Sakura | Fluxo 1 |
+| T3b | Tutorial modal (primeiro acesso) | Sakura | Fluxo 1 |
+| T4 | Dashboard Bolsista — Meu Vínculo | Sakura | Fluxo 2 |
+| T4b | Prazo vencido — Prorrogação (US40/UC16) | Sakura | Fluxo 2 |
+| T5 | Dashboard Orientador — Meus Orientandos | Kakashi | Fluxo 2 |
+| T6 | Gestão de Eventos | Tenten | Fluxo 3 |
+| T7 | Noticiário e Oportunidades | Naruto | Fluxo 4 |
+| T8 | Kanban de Atividades | Sakura | Fluxo 2 |
+| T9 | Formulário de Relatório | Sakura | Fluxo 2 |
+| T9b | Confirmação de envio do relatório | Sakura | Fluxo 2 |
+| T10 | Revisão do relatório (orientador) | Kakashi | Fluxo 2 |
+| T11 | Detalhe do evento | Naruto | Fluxo 3 |
+| T12 | Inscrição em evento | Naruto | Fluxo 3 |
+| T13 | QR Code de confirmação | Naruto | Fluxo 3 |
+| T14 | Detalhe de edital/notícia | Naruto | Fluxo 4 |
+| T15 | Formulário de candidatura a edital | Naruto | Fluxo 4 |
+| T16 | Meus Eventos | Naruto | Fluxo 3 |
+| T17 | Secretaria / Área administrativa | Iruka | — |
+| T18 | Análise e métricas | Iruka | — |
+| T19 | Notificações | Sakura | — |
+| T20 | Ajuda e suporte | Sakura | — |
+| T21 | Perfil do usuário | Sakura | — |
+
+### 4 Fluxos Interativos
+
+| Fluxo | Descrição | Telas |
+|---|---|---|
+| **Fluxo 1 — Assistente IA** | Chat com respostas baseadas em palavras-chave + indicador de digitação (1,2–1,8s); tutorial automático no primeiro acesso | T3 → T3b → T3 |
+| **Fluxo 2 — Kanban + Relatório** | Drag-and-drop de cards entre colunas (Planejado → Em Execução → Concluído); horas incrementam/decrementam automaticamente; geração e revisão do relatório | T4 → T8 → T9 → T9b → T5 → T10 → devolução/aprovação; T4b (prazo vencido) |
+| **Fluxo 3 — Eventos** | Listagem → detalhe → inscrição → confirmação por QR code; toast de sucesso | T6 → T11 → T12 → T13 |
+| **Fluxo 4 — Noticiário** | Feed de notícias e editais → detalhe → candidatura a edital | T7 → T14 → T15 |
+
+### Dados de Mock
+
+| Persona | Dado | Valor |
+|---|---|---|
+| Sakura | Projeto | PIBIC-AF — "Análise de Cultura Popular em Festivais do Ceará" |
+| Sakura | Orientador | Kakashi Hatake |
+| Sakura | Horas | 42 de 80h (período atual) |
+| Sakura | Prazo do relatório | 31/07/2026 |
+| Kakashi | Orientandos | Sakura Haruno (aguardando, 12h), Naruto Uzumaki (atrasado, 3h), Rock Lee (aprovado, 0h) |
+
+### Correções v1.1 (pós code review)
+
+| # | Problema | Correção |
+|---|---|---|
+| 1 | T4b inacessível — `isPast=false` constante, sem rota | Criado `renderT4b()` + `solicitarProrrogacao()` + botão demo em T9 |
+| 2 | Kanban inflava horas ao mover card para fora de "Concluído" | Adicionado decremento com `Math.max(0, ...)` |
+| 3 | "Sakura Haruno" hardcoded em T9b | Substituído por `PERSONAS[S.persona].name` |
+| 4 | Checkbox "não mostrar tutorial" não funcionava | `closeTutorial()` lê o checkbox e reseta `tutorialDone=false` se desmarcado |
+| 5 | Badge "Aguardando revisão" hardcoded em T10 | Mapa dinâmico `revSt`/`revLbl` por `o.st` |
+| 6 | Contador de caracteres do relatório mostrava 0 com texto salvo | `afterRender` atualiza `#rel-counter` após injetar `ta.value` |
+| 7 | Iruka: "Assistente IA" duplicado na sidebar | Removido item duplicado do bloco `isS` |
+| 8 | Naruto via dados da bolsa de Sakura em "Minha Bolsa" | `isB = p==='sakura'` (Naruto removido) |
+| 9 | Kakashi: "Atividades" abria kanban da bolsista | Removido link do bloco `isO` na sidebar |
+| 10 | "12h" hardcoded para todos os orientandos em T10 | Campo `ph` adicionado a cada orientando no STATE |

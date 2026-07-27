@@ -178,7 +178,7 @@ Verificação cruzada: os artefatos produzidos são internamente consistentes?
 | Todas as US Must Have cobertas em pelo menos um wireframe/wireflow | ✅ | Wireflow de Antônio disponível: D1–D5 cobrem 37/40 US; 3 restantes (US06, US20, US37) cobertas no UCD (UC07, UC19/21) |
 | Todas as dores do Mapa de Jornada têm oportunidade mapeada para um fluxo | ✅ | Verificado nas tabelas de rastreabilidade dos dois mapas |
 | Todas as oportunidades do Mapa de Jornada mapeadas para uma US | ✅ | Colunas US nas tabelas de rastreabilidade preenchidas |
-| Todas as US mapeadas no Service Blueprint têm wireframe/tela correspondente | ⏳ | Wireflow cobre o cenário do Blueprint (P1); protótipo hi-fi pendente para verificação completa |
+| Todas as US mapeadas no Service Blueprint têm wireframe/tela correspondente | ✅ | Wireflow cobre P1; protótipo hi-fi v1.1 implementa T1–T21, cobrindo 38/40 US |
 | Service Blueprint consistente com BPMN P1 | ✅ | Seção de rastreabilidade do Blueprint confirma alinhamento |
 | Personas dos fluxos do protótipo correspondem às personas das US | ✅ | Verificado em `pesquisa/prototipos.md` |
 | RNF de desempenho (DES-02: ≤3s/≤5s) verificável no protótipo | ❌ | Indicadores de carregamento precisam estar presentes nas telas do assistente |
@@ -227,7 +227,7 @@ Ponte de rastreabilidade entre os User Stories referenciados nos Mapas de Jornad
 - [x] 3 linhas estruturais documentadas
 - [x] Pontos de falha marcados com distinção estado atual × estado futuro
 - [x] Rastreabilidade Blueprint × Mapa de Jornada × BPMN
-- [ ] Diagrama visual gerado (Miro/FigJam) — ver instruções abaixo
+- [x] Diagrama visual gerado — SVG em `uploads/service-blueprint-visual.svg`, referenciado na página do blueprint
 
 ### Artefatos de Software (Promessa 03 — Antônio Lô)
 - [x] Diagrama de Casos de Uso — 6 diagramas (Visão Geral + Pacotes A–E), 9 atores, 25 UCs — [`pesquisa/diagrama-casos-de-uso`](pesquisa/diagrama-casos-de-uso)
@@ -239,11 +239,11 @@ Ponte de rastreabilidade entre os User Stories referenciados nos Mapas de Jornad
 - [ ] Swim lanes em D3 (vínculos) e D4b (inscrição/certificação)
 
 ### Protótipos de Alta Fidelidade
-- [ ] 4 fluxos com interatividade no Figma / ferramenta hi-fi
-- [ ] Design system com componentes e estados
-- [ ] Conteúdo real (não Lorem Ipsum)
-- [ ] Responsivo mobile (bolsista usa celular — E2)
-- [ ] Link navegável publicado em `pesquisa/prototipos.md`
+- [x] 4 fluxos com interatividade — HTML + Vanilla JS SPA (Claude Artifact v1.1); Figma substituído por implementação web direta
+- [x] Design system com componentes e estados — tokens CSS (`--primary`, `--ink`, `--ground`, `--surface`, `--border`, `--success`, `--warn`, `--danger`); tema claro/escuro
+- [x] Conteúdo real (não Lorem Ipsum) — dados PIBIC-AF, orientandos, eventos e notícias da UFCA
+- [ ] Responsivo mobile (bolsista usa celular — E2) — layout sidebar otimizado para desktop; mobile pendente
+- [x] Link navegável publicado em `pesquisa/prototipos.md` — [Seção 6](pesquisa/prototipos.md) com link para o Artifact
 
 ### Validação e Verificação
 - [x] Inspeção heurística individual — pré-prototipagem (10 problemas, 1 avaliador)
