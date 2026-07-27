@@ -496,7 +496,7 @@ Mostrar paleta e princípios lado a lado:
 - 2 HTAs · Storyboard 9 quadros
 - 7 wireframes + wireflow redesenhado
 
-**Próximos passos:** prototipagem de alta fidelidade no Figma · testes de usabilidade com E1–E4 · especificação técnica da integração SIGAA
+**Próximos passos:** testes de usabilidade com E1–E4 sobre o protótipo hi-fi · especificação técnica da integração SIGAA · implementação do MVP
 
 > **O que mudou:** conclusão atualizada para 40 US (era 37) e lista de artefatos expandida com Mapa de Jornada.
 

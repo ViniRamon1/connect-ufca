@@ -68,8 +68,6 @@ O assistente não é um FAQ. Ele conhece o perfil do usuário logado, seus vínc
 
 ## Stack tecnológica sugerida (visão de produto)
 
-> Ainda não definida formalmente. Referência para discussão futura.
-
 - **Frontend:** React + TypeScript (web) / PWA (mobile)
 - **Backend:** Java Spring Boot ou Node.js
 - **IA:** integração via API (OpenAI, Anthropic ou similar)

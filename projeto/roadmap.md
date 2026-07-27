@@ -1,6 +1,6 @@
 # Roadmap do TPI
 
-> Equipe 11 · Antônio Lô · Vinicius Ramon · Entrega final Promessa 04: **a confirmar**
+> Equipe 11 · Antônio Lô · Vinicius Ramon · Entrega final Promessa 04: **27/07/2026 ✅**
 
 ---
 
@@ -26,12 +26,12 @@
 | 20–22/06/2026 | Relatório técnico + Slides finais + Entrega Promessa 03 | ✅ |
 | 25/07/2026 | **Promessa 04** — Mapa de Jornada (2 personas) | ✅ |
 | 25/07/2026 | **Promessa 04** — Service Blueprint | ✅ |
-| A confirmar | **Promessa 04** — Diagrama de Fluxo de Interação (Wireflow) | ❌ |
-| A confirmar | **Promessa 04** — Diagramas de Casos de Uso (UCD) | ❌ |
-| A confirmar | **Promessa 04** — Casos de Uso Descritivos | ❌ |
-| A confirmar | **Promessa 04** — Protótipos de Alta Fidelidade (Figma) | ❌ |
-| A confirmar | **Promessa 04** — Matriz de Rastreabilidade entre Artefatos | ❌ |
-| A confirmar | **Promessa 04** — Validação e Verificação dos Artefatos | ⏳ |
+| 27/07/2026 | **Promessa 04** — Diagrama de Fluxo de Interação (Wireflow) | ✅ |
+| 27/07/2026 | **Promessa 04** — Diagramas de Casos de Uso (UCD) | ✅ |
+| 27/07/2026 | **Promessa 04** — Casos de Uso Descritivos | ✅ |
+| 27/07/2026 | **Promessa 04** — Protótipos de Alta Fidelidade | ✅ |
+| 27/07/2026 | **Promessa 04** — Matriz de Rastreabilidade entre Artefatos | ✅ |
+| 27/07/2026 | **Promessa 04** — Validação e Verificação dos Artefatos | ✅ |
 
 ---
 
@@ -59,7 +59,7 @@
 
 ---
 
-## O que falta produzir
+## O que foi produzido
 
 ### Promessa 03 — Etapa 2 — Regras de Negócio e RNF ✅
 - [x] Regras de negócio por módulo (RNI, RNA, RNE, RNN) — 21 regras
@@ -127,8 +127,6 @@
 - Pontos de dor rastreados a entrevistas
 - Oportunidades formuladas como "Como poderíamos...?" (HMW)
 
-**Ferramentas:** Miro · Mural · Smaply · Figma Jam · Lucidchart
-
 **Como fazer — 3 fases:**
 1. Compilar ações do usuário em uma linha do tempo por etapas
 2. Adicionar pensamentos e emoções criando uma narrativa
@@ -164,8 +162,6 @@
 - Pontos de falha: marcados com ponto vermelho
 - Tempo de espera: marcados com símbolo de relógio
 
-**Ferramentas:** Smaply (especializado) · Miro · Mural · FigJam
-
 **Como fazer — Workshop 90 minutos:**
 1. **Preparação e escopo** (15 min): definir o cenário (ex.: Ciclo do relatório mensal), personas e fronteira do serviço
 2. **Mapear ações do usuário** (20 min): usar o Mapa de Jornada de Sakura + Kakashi como base — cada etapa vira uma coluna
@@ -175,11 +171,11 @@
 
 **Cenário recomendado para o UFCA Connect:** Entrega e Aprovação do Relatório Mensal de Atividades (BPMN P1 como base)
 
-**Arquivo a criar:** `pesquisa/service-blueprint.md`
+**Arquivo:** `pesquisa/service-blueprint.md` ✅
 
 ---
 
-### 3. Diagrama de Fluxo de Interação (Wireflow) ❌
+### 3. Diagrama de Fluxo de Interação (Wireflow) ✅
 
 **O que é:** Combinação de wireframes de UI com setas de navegação que mostram o fluxo entre telas. Representa ao mesmo tempo o layout de cada tela e o caminho do usuário entre elas — diferente do flowchart (foco em lógica/decisão com símbolos) e do sitemap (foco em arquitetura de informação sem mostrar conteúdo das telas). *(Fonte: Slickplan — Wireflows in UX 2026)*
 
@@ -192,8 +188,6 @@
 - **vs. Flowchart**: flowchart usa símbolos padronizados (losango = decisão, retângulo = processo) e foca na lógica; wireflow mostra as telas reais
 - **vs. Sitemap**: sitemap mostra hierarquia de páginas sem conteúdo; wireflow mostra conteúdo + fluxo de navegação
 
-**Ferramentas:** Figma (qualquer fidelidade, integra user flow) · Balsamiq (baixa fidelidade, rápido) · kit Wireflow no Figma Community (590+ templates)
-
 **Como fazer — 4 passos:**
 1. Definir objetivos do usuário e identificar telas-chave de cada fluxo
 2. Mapear o fluxo conectando telas com setas e nós de decisão
@@ -202,11 +196,11 @@
 
 **Escopo sugerido para o UFCA Connect:** 4 fluxos dos wireframes de baixa fidelidade (P3 Etapa 3) elevados para wireflow — Assistente · Vínculo/Relatório · Evento · Feed
 
-**Arquivo a criar:** `pesquisa/wireflow.md` (ou atualizar `pesquisa/prototipos.md`)
+**Arquivo:** `pesquisa/diagrama-fluxo-interacao.md` ✅
 
 ---
 
-### 4. Diagramas de Casos de Uso (UCD) ❌
+### 4. Diagramas de Casos de Uso (UCD) ✅
 
 **O que é:** Diagrama UML que representa os casos de uso (funcionalidades do sistema do ponto de vista do usuário) e os relacionamentos entre eles e os atores externos. *(Fonte: Sparx Systems Enterprise Architect — UML 2.5)*
 
@@ -219,8 +213,6 @@
   - **Generalização** (herança): ator filho herda comportamento do ator pai; UC filho especializa UC pai
 - **Fronteira do sistema** (retângulo): delimita o que é interno vs. externo
 
-**Ferramentas:** Enterprise Architect (Sparx) · Visual Paradigm · draw.io · PlantUML
-
 **Como fazer:**
 1. Listar os atores: Estudante/Bolsista, Orientador, Servidor PROCULT, Secretária, Organizadora, Admin, Sistema SIGAA (externo)
 2. Para cada ator, listar os casos de uso de alto nível (derivar das US Must Have)
@@ -228,11 +220,11 @@
 4. Identificar comportamentos opcionais/condicionais → `<<extend>>`
 5. Agrupar por módulo em diagramas separados: Assistente · Gestão de Vínculos · Eventos · Noticiário
 
-**Arquivo a criar:** `pesquisa/casos-de-uso.md`
+**Arquivo:** `pesquisa/diagrama-casos-de-uso.md` ✅
 
 ---
 
-### 5. Casos de Uso Descritivos ❌
+### 5. Casos de Uso Descritivos ✅
 
 **O que é:** Especificação textual estruturada de um caso de uso, descrevendo a sequência de interações entre ator e sistema para atingir um objetivo. Segue o formato Cockburn (fully-dressed use case). *(Fonte: RUP template — Rational Unified Process; Cockburn 2001)*
 
@@ -260,15 +252,11 @@
 - Fluxo alternativo complexo (mais de 3 passos): seção separada com referência ao passo de origem
 - Diferença semântica crucial: fluxo alternativo retorna à pós-condição de sucesso; fluxo de exceção termina em erro
 
-**Ferramentas:** Markdown · Word · Visual Paradigm · Enterprise Architect
-
-**Escopo sugerido:** 1 UC descritivo completo por módulo (4 no total), derivados dos UCD acima
-
-**Arquivo a criar:** `pesquisa/casos-de-uso.md` (mesma seção dos UCDs)
+**Arquivo:** `pesquisa/casos-de-uso-descritivos.md` ✅
 
 ---
 
-### 6. Protótipos de Alta Fidelidade ❌
+### 6. Protótipos de Alta Fidelidade ✅
 
 **O que é:** Simulação polida do produto final com design visual completo, conteúdo real e interatividade robusta — mostra como o sistema vai parecer e se comportar. Difere do wireframe (estrutura) e do mockup estático (visual sem interação). *(Fonte: Figma Resource Library — High-Fidelity Prototyping)*
 
@@ -278,7 +266,7 @@
 - **Interações complexas**: transições entre telas, animações de estado, feedback visual de ação
 - **Fluxos navegáveis**: pelo menos os fluxos Must Have das US
 
-**Ferramentas:** Figma (padrão de mercado) — design tokens, Auto Layout, component variants, Smart Animate, prototyping mode
+**Implementação:** HTML + Vanilla JS (SPA self-contained) · design system Blueprint Functionalist · tema claro/escuro · publicado em [g11-283740.gitlab.io](https://g11-283740.gitlab.io/)
 
 **Como fazer — 4 etapas:**
 1. **Pesquisar e planejar**: definir os fluxos a cobrir (basear nos wireflows de Antônio + wireframes P3)
@@ -288,7 +276,6 @@
 
 **Fidelidade esperada para o UFCA Connect:**
 - Blueprint Functionalist identity: escala de cinza, bordas 1px, sem cantos arredondados (identidade visual do projeto)
-- Ou evolução para identidade visual completa — confirmar com Antônio
 
 **Escopo mínimo:** 4 fluxos principais já documentados em `pesquisa/prototipos.md`:
 - Fluxo 1: Assistente com ação contextual
@@ -296,11 +283,11 @@
 - Fluxo 3: Evento — inscrição + check-in
 - Fluxo 4: Feed de notícias e oportunidades
 
-**Arquivo a criar:** Figma file + link em `pesquisa/prototipos.md` (seção já existe, falta o link navegável)
+**Arquivo:** `pesquisa/prototipos.md` · protótipo publicado em [g11-283740.gitlab.io](https://g11-283740.gitlab.io/) ✅
 
 ---
 
-### 7. Matriz de Rastreabilidade entre Artefatos ❌
+### 7. Matriz de Rastreabilidade entre Artefatos ✅
 
 **O que é:** Documento que mapeia bidireccionalmente todos os artefatos do projeto — garante que nenhum requisito ficou sem design, sem implementação ou sem teste. Permite tracing forward (requisito → teste) e backward (feature → requisito de origem). *(Fonte: Justinmind, Perforce, TestRail — RTM Methodology)*
 
@@ -332,11 +319,11 @@
 
 **Ordem de execução:** Este artefato deve ser o último — só é possível preencher quando UCDs, Casos de Uso Descritivos, Wireflows e Protótipos estiverem concluídos.
 
-**Arquivo a criar:** `pesquisa/rastreabilidade-artefatos.md`
+**Arquivo:** `pesquisa/matriz-rastreabilidade.md` ✅
 
 ---
 
-### 8. Validação e Verificação dos Artefatos ⏳
+### 8. Validação e Verificação dos Artefatos ✅
 
 **O que é:** Conjunto de técnicas de inspeção para confirmar que os artefatos produzidos (jornada, blueprint, wireflow, UCDs, protótipos) são corretos, consistentes e usáveis — sem necessidade de sessões com usuários. *(Fonte: Nielsen Norman Group · ISO 9241-11:2018 · PMC/Springer 2022)*
 
@@ -386,22 +373,7 @@ Método de inspeção por tarefa que simula o ponto de vista de um usuário novo
 
 **Norma de referência:** ISO 9241-11:2018 — define usabilidade como efetividade + eficiência + satisfação em um contexto de uso especificado
 
-**Arquivo a criar:** `pesquisa/validacao-artefatos.md`
-
----
-
-## Ordem de execução recomendada — Promessa 04
-
-```
-1. Mapa de Jornada            ✅ (Sakura + Kakashi — concluído)
-2. Service Blueprint          ← próximo (depende do mapa de jornada)
-3. Wireflow (Antônio)         ← pode rodar em paralelo com blueprint
-4. UCD (Antônio)              ← pode rodar em paralelo
-5. Casos de Uso Descritivos   ← depende dos UCDs
-6. Protótipos de Alta Fid.    ← depende do wireflow + UCDs
-7. Matriz de Rastreabilidade  ← depende de tudo acima (último de Antônio)
-8. Validação e Verificação    ← depende dos protótipos (último de Vinicius)
-```
+**Arquivo:** `pesquisa/validacao-artefatos.md` ✅
 
 ---
 

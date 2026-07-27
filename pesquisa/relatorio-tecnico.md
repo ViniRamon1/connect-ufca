@@ -804,12 +804,9 @@ Os artefatos produzidos neste Marco 01 constituem a base de especificação comp
 - As entrevistas foram conduzidas com 4 participantes, limitando a generalização dos achados para outros cursos e campi da UFCA
 - O protótipo de baixa fidelidade não foi submetido a teste de usabilidade com os participantes originais das entrevistas
 - A integração técnica com o SIGAA não foi especificada em nível de API neste Marco
-- A tela T5 (Dashboard do Orientador) foi marcada como condicional no wireflow — protótipo pendente de geração completa
-
 ### 10.4 Trabalhos Futuros
 
-- Prototipagem de alta fidelidade no Figma com design system visual completo (cores, tipografia, ícones)
-- Sessões de teste de usabilidade com E1–E4 sobre o protótipo interativo (avaliação da curva de aprendizado — RNF-USA-01)
+- Sessões de teste de usabilidade com E1–E4 sobre o protótipo hi-fi interativo (avaliação da curva de aprendizado — RNF-USA-01)
 - Especificação técnica da integração com o SIGAA (SSO institucional — RNF-SEG-01, perfil pré-preenchido — US27)
 - Implementação do MVP: módulo Assistente com IA (US01–US06) + Gestão de Vínculo (US07–US15, US30–US32, US39)
 
