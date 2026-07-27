@@ -21,7 +21,7 @@ Um mesmo indivíduo pode ocupar mais de um papel simultaneamente (ex.: um Bolsis
 | **SIGAA** | Secundário — sistema externo | Sistema acadêmico institucional oficial; fornece dados de matrícula e histórico para pré-preenchimento de perfil |
 | **Sistema de E-mail** | Secundário — sistema externo | Canal de notificações automáticas, independente do assistente; dispara os alertas proativos do sistema |
 
-> **Pendência (v1.0):** O Administrador Geral está declarado como ator mas nenhum caso de uso foi especificado exclusivamente para esse perfil. Em revisão futura, especificar UCs de gestão de usuários, permissões e auditoria de sistema — ou remover o ator do diagrama caso o escopo de MVP não o contemple.
+> **v1.1:** UC26–UC28 especificados no Pacote F (ver Diagrama 7 abaixo). O Administrador Geral tem acesso irrestrito a todos os módulos via herança; os casos de uso exclusivos cobrem gestão de contas, auditoria e configuração global.
 
 ---
 
@@ -153,11 +153,25 @@ Cobre o consumo do feed institucional e a publicação de conteúdo pelo secret�
 
 ---
 
+## Diagrama 7 — Pacote F: Administração do Sistema
+
+Cobre o ciclo de vida das contas da plataforma, a auditoria de ações críticas e a manutenção dos parâmetros globais — operados exclusivamente pelo Administrador Geral. O ator tem acesso irrestrito a todos os pacotes via herança (generalização de Usuário Autenticado); os UCs abaixo são os exclusivos do perfil.
+
+**Casos de uso:** `UC26` · `UC27` · `UC28`
+
+| UC | Nome | Ator principal | Relações |
+|---|---|---|---|
+| UC26 | Gerenciar Usuários e Permissões | Administrador Geral | UC26 `«include»` UC27 (toda alteração registrada no log, `RNAdm01`) |
+| UC27 | Consultar Logs de Auditoria do Sistema | Administrador Geral | Incluído por UC26 e UC28 |
+| UC28 | Configurar Parâmetros Globais do Sistema | Administrador Geral | UC28 `«include»` UC27 (`RNAdm03`) |
+
+---
+
 ## Referências Cruzadas
 
 | Artefato | Link |
 |---|---|
-| Especificação detalhada de cada UC | [Casos de Uso Descritivos](pesquisa/casos-de-uso-descritivos) |
+| Especificação detalhada de cada UC (incluindo UC26–UC28) | [Casos de Uso Descritivos](pesquisa/casos-de-uso-descritivos) |
 | Rastreabilidade UC ↔ US ↔ BPMN | [Matriz de Rastreabilidade](pesquisa/matriz-rastreabilidade) |
 | Fluxos de interação detalhados | [Diagrama de Fluxo de Interação](pesquisa/diagrama-fluxo-interacao) |
 | Processos BPMN por pacote | [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade) |

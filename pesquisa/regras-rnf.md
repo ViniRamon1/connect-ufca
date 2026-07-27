@@ -29,6 +29,17 @@ As regras de negócio expressam restrições e invariantes que o sistema deve ga
 | RNA04 | PDF gerado somente após aprovação | Aprovação formal do relatório mensal pelo orientador | PDF consolidado gerado automaticamente; disponibilizado em até 5 min | US13 |
 | RNA05 | Devolução exige observação mínima | Orientador tenta devolver relatório | Bloqueado se observação < 20 caracteres; campo de texto com contagem visível | US11 |
 | RNA06 | Prorrogação exige protocolo | Orientador aciona prorrogação de relatório com prazo expirado | Sistema gera protocolo automático à ProEx; relatório permanece bloqueado até resposta institucional | US40 |
+| RNA07 | Fallback de integração SIGAA | Integração SIGAA indisponível durante pré-preenchimento de perfil | Campos mantidos em branco para preenchimento manual; usuário informado da indisponibilidade; acesso ao sistema não bloqueado | US27 |
+| RNA08 | Campos obrigatórios de tarefa no kanban | Criação de nova tarefa pelo orientador | Tarefa exige título, responsável, prazo e categoria — envio bloqueado com destaque dos campos ausentes | US09 |
+| RNA09 | Retenção e notificação de mensagens do canal | Mensagem enviada no canal orientador–bolsista | Registrada com timestamp e remetente; retida pelo período do vínculo + 12 meses após encerramento; destinatário notificado por e-mail em até 5 min | US38 |
+
+### Módulo Administração do Sistema
+
+| ID | Regra | Condição | Consequência | UC |
+|---|---|---|---|---|
+| RNAdm01 | Alterações de perfil e permissão rastreadas | Administrador Geral cria, edita, desativa ou remove conta ou permissão | Registro imediato no log de auditoria com timestamp, ator, usuário afetado e estado anterior/posterior | UC26 |
+| RNAdm02 | Retenção de logs de auditoria | Geração de qualquer entrada no log | Log retido por no mínimo 12 meses; não editável nem excluível pelo Administrador; backup automático | UC27 |
+| RNAdm03 | Confirmação obrigatória para parâmetros críticos | Edição de parâmetros globais (SMTP, endpoint SIGAA, intervalos de notificação) | Modal exibe resumo das mudanças; alteração só salva após confirmação explícita; registrada no log | UC28 |
 
 ### Módulo Gestão de Eventos
 

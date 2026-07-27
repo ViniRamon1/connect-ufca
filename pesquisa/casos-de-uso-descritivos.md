@@ -132,9 +132,7 @@ Casos de uso comuns a todos os perfis, referentes ao acesso ao sistema e à gest
 - **FE1** (passo 2) — SIGAA indisponível ou integração não configurada: o sistema mantém o preenchimento manual e informa que a sincronização automática não está disponível.
 - **FE2** (passo 3) — Matrícula não localizada ou dado divergente: o sistema exibe um alerta e mantém os campos em branco para preenchimento manual.
 
-**Regras Associadas:** —
-
-> **Pendência (v1.0):** Nenhuma regra de negócio formal (RNI/RNA/RNE/RNN) associada a este UC. A especificação técnica da integração API com o SIGAA está pendente — limitação registrada no Relatório Técnico § 10.2. Em revisão futura, formalizar como RNI.
+**Regras Associadas:** `RNA07`
 
 ---
 
@@ -359,9 +357,7 @@ O pacote mais extenso do sistema: cobre o ciclo completo de bolsas, estágios e 
 3. O sistema registra a tarefa na coluna "A fazer" e no histórico de alterações.
 4. O bolsista responsável visualiza a nova tarefa em seu kanban (→ UC13).
 
-**Regras Associadas:** —
-
-> **Pendência (v1.0):** Sem RNA formal associada. A estrutura de campos do Kanban está documentada na seção 4.2 da Documentação Consolidada. Candidato a RNA em revisão futura (ex.: RNK-01 — toda tarefa deve ter responsável, prazo e categoria obrigatórios).
+**Regras Associadas:** `RNA08`
 
 ---
 
@@ -433,9 +429,7 @@ O pacote mais extenso do sistema: cobre o ciclo completo de bolsas, estágios e 
 3. O sistema registra a mensagem no histórico do canal, associado ao vínculo.
 4. A outra parte visualiza a mensagem em sua próxima visita ao canal.
 
-**Regras Associadas:** —
-
-> **Pendência (v1.0):** Sem RNA formal associada. O requisito qualitativo de substituição de canais informais está descrito no Relatório Técnico § 8.1. Candidato a RNA em revisão futura (ex.: RNC-01 — mensagens devem ficar restritas ao canal do vínculo vinculante).
+**Regras Associadas:** `RNA09`
 
 ---
 
@@ -701,12 +695,98 @@ Cobre o consumo do feed institucional personalizado e a publicação de conteúd
 
 ---
 
+## Pacote F — Administração do Sistema
+
+Casos de uso exclusivos do Administrador Geral, cobrindo o ciclo de vida de contas, a auditoria de ações críticas e a configuração de parâmetros globais da plataforma.
+
+---
+
+### UC26 — Gerenciar Usuários e Permissões
+
+**Objetivo:** Permitir que o Administrador Geral crie, edite, desative ou remova contas de usuário e atribua perfis de acesso.
+
+| | |
+|---|---|
+| **Ator principal** | Administrador Geral |
+| **Atores secundários** | — |
+| **Pré-condições** | Autenticado como Administrador Geral |
+| **Pós-condições** | Conta criada, atualizada ou desativada; alteração registrada no log de auditoria (→ UC27) |
+
+**Fluxo Principal**
+
+1. O Administrador acessa a tela de gestão de usuários.
+2. O Administrador localiza o usuário por nome, matrícula ou perfil.
+3. O Administrador edita dados cadastrais e/ou atribui ou remove perfis de acesso.
+4. O sistema valida as alterações e solicita confirmação.
+5. O sistema salva as alterações e registra a ação no log (`RNAdm01`).
+
+**Fluxos Alternativos**
+
+- **FA1** (passo 2) — Usuário não localizado: o Administrador cria nova conta informando CPF, nome e e-mail institucional; o sistema gera credenciais e envia e-mail de ativação.
+
+**Fluxos de Exceção**
+
+- **FE1** (passo 3) — Remoção da única conta Administrador ativa: bloqueada com mensagem "Deve existir ao menos um Administrador Geral ativo no sistema".
+
+**Regras Associadas:** `RNAdm01`
+
+---
+
+### UC27 — Consultar Logs de Auditoria do Sistema
+
+**Objetivo:** Fornecer ao Administrador Geral visibilidade sobre ações críticas realizadas na plataforma, com possibilidade de exportação para conformidade.
+
+| | |
+|---|---|
+| **Ator principal** | Administrador Geral |
+| **Atores secundários** | — |
+| **Pré-condições** | Autenticado como Administrador Geral |
+| **Pós-condições** | Log exibido com filtros aplicados; exportação gerada se solicitada |
+
+**Fluxo Principal**
+
+1. O Administrador acessa o painel de auditoria.
+2. O Administrador filtra por período, tipo de ação (login · aprovação · publicação · alteração de permissão) ou usuário.
+3. O sistema exibe a lista de registros com timestamp, ator, tipo e descrição.
+4. O Administrador exporta os registros em CSV se necessário.
+
+**Regras Associadas:** `RNAdm02`
+
+---
+
+### UC28 — Configurar Parâmetros Globais do Sistema
+
+**Objetivo:** Permitir que o Administrador Geral ajuste configurações técnicas globais sem necessidade de deploy.
+
+| | |
+|---|---|
+| **Ator principal** | Administrador Geral |
+| **Atores secundários** | — |
+| **Pré-condições** | Autenticado como Administrador Geral |
+| **Pós-condições** | Parâmetros atualizados; alteração registrada no log de auditoria |
+
+**Fluxo Principal**
+
+1. O Administrador acessa as configurações do sistema.
+2. O Administrador edita parâmetros: URL do SIGAA, credenciais SMTP, intervalos de alerta D-3 e de inatividade, limites de tamanho de arquivo.
+3. O sistema exibe modal de confirmação com resumo das mudanças (`RNAdm03`).
+4. O Administrador confirma; o sistema aplica e registra no log.
+
+**Fluxos de Exceção**
+
+- **FE1** (passo 2) — Parâmetro inválido (URL malformada, credencial SMTP incorreta): sistema bloqueia o salvamento e destaca o campo com mensagem de erro.
+
+**Regras Associadas:** `RNAdm03`
+
+---
+
 ## Referências Cruzadas
 
 | Regra | Descrita em |
 |---|---|
 | `RNI01`–`RNI05` | Regras do Assistente com IA — [Regras de Negócio e RNF](pesquisa/regras-rnf) |
-| `RNA01`–`RNA06` | Regras de Gestão de Vínculos — [Regras de Negócio e RNF](pesquisa/regras-rnf) |
+| `RNA01`–`RNA09` | Regras de Gestão de Vínculos e Integrações — [Regras de Negócio e RNF](pesquisa/regras-rnf) |
+| `RNAdm01`–`RNAdm03` | Regras de Administração do Sistema — [Regras de Negócio e RNF](pesquisa/regras-rnf) |
 | `RNE01`–`RNE05` | Regras de Gestão de Eventos — [Regras de Negócio e RNF](pesquisa/regras-rnf) |
 | `RNN01`–`RNN05` | Regras do Noticiário — [Regras de Negócio e RNF](pesquisa/regras-rnf) |
 | `RNF-*` | Requisitos Não Funcionais — [Regras de Negócio e RNF](pesquisa/regras-rnf) |

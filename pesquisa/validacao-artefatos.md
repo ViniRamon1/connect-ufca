@@ -181,11 +181,11 @@ Verificação cruzada: os artefatos produzidos são internamente consistentes?
 | Todas as US mapeadas no Service Blueprint têm wireframe/tela correspondente | ✅ | Wireflow cobre P1; protótipo hi-fi v1.1 implementa T1–T21, cobrindo 38/40 US |
 | Service Blueprint consistente com BPMN P1 | ✅ | Seção de rastreabilidade do Blueprint confirma alinhamento |
 | Personas dos fluxos do protótipo correspondem às personas das US | ✅ | Verificado em `pesquisa/prototipos.md` |
-| RNF de desempenho (DES-02: ≤3s/≤5s) verificável no protótipo | ❌ | Indicadores de carregamento precisam estar presentes nas telas do assistente |
-| RNF de acessibilidade (USA-01: WCAG 2.1 AA) verificável no protótipo | ⏳ | Verificar contraste de cores e atributos ARIA no protótipo hi-fi |
-| Casos de uso descritivos consistentes com User Stories | ✅ | UC01–UC25 mapeados na [Matriz de Rastreabilidade](pesquisa/matriz-rastreabilidade); 3 UCs sem RNA formal identificados (UC04, UC12, UC15) — pendências documentadas |
+| RNF de desempenho (DES-02: ≤3s/≤5s) verificável no protótipo | ✅ | Indicador de digitação (1,2–1,8s) implementado em T3 (Fluxo 1); timeout de 3 s documentado em `pesquisa/prototipos.md` § Fluxos |
+| RNF de acessibilidade (RNF-ACE-01: WCAG 2.1 AA) verificável no protótipo | ⚠️ | Contraste `--ink` (#0F2745) sobre fundo: 13,5:1 ✅ · `--primary` (#1555A0) sobre branco: 7,4:1 ✅ · `--muted` corrigido de #6B82A0 (3,9:1 ❌) para #52698A (5,6:1 ✅) · `aria-label` adicionado aos botões de ícone do navbar (🔔 👤) · Verificação completa de ARIA em toda a aplicação pendente |
+| Casos de uso descritivos consistentes com User Stories | ✅ | UC01–UC28 mapeados; RNA07 (UC04), RNA08 (UC12) e RNA09 (UC15) formalizadas em v1.1 — [Regras de Negócio e RNF](pesquisa/regras-rnf) |
 | Diagramas de fluxo consistentes com BPMN e UCD | ✅ | D1–D5 alinhados com P1–P4 e UC01–UC25; swim lanes pendentes em D3 e D4b para revisão futura |
-| Ator Administrador Geral com UCs correspondentes | ❌ | Administrador Geral declarado no UCD mas sem casos de uso específicos — UC de gestão de usuários/permissões está pendente de especificação |
+| Ator Administrador Geral com UCs correspondentes | ✅ | UC26 (Gerenciar Usuários e Permissões) · UC27 (Logs de Auditoria) · UC28 (Parâmetros Globais) especificados no Pacote F — `pesquisa/diagrama-casos-de-uso` e `pesquisa/casos-de-uso-descritivos` |
 
 ---
 
@@ -234,8 +234,8 @@ Ponte de rastreabilidade entre os User Stories referenciados nos Mapas de Jornad
 - [x] Casos de Uso Descritivos — 25 UCs no formato Cockburn com fluxos, regras e relações — [`pesquisa/casos-de-uso-descritivos`](pesquisa/casos-de-uso-descritivos)
 - [x] Diagrama de Fluxo de Interação — 5 diagramas (D1–D5) com notação Blueprint Functionalist e regras de negócio — [`pesquisa/diagrama-fluxo-interacao`](pesquisa/diagrama-fluxo-interacao)
 - [x] Matriz de Rastreabilidade — 40 US + 25 RNF × 6 artefatos; análise de cobertura — [`pesquisa/matriz-rastreabilidade`](pesquisa/matriz-rastreabilidade)
-- [ ] UCs do Administrador Geral (sem cobertura — pendência v1.0)
-- [ ] RNA formal para UC04 (integração SIGAA), UC12 (kanban), UC15 (canal mensagens)
+- [x] UCs do Administrador Geral — UC26 · UC27 · UC28 especificados no Pacote F (v1.1)
+- [x] RNA formal para UC04 (RNA07 — fallback SIGAA), UC12 (RNA08 — campos obrigatórios kanban), UC15 (RNA09 — retenção e notificação de mensagens)
 - [ ] Swim lanes em D3 (vínculos) e D4b (inscrição/certificação)
 
 ### Protótipos de Alta Fidelidade
