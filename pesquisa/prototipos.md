@@ -258,7 +258,7 @@ Os wireframes de baixa fidelidade representam a estrutura da interface sem eleme
 | Campo | Valor |
 |---|---|
 | **Ferramenta** | HTML + Vanilla JS — SPA (Single-Page Application) |
-| **Publicação** | Claude Artifact — [abrir protótipo](https://claude.ai/code/artifact/4750010b-c5f0-48e9-bc1d-1787f902b2f8) |
+| **Publicação** | GitLab Page — [abrir protótipo](https://g11-283740.gitlab.io/) |
 | **Versão** | v1.1 (10 correções aplicadas após code review) |
 | **Personas cobertas** | Sakura Haruno (bolsista) · Naruto Uzumaki (estudante) · Kakashi Hatake (orientador) · Iruka Umino (servidor PROCULT) · Tenten (organizadora) |
 | **Telas implementadas** | 21 telas principais + estados: T3b (tutorial), T4b (prazo vencido), T9b (confirmação), T10 (revisão orientador), T13 (QR code) |
