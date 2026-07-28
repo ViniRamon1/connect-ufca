@@ -8,6 +8,12 @@
 
 ---
 
+## Diagrama Visual
+
+![Mapas de Jornada — UFCA Connect](../uploads/journey-map-v2.2.svg)
+
+---
+
 ## Mapa 1 — Sakura Haruno (Bolsista PROCULT)
 
 ---
