@@ -50,6 +50,7 @@ Os 4 fluxos priorizados foram selecionados com base em três critérios converge
 | Atalho "Criar tarefa para orientando" no assistente do orientador | E4: "filtrar a informação dispersa" — delegação sem sair da tela atual |
 | Indicador de carregamento obrigatório | US01: resposta em ≤ 3 s — feedback visual indispensável para tolerância ao tempo |
 | Botão "Falar com secretário" no card de erro | US05: assistente não pode ser beco sem saída |
+| Telas no hi-fi | T3 (chat principal) · T3b (tutorial modal — primeiro acesso) |
 
 ---
 
@@ -93,6 +94,7 @@ enviado → devolvido → corrigido → reenviado → aprovado
 | Validação obrigatória de horas antes do envio | E4: "campo de horas frequentemente esquecido no SIGAA" + US39 |
 | Canal formal de mensagens integrado ao sistema | E2: "comunicação via WhatsApp sem histórico" + US38 |
 | Banner persistente 3 dias antes do prazo | US30: alerta antecipado previne suspensão de bolsa |
+| Telas no hi-fi | T4 (dashboard bolsista) · T4b (prazo vencido) · T8 (kanban) · T9 (relatório) · T9b (confirmação) · T5 (orientador) · T10 (revisão) |
 
 ---
 
@@ -135,6 +137,7 @@ inscrito → lista de espera → vaga aberta → notificado (48h) → confirma �
 | Tipo de participação obrigatório na inscrição | US35: tipo reflete no texto do certificado |
 | Notificação automática de vaga com prazo de 48 h | US36: elimina monitoramento manual pelo participante |
 | UI diferencia visão operacional da visão estratégica | US20 vs US37: papéis distintos no evento (voluntário de check-in vs. organizador) |
+| Telas no hi-fi | T6 (gestão de eventos) · T11 (detalhe do evento) · T12 (inscrição) · T13 (QR code) · T16 (meus eventos) |
 
 ---
 
@@ -169,6 +172,7 @@ inscrito → lista de espera → vaga aberta → notificado (48h) → confirma �
 | Feed com filtro padrão por área do orientador pré-configurado | E4: "informe UFCA sobrecarregado" — redução de ruído sem ação manual |
 | Agregação unificada de editais de todas as pró-reitorias | E4: "cada órgão tem sua página específica" |
 | Filtros salvos entre sessões | US22: persistência no perfil do usuário |
+| Telas no hi-fi | T7 (feed principal) · T14 (detalhe de edital/notícia) · T15 (candidatura a edital) |
 
 ---
 
@@ -342,3 +346,14 @@ Os wireframes de baixa fidelidade representam a estrutura da interface sem eleme
 | 8 | Naruto via dados da bolsa de Sakura em "Minha Bolsa" | `isB = p==='sakura'` (Naruto removido) |
 | 9 | Kakashi: "Atividades" abria kanban da bolsista | Removido link do bloco `isO` na sidebar |
 | 10 | "12h" hardcoded para todos os orientandos em T10 | Campo `ph` adicionado a cada orientando no STATE |
+
+### Correções v1.2 (pós inspeção CAEQ + AH — P05)
+
+Arquivo: `uploads/ufca-connect-prototipo-v1.2.html`
+
+| # | Problema (inspeção) | Sev. | Correção |
+|---|---|:---:|---|
+| C03 | `addActivity()` com fallback silencioso `\|\|4` — horas 0 aceitas sem aviso | 3 | Substituído por validação explícita com `toast()` e `focus()` no campo; mensagem: "Informe as horas trabalhadas — a atividade não pode ter 0 horas." |
+| H02 | Badge numérico no sidebar do orientador sem contexto (exibia "1" sem explicação) | 3 | Parâmetro `badgeTitle` adicionado a `item()`; badge exibe `title="X relatório(s) aguardando revisão"` no hover |
+| H04 | Tela de correção (status `devolvido`) não destacava visualmente o campo a editar | 3 | Textarea com borda e box-shadow vermelhos quando `devolvido`; `afterRender` adiciona auto-scroll ao card de feedback |
+| H08 | `renderOrientador()` sem campo de busca — inviável com 10+ orientandos | 3 | Campo de busca em tempo real adicionado; função `filterOrientandos()` filtra linhas da tabela por nome/projeto |

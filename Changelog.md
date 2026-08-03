@@ -1,5 +1,34 @@
 # Histórico de Versões
 
+## v2.1.0 — Promessa 05 · Inspeção de Usabilidade · Protótipo v1.2
+**Data:** 03/08/2026
+**Autor:** Vinicius Ramon
+**Tag:** `promessa-05`
+
+### O que foi feito
+- **Inspeção de Usabilidade (CAEQ + AH):** 18 problemas identificados no protótipo hi-fi v1.1 — 4 Sev. 3 · 13 Sev. 2 · 1 Sev. 1 — `pesquisa/inspecao-usabilidade`
+- **Registro de Inconsistências:** 13 inconsistências documentadas entre artefatos (I01–I13) com correção aplicada e rastreabilidade de versão — `pesquisa/registro-inconsistencias`
+- **Registro de Problemas de Usabilidade:** todos os 18 problemas com evidência de código dos 4 corrigidos em v1.2 — `pesquisa/registro-problemas-usabilidade`
+- **Protótipo Hi-Fi v1.2:** 4 correções Sev. 3 aplicadas — validação de horas (C03), badge de pendentes com tooltip (H02), destaque de campo na tela de correção (H04), busca na lista de orientandos (H08) — `uploads/ufca-connect-prototipo-v1.2.html`
+- **Rastreabilidade:** linha "Telas no hi-fi" adicionada à seção de decisões de design de cada fluxo em `pesquisa/prototipos`
+
+---
+
+## v2.0.0 — Promessa 04 · Protótipo Hi-Fi · Mapa de Jornada v2.2 · Service Blueprint
+**Data:** 28/07/2026
+**Autores:** Vinicius Ramon · Antônio Lô
+**Tag:** `promessa-04`
+
+### O que foi feito
+- **Mapa de Jornada v2.2:** dois mapas completos (Sakura 8 etapas · Kakashi 9 etapas) com curva emocional, rastreabilidade US e diagrama SVG — `pesquisa/jornada-usuario`
+- **Service Blueprint v1.0:** 8 etapas · 5 camadas · 3 linhas estruturais · diagrama SVG — `pesquisa/service-blueprint`
+- **Protótipo Hi-Fi v1.1:** SPA HTML + JS com 21 telas, 4 fluxos interativos, design system com tokens CSS, publicado em `https://g11-283740.gitlab.io/` — `pesquisa/prototipos`
+- **Validação e Verificação:** HE individual pré-prototipagem (10 problemas) + Cognitive Walkthrough dos Fluxos 1 e 2 (6 problemas) — `pesquisa/validacao-artefatos`
+- **Artefatos de Antônio Lô:** UC26–UC28 (Administrador Geral) · RNA07–RNA09 · Diagramas de Fluxo de Interação D1–D5 · Wireflow integrado ao wiki
+- **Declaração de IA:** formalizada em `projeto/declaracao-ia`
+
+---
+
 ## v1.9.0 — Reorganização da Wiki · US38–US40 · Rastreabilidade Completa
 **Data:** 18/06/2026  
 **Autores:** Vinicius Ramon · Antônio Lô  

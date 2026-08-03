@@ -33,6 +33,9 @@
 - [Service Blueprint](pesquisa/service-blueprint)
 - [Protótipos](pesquisa/prototipos)
 - [Validação e Verificação](pesquisa/validacao-artefatos)
+- [Inspeção de Usabilidade](pesquisa/inspecao-usabilidade)
+- [Registro de Inconsistências](pesquisa/registro-inconsistencias)
+- [Registro de Problemas](pesquisa/registro-problemas-usabilidade)
 - [Relatório Técnico](pesquisa/relatorio-tecnico)
 
 **Processo**
