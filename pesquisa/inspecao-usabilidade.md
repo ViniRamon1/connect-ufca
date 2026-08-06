@@ -143,6 +143,13 @@ Problemas identificados na inspeção pré-protótipo (P04, base: wireframes) e 
 **Total: 4 Sev. 3 · 13 Sev. 2 · 1 Sev. 1 · 0 Sev. 4**
 **Em aberto após v1.2: 0 Sev. 3 · 13 Sev. 2 · 1 Sev. 1**
 
+```mermaid
+pie title Distribuição por severidade (18 problemas)
+    "Sev. 3 — Maior" : 4
+    "Sev. 2 — Menor" : 13
+    "Sev. 1 — Cosmético" : 1
+```
+
 ### Correções aplicadas no Protótipo v1.2
 
 **Corrigidos (Sev. 3 — todos):**
@@ -160,3 +167,22 @@ Problemas identificados na inspeção pré-protótipo (P04, base: wireframes) e 
 **Backlog v2 (Sev. 1 / nice-to-have):**
 - C08 — Feed personalizado por perfil
 - H10 — Ajuda contextual por tela
+
+```mermaid
+pie title Status dos problemas após v1.2 (18 total)
+    "Corrigidos em v1.2 (Sev. 3)" : 4
+    "Abertos — Backlog v1.3 (Sev. 2)" : 13
+    "Abertos — Backlog v2 (Sev. 1)" : 1
+```
+
+---
+
+## Próximos Passos
+
+| Prioridade | Ação | Versão alvo |
+|---|---|---|
+| Alta | Corrigir os 4 itens Sev. 2 críticos do Backlog v1.3 (C04, C05, H01, H06) | v1.3 |
+| Alta | Ampliar a inspeção para 3–5 avaliadores independentes para atingir ~75% de cobertura | P06 |
+| Média | Realizar teste de usabilidade com usuários reais (Sakura / Kakashi como personas-alvo) para validar os problemas Sev. 2 ainda abertos | P06 |
+| Média | Revisar problemas Sev. 2 restantes (C01, C02, C06, C07, H03, H05, H07, H09) e priorizar por impacto na jornada crítica (Fluxo 2 — Relatório de Atividades) | v1.4 |
+| Baixa | Implementar itens Sev. 1 nice-to-have (C08, H10) no roadmap de v2 | v2.0 |

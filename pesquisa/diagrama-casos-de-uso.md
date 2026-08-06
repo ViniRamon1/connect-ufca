@@ -159,6 +159,23 @@ Cobre o ciclo de vida das contas da plataforma, a auditoria de ações críticas
 
 **Casos de uso:** `UC26` · `UC27` · `UC28`
 
+```mermaid
+flowchart LR
+  AdminGeral["«ator»\nAdministrador Geral"]
+
+  subgraph PacoteF["Pacote F — Administração do Sistema"]
+    UC26(["UC26\nGerenciar Usuários\ne Permissões"])
+    UC27(["UC27\nConsultar Logs\nde Auditoria"])
+    UC28(["UC28\nConfigurar Parâmetros\nGlobais"])
+  end
+
+  AdminGeral --- UC26
+  AdminGeral --- UC27
+  AdminGeral --- UC28
+  UC26 -. "«include»" .-> UC27
+  UC28 -. "«include»" .-> UC27
+```
+
 | UC | Nome | Ator principal | Relações |
 |---|---|---|---|
 | UC26 | Gerenciar Usuários e Permissões | Administrador Geral | UC26 `«include»` UC27 (toda alteração registrada no log, `RNAdm01`) |

@@ -1,5 +1,33 @@
 # Histórico de Versões
 
+```mermaid
+timeline
+    title UFCA Connect — Linha do Tempo
+    section Promessa 01
+      10 Jun 2026 : v1.0.0 Concepção e contexto
+                  : v1.1.0 Onion Model · Entrevistas · Benchmarking
+                  : v1.2.0 Wiki completa
+    section Promessa 02
+      12 Jun 2026 : v1.3.0 Análise de entrevistas · HTA · Storytelling
+      15 Jun 2026 : v1.4.0 User Stories (40) · BPMN · Rastreabilidade
+                  : v1.5.0 Promessa 02 revisada · Gherkin completo
+    section Promessa 03
+      17 Jun 2026 : v1.6.0 Redução de escopo
+                  : v1.7.0 Entrevista E4 · Personas PATHY 4.1
+                  : v1.8.0 6 Personas + CHATY 2.0
+      18 Jun 2026 : v1.9.0 Wiki reorganizada · US38–US40
+    section Promessa 04
+      28 Jul 2026 : v2.0.0 Protótipo Hi-Fi v1.1 (21 telas)
+                  : Mapa de Jornada v2.2 · Service Blueprint
+                  : UCDs · Wireflow · Matriz de Rastreabilidade
+    section Promessa 05
+      03 Ago 2026 : v2.1.0 Inspeção CAEQ+AH (18 problemas)
+                  : Protótipo v1.2 (4 correções Sev. 3)
+                  : Diagramas de Atividades · Registro de Inconsistências
+```
+
+---
+
 ## v2.1.0 — Promessa 05 · Inspeção de Usabilidade · Protótipo v1.2
 **Data:** 03/08/2026
 **Autor:** Vinicius Ramon

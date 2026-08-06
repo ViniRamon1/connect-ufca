@@ -5,23 +5,18 @@ title: Arquitetura
 
 ## Visão Geral
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                      UFCA Connect                           │
-│                                                             │
-│  ┌───────────────┐  ┌─────────────────┐  ┌──────────────┐  │
-│  │  Assistente   │  │ Gestão de       │  │  Gestão de   │  │
-│  │  com IA       │  │ Vínculos        │  │  Eventos     │  │
-│  │               │  │ (Kanban +       │  │  (QR Code +  │  │
-│  │  FAQ + Ações  │  │  Relatórios)    │  │  Cert. auto) │  │
-│  └───────┬───────┘  └────────┬────────┘  └──────┬───────┘  │
-│          │                   │                  │           │
-│  ┌───────▼───────────────────▼──────────────────▼───────┐   │
-│  │           Camada compartilhada                        │   │
-│  │   Noticiário · Oportunidades · Notificações por e-mail│   │
-│  └───────────────────────────────────────────────────────┘   │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+```mermaid
+flowchart TB
+  subgraph UFCA["UFCA Connect"]
+    direction TB
+    Assistente["Assistente com IA\n(FAQ + Ações)"]
+    Vinculos["Gestão de Vínculos\n(Kanban + Relatórios)"]
+    Eventos["Gestão de Eventos\n(QR Code + Cert. auto)"]
+    Noticiario["Camada compartilhada\nNoticiário · Oportunidades · Notificações por e-mail"]
+    Assistente --> Noticiario
+    Vinculos --> Noticiario
+    Eventos --> Noticiario
+  end
 ```
 
 ---
@@ -32,24 +27,14 @@ title: Arquitetura
 
 **Três funções distintas:**
 
-```
-┌─────────────────────────────────────────────────────────┐
-│                   Assistente com IA                      │
-│                                                          │
-│  1. FAQ Institucional                                    │
-│     └─ Responde em linguagem natural sobre:             │
-│        PRAE · PRPI · PROEX · PROCULT · PROGRAD          │
-│        Editais · Prazos · Regulamentos · Eventos        │
-│                                                          │
-│  2. Copiloto do Sistema                                  │
-│     └─ Executa ações dentro da plataforma:              │
-│        Cria tasks · Move cards · Gera relatórios        │
-│        Registra horas · Abre formulários                │
-│                                                          │
-│  3. Analytics para Setores                               │
-│     └─ Dúvidas mais frequentes por setor               │
-│        Picos de demanda · Padrões de uso                │
-└─────────────────────────────────────────────────────────┘
+```mermaid
+flowchart TB
+  subgraph A["Assistente com IA"]
+    FAQ["1. FAQ Institucional\nPRAE · PRPI · PROEX · PROCULT · PROGRAD\nEditais · Prazos · Regulamentos · Eventos"]
+    Copiloto["2. Copiloto do Sistema\nCria tasks · Move cards · Gera relatórios\nRegistra horas · Abre formulários"]
+    Analytics["3. Analytics para Setores\nDúvidas mais frequentes · Picos de demanda · Padrões de uso"]
+  end
+  FAQ -.-> Copiloto -.-> Analytics
 ```
 
 **Base de conhecimento:** alimentada pelos secretários de cada setor. O assistente consulta dados em tempo real — nunca responde com informação desatualizada.
@@ -62,22 +47,9 @@ title: Arquitetura
 
 **Responsabilidade:** ciclo de vida completo de bolsas, estágios e extensão.
 
-```
-Vínculo criado
-      │
-      ▼
-┌─────────────┐     ┌──────────────┐     ┌───────────────┐
-│  Kanban     │────▶│  Relatório   │────▶│  Aprovação    │
-│  de tarefas │     │  de atividades│     │  orientador   │
-│             │     │  (retroativo) │     │               │
-└─────────────┘     └──────────────┘     └───────┬───────┘
-                                                  │
-                                                  ▼
-                                         ┌────────────────┐
-                                         │  PDF automático │
-                                         │  para entrega  │
-                                         │  institucional │
-                                         └────────────────┘
+```mermaid
+flowchart LR
+  V["Vínculo criado"] --> K["Kanban\nde tarefas"] --> R["Relatório de atividades\n(retroativo)"] --> AP["Aprovação\norientador"] --> PDF["PDF automático\npara entrega institucional"]
 ```
 
 **Perfis cobertos:** PIBIC · PIBITI · PIBIC-AF · PIVIC · PIBEX · Estagiário
@@ -90,13 +62,11 @@ Vínculo criado
 
 **Responsabilidade:** ciclo completo de eventos sem ferramentas externas.
 
-```
-Criação ──▶ Inscrições ──▶ Check-in (QR) ──▶ Certificado automático
-              │                  │
-              ▼                  ▼
-         Controle            Lista de
-         de vagas            presença
-         + espera            em tempo real
+```mermaid
+flowchart LR
+  Cr["Criação"] --> In["Inscrições"] --> CK["Check-in QR"] --> Cert["Certificado\nautomático"]
+  In --> CV["Controle de vagas\n+ lista de espera"]
+  CK --> LP["Lista de presença\nem tempo real"]
 ```
 
 **Tipos de evento:** Semana de Computação · Semana de Engenharia · Hackathons · Colóquios de pós-graduação · Palestras · Workshops

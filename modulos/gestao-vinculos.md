@@ -136,6 +136,6 @@ Pronto para submissão institucional, sem nenhuma ação manual.
 |---|---|---|
 | Relatório vencendo em 3 dias | Bolsista | Uma vez |
 | Relatório devolvido pelo orientador | Bolsista | Imediato |
-| Bolsista sem lançamento há 14 dias | Orientador | Semanal |
+| Bolsista sem lançamento há 7 dias | Orientador | Semanal |
 | Renovação de vínculo próxima (30 dias) | Bolsista + orientador | Uma vez |
 | Relatório aprovado | Bolsista | Imediato |

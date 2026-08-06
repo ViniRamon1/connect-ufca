@@ -77,6 +77,8 @@ Foco: gestão de tarefas, registro de atividades, comunicação com orientador
 
 ## Roteiro Específico — Servidor da PRAE
 
+> **Nota:** roteiro elaborado mas não executado. Nenhuma entrevista com servidor da PRAE foi realizada no escopo do TPI. O conhecimento sobre o setor foi obtido via análise documental (editais, resoluções) e entrevista indireta com estudante bolsista (E2).
+
 Foco: dúvidas repetitivas, volume de atendimento, processos manuais
 
 **Perguntas adicionais:**
@@ -118,6 +120,8 @@ Foco: inscrições, check-in, certificados, ferramentas usadas
 ---
 
 ## Roteiro Específico — Servidor da DTI
+
+> **Nota:** roteiro elaborado mas não executado. Nenhuma entrevista com servidor da DTI foi realizada no escopo do TPI. O contexto técnico-institucional foi derivado de documentação pública da UFCA e do relato do servidor da PROCULT (E3).
 
 Foco: infraestrutura, sistemas existentes, viabilidade de integração
 

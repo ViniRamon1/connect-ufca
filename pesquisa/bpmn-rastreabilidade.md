@@ -253,6 +253,58 @@ flowchart TD
 
 ---
 
+### Processo 5: Publicação e Consumo de Notícia/Edital (Noticiário)
+
+**Atores:** Secretário de Setor · Sistema · Usuário
+
+```mermaid
+flowchart TD
+    classDef sec fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    classDef s fill:#fef9c3,stroke:#ca8a04,color:#713f12
+    classDef u fill:#dcfce7,stroke:#16a34a,color:#14532d
+    classDef ev fill:#f8fafc,stroke:#475569,color:#0f172a
+    classDef gw fill:#fff7ed,stroke:#ea580c,color:#7c2d12
+
+    I1([Início]):::ev --> Sec1[Cria novo item\ntítulo · conteúdo · categoria · prazo]:::sec
+    Sec1 --> G1{Tipo de item?}:::gw
+    G1 -- Edital com prazo --> Sec2[Define data de encerramento\ne grupos-alvo]:::sec --> Sec3
+    G1 -- Notícia/Aviso --> Sec3[Clica em Publicar]:::sec
+    Sec3 --> G2{Campos obrigatórios\npreenchidos?}:::gw
+    G2 -- Não --> Sec4[Corrige campos inválidos\napontados pelo sistema]:::sec --> Sec3
+    G2 -- Sim --> S1[Publica item no feed\nfiltrado por perfil e setor]:::s
+    S1 --> S2[Dispara notificação\npor e-mail aos usuários do grupo-alvo]:::s
+    S2 --> U1[Recebe e-mail\ncom link direto ao item]:::u
+    U1 --> U2[Abre feed e\nvisualiza item]:::u
+    U2 --> G3{Item é edital\ncom prazo?}:::gw
+    G3 -- Sim --> U3[Clica em Candidatar-se\nou Saiba mais]:::u
+    U3 --> F2([Fim — ação do usuário registrada]):::ev
+    G3 -- Não --> F1([Fim — item lido]):::ev
+    S1 --> S3[Monitora prazo;\nexibe badge URGENTE\nse prazo < 7 dias]:::s
+    S3 --> S4[Arquiva item após\nencerramento do prazo]:::s
+```
+
+**Referência textual (swimlane):**
+
+| Secretário de Setor | Sistema | Usuário |
+|---|---|---|
+| ○ Cria novo item (título, conteúdo, categoria, prazo) | — | — |
+| ◇ Tipo: Edital com prazo? | — | — |
+| Sim → define data de encerramento e grupos-alvo | — | — |
+| Clica em Publicar | ◇ Campos obrigatórios preenchidos? | — |
+| Não → corrige campos apontados | — | — |
+| — | Sim → publica item no feed filtrado por perfil | — |
+| — | Dispara e-mail de notificação aos grupos-alvo | — |
+| — | — | Recebe e-mail com link direto |
+| — | — | Abre feed e visualiza item |
+| — | — | ◇ É edital com prazo? |
+| — | — | Sim → clica em Candidatar-se |
+| — | — | ● Fim — ação registrada |
+| — | — | Não → ● Fim — item lido |
+| — | Monitora prazo; exibe badge URGENTE se < 7 dias | — |
+| — | Arquiva item após encerramento | — |
+
+---
+
 ## Matriz de Rastreabilidade — Requisitos × Técnicas
 
 > Legenda: E1/E2/E3/E4 = Entrevistas · SV = Survey · BM = Benchmarking · HTA = Modelo de Tarefas · SB = Storyboard · BP = BPMN

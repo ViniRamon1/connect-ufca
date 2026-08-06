@@ -9,7 +9,7 @@
 
 | Campo | Valor |
 |---|---|
-| **Versão atual** | v1.9.0 |
+| **Versão atual** | v2.1.0 |
 | **Entrega final** | 22/06/2026 às 16h50 |
 | **Módulos** | Assistente com IA · Gestão de Vínculos · Gestão de Eventos · Noticiário |
 | **Personas** | 6 (4 com entrevista · 2 por papel no sistema) |
@@ -57,9 +57,23 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 - [Análise das Entrevistas](pesquisa/analise-entrevistas)
 - [HTA e Storytelling](pesquisa/hta-storytelling)
 - [Personas — PATHY 4.1 + CHATY 2.0](pesquisa/personas-empatia)
+- [Mapa de Empatia](pesquisa/mapa-empatia)
 - [User Stories](pesquisa/user-stories)
 - [BPMN e Rastreabilidade](pesquisa/bpmn-rastreabilidade)
 - [Regras de Negócio e RNF](pesquisa/regras-rnf)
+- [Diagrama de Casos de Uso](pesquisa/diagrama-casos-de-uso)
+- [Casos de Uso Descritivos](pesquisa/casos-de-uso-descritivos)
+- [Diagrama de Fluxo de Interação](pesquisa/diagrama-fluxo-interacao)
+- [Matriz de Rastreabilidade](pesquisa/matriz-rastreabilidade)
+- [Mapa de Jornada](pesquisa/jornada-usuario)
+- [Service Blueprint](pesquisa/service-blueprint)
+- [Protótipos](pesquisa/prototipos)
+- [Diagrama de Atividades](pesquisa/diagrama-atividades)
+- [Validação e Verificação](pesquisa/validacao-artefatos)
+- [Inspeção de Usabilidade](pesquisa/inspecao-usabilidade)
+- [Registro de Inconsistências](pesquisa/registro-inconsistencias)
+- [Registro de Problemas](pesquisa/registro-problemas-usabilidade)
+- [Relatório Técnico](pesquisa/relatorio-tecnico)
 
 ### Processo
 - [Roadmap do TPI](projeto/roadmap)
@@ -72,6 +86,8 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 
 | Versão | Data | Autor | Descrição |
 |---|---|---|---|
+| v2.1.0 | 03/08/2026 | Vinicius Ramon | Inspeção CAEQ+AH (18 problemas) · Protótipo v1.2 (4 correções Sev. 3) · Diagramas de Atividades · Registro de Inconsistências |
+| v2.0.0 | 28/07/2026 | Vinicius Ramon · Antônio Lô | Protótipo Hi-Fi v1.1 (21 telas) · Mapa de Jornada v2.2 · Service Blueprint · UCDs · Wireflow · Matriz de Rastreabilidade |
 | v1.9.0 | 18/06/2026 | Vinicius Ramon · Antônio Lô | US38–US40 · rastreabilidade completa · reorganização da wiki em pastas |
 | v1.8.0 | 17/06/2026 | Vinicius Ramon · Antônio Lô | Personas PATHY 4.1 + CHATY 2.0 — 6 personas com personagens de Naruto |
 | v1.7.0 | 17/06/2026 | Vinicius Ramon · Antônio Lô | Entrevista E4 (orientador); matriz 37×9; padrões e personas atualizados |

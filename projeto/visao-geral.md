@@ -59,10 +59,12 @@ O assistente não é um FAQ. Ele conhece o perfil do usuário logado, seus vínc
 
 | Módulo | Escopo no TPI |
 |---|---|
-| Assistente Conversacional | ✅ Escopo do TPI — pesquisa, requisitos e protótipo |
-| Noticiário e Oportunidades | ✅ Escopo do TPI |
-| Gestão de Projetos e Vínculos | 🔵 Visão de produto — documentado, fora do protótipo |
-| Gestão de Eventos | 🔵 Visão de produto — documentado, fora do protótipo |
+| Assistente Conversacional | ✅ Escopo do TPI — pesquisa, requisitos e protótipo hi-fi (T1–T3b) |
+| Noticiário e Oportunidades | ✅ Escopo do TPI — protótipo hi-fi (T7, T14, T15) |
+| Gestão de Projetos e Vínculos | ✅ Escopo do TPI — protótipo hi-fi (T4, T4b, T5, T8, T9, T9b, T10) |
+| Gestão de Eventos | ✅ Escopo do TPI — protótipo hi-fi (T6, T11, T12, T13, T16) |
+
+> **Nota (atualizado em v2.0.0 — Promessa 04):** todos os 4 módulos foram prototipados no hi-fi (SPA HTML+JS, 21 telas, publicado em [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/)). O protótipo v1.2 incorpora 4 correções Sev. 3 da inspeção de usabilidade (Promessa 05) — ver [`uploads/ufca-connect-prototipo-v1.2.html`](uploads/ufca-connect-prototipo-v1.2.html).
 
 ---
 

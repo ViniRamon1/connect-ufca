@@ -1,6 +1,6 @@
 # Roadmap do TPI
 
-> Equipe 11 · Antônio Lô · Vinicius Ramon · Entrega final Promessa 04: **27/07/2026 ✅**
+> Equipe 11 · Antônio Lô · Vinicius Ramon · Promessa 04: **27/07/2026 ✅** · Promessa 05: **03/08/2026 ✅**
 
 ---
 
@@ -32,6 +32,11 @@
 | 27/07/2026 | **Promessa 04** — Protótipos de Alta Fidelidade | ✅ |
 | 27/07/2026 | **Promessa 04** — Matriz de Rastreabilidade entre Artefatos | ✅ |
 | 27/07/2026 | **Promessa 04** — Validação e Verificação dos Artefatos | ✅ |
+| 03/08/2026 | **Promessa 05** — Inspeção de Usabilidade (CAEQ + AH) | ✅ |
+| 03/08/2026 | **Promessa 05** — Registro de Inconsistências (I01–I13) | ✅ |
+| 03/08/2026 | **Promessa 05** — Registro de Problemas de Usabilidade (18 problemas) | ✅ |
+| 03/08/2026 | **Promessa 05** — Protótipo Hi-Fi v1.2 (4 correções Sev. 3) | ✅ |
+| 03/08/2026 | **Promessa 05** — Diagramas de Atividades UML (4 fluxos) | ✅ |
 
 ---
 

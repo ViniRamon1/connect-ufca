@@ -16,6 +16,8 @@ A Universidade Federal do Cariri possui seis pró-reitorias diretamente relevant
 | Pró-Reitoria de Graduação | PROGRAD | Cursos, TCC, estágio, diplomas, regulamento |
 | Pró-Reitoria de Gestão de Pessoas | PROGEP | Servidores, capacitação, estágio probatório |
 
+> **Nota de escopo:** a PROGEP não integra os módulos do UFCA Connect. O sistema foca em estudantes, bolsistas, orientadores e servidores de atividades-fim (PRAE, PRPI, PROEX, PROCULT, PROGRAD). Processos de RH e gestão de pessoal ficam fora do escopo por decisão de produto.
+
 ---
 
 ## Fluxos Atuais e Pontos de Dor

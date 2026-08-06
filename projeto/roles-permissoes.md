@@ -11,25 +11,21 @@ O UFCA Connect distribui responsabilidades por papel, evitando sobrecarga em um 
 
 ## Hierarquia de Roles
 
-```
-Admin Geral
-    │
-    ├── Secretário PRAE
-    ├── Secretário PRPI
-    ├── Secretário PROEX
-    ├── Secretário PROCULT
-    │
-    ├── Orientador / Supervisor
-    │       └── (por vínculo)
-    │
-    ├── Organizador de Eventos
-    │
-    ├── Estudante
-    │       ├── Bolsista
-    │       ├── Estagiário
-    │       └── Extensionista
-    │
-    └── Estudante de Pós-Graduação
+```mermaid
+graph TD
+  Admin["Admin Geral"]
+  Admin --> SecPRAE["Secretário PRAE"]
+  Admin --> SecPRPI["Secretário PRPI"]
+  Admin --> SecPROEX["Secretário PROEX"]
+  Admin --> SecPROCULT["Secretário PROCULT"]
+  Admin --> Orientador["Orientador / Supervisor"]
+  Admin --> OrgEv["Organizador de Eventos"]
+  Admin --> Estudante["Estudante"]
+  Admin --> PosGrad["Estudante de Pós-Graduação"]
+  Orientador --> Vinculo["(por vínculo)"]
+  Estudante --> Bolsista["Bolsista"]
+  Estudante --> Estagiario["Estagiário"]
+  Estudante --> Extensionista["Extensionista"]
 ```
 
 ---
