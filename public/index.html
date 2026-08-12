@@ -219,6 +219,14 @@ textarea.fi{resize:vertical;min-height:100px;}
 .qr-box{text-align:center;padding:32px;}
 .qr{width:180px;height:180px;margin:0 auto 16px;background:var(--ground);border:2px solid var(--border);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:56px;}
 @media(max-width:768px){#sidebar{display:none;}#content{margin-left:0;}.kanban{grid-template-columns:1fr;}}
+@keyframes spin{to{transform:rotate(360deg);}}
+.spin{display:inline-block;animation:spin 1s linear infinite;}
+abbr.tip{border-bottom:1px dashed var(--muted);cursor:help;text-decoration:none;}
+.msg-fonte{font-size:11px;color:var(--muted);margin-top:4px;padding-left:2px;}
+.msg-fonte a{color:var(--primary);}
+.prog-legend{display:flex;gap:12px;font-size:11px;color:var(--muted);margin-top:6px;}
+.prog-legend span{display:flex;align-items:center;gap:4px;}
+.prog-legend i{width:10px;height:10px;border-radius:2px;display:inline-block;}
 </style>
 
 <!-- LOGIN -->
@@ -326,6 +334,20 @@ const S = {
   relatorioTexto: '',
 };
 
+const TIPS={
+  'PROCULT':'Programa de Bolsas Culturais — gerenciado pela ProEx/UFCA',
+  'PIBIC-AF':'Programa Institucional de Bolsas de IC para Ações Afirmativas',
+  'PIVIC':'Programa Institucional Voluntário de Iniciação Científica',
+  'PIBIC':'Programa Institucional de Bolsas de Iniciação Científica',
+  'PRPI':'Pró-Reitoria de Pesquisa e Inovação — UFCA',
+  'ProEx':'Pró-Reitoria de Extensão — UFCA',
+  'PRAE':'Pró-Reitoria de Assuntos Estudantis — UFCA',
+  'RNA':'Regra de Negócio e Ação — artefato de requisitos',
+  'SIGAA':'Sistema Integrado de Gestão de Atividades Acadêmicas',
+};
+function tip(t){return TIPS[t]?`<abbr class="tip" title="${TIPS[t]}">${t}</abbr>`:t;}
+function tipText(s){return Object.keys(TIPS).reduce((acc,k)=>acc.replace(new RegExp(`\\b${k}\\b`,'g'),tip(k)),s);}
+
 const PERSONAS = {
   sakura: {name:'Sakura Haruno',role:'Bolsista PROCULT',avatar:'🌸'},
   naruto: {name:'Naruto Uzumaki',role:'Estudante',avatar:'🍥'},
@@ -404,7 +426,7 @@ function renderSidebar(){
 
   h+=`<div style="padding:16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;">
     <div style="font-size:28px;">${PERSONAS[p].avatar}</div>
-    <div><div style="font-size:13px;font-weight:600;">${PERSONAS[p].name}</div><div style="font-size:11px;color:var(--muted);">${PERSONAS[p].role}</div></div>
+    <div><div style="font-size:13px;font-weight:600;">${PERSONAS[p].name}</div><div style="font-size:11px;color:var(--muted);">${tipText(PERSONAS[p].role)}</div></div>
   </div>`;
   h+=`<div class="sb-sec">Principal</div>`;
   h+=item('🏠','Início','dashboard');
@@ -486,7 +508,7 @@ function renderDashboard(){
   const evPend = S.eventos.filter(e=>!e.inscrito).length;
   return `<div class="page-h"><h1>Olá, ${PERSONAS[p].name.split(' ')[0]}!</h1><p>Terça-feira, 27 de julho de 2026</p></div>
   ${p==='sakura'?`<div class="stats">
-    <div class="stat"><div class="stat-val">${S.bolsa.horas}h</div><div class="stat-lbl">Horas registradas</div><div class="prog"><div class="prog-fill ${pctCls}" style="width:${pct}%"></div></div></div>
+    <div class="stat"><div class="stat-val">${S.bolsa.horas}h</div><div class="stat-lbl">Horas registradas</div><div class="prog" title="${pct.toFixed(0)}% da meta cumprida"><div class="prog-fill ${pctCls}" style="width:${pct}%"></div></div><div class="prog-legend"><span><i style="background:var(--danger);"></i>&lt;50%</span><span><i style="background:var(--warn);"></i>50–75%</span><span><i style="background:var(--primary);"></i>&gt;75%</span></div></div>
     <div class="stat"><div class="stat-val">${S.bolsa.horasMeta-S.bolsa.horas}h</div><div class="stat-lbl">Horas restantes</div></div>
     <div class="stat"><div class="stat-val">${S.bolsa.prazo.split('/')[0]}</div><div class="stat-lbl">Dias até o prazo</div></div>
     <div class="stat"><div class="stat-val">${pct}%</div><div class="stat-lbl">Progresso geral</div></div>
@@ -517,24 +539,22 @@ function renderDashboard(){
 
 /* ===================== T3 — ASSISTENTE IA ===================== */
 const BOT_RESPONSES = [
-  {k:['bolsa','procult','pibic','pivic'],r:'Sua bolsa <strong>PIBIC-AF</strong> está ativa até 31/07/2026. Você registrou <strong>42 de 80 horas</strong> (52,5%). Faltam 38 horas para completar a meta.'},
-  {k:['relat','mensal'],r:'O relatório mensal deve ser enviado até o <strong>último dia do mês</strong>. Status atual: <em>rascunho</em>. Acesse "Relatório Mensal" no menu lateral para redigir e enviar.'},
-  {k:['prazo','vencim','data'],r:'O prazo da sua bolsa é <strong>31/07/2026</strong>. O relatório mensal deve ser enviado até <strong>31/07/2026</strong>. Fique atento às datas dos editais no Noticiário.'},
-  {k:['hora','registr','ativid'],r:'Registre suas atividades diretamente no <strong>Kanban de Atividades</strong>. Arraste os cards entre as colunas (Planejado → Em Execução → Concluído). Cada card contém o tipo e carga horária.'},
-  {k:['edital','inscri','pibic 2026'],r:'O <strong>Edital PIBIC/PIVIC 2026-2027</strong> está com prazo até <strong>05/08/2026</strong> (URGENTE). Inscreva-se pelo SIGAA ou clique em "Editais" no menu. Documentação: proposta de pesquisa, histórico e carta do orientador.'},
+  {k:['bolsa','procult','pibic','pivic'],r:'Sua bolsa <strong>PIBIC-AF</strong> está ativa até 31/07/2026. Você registrou <strong>42 de 80 horas</strong> (52,5%). Faltam 38 horas para completar a meta.',f:{t:'Edital PIBIC/PIVIC 2025-2026 — PRPI/UFCA, Art. 12',u:'#'}},
+  {k:['relat','mensal'],r:'O relatório mensal deve ser enviado até o <strong>último dia do mês</strong>. Status atual: <em>rascunho</em>. Acesse "Relatório Mensal" no menu lateral para redigir e enviar.',f:{t:'Manual do Bolsista PROCULT — Seção 4.2 (Relatórios)',u:'#'}},
+  {k:['prazo','vencim','data'],r:'O prazo da sua bolsa é <strong>31/07/2026</strong>. O relatório mensal deve ser enviado até <strong>31/07/2026</strong>. Fique atento às datas dos editais no Noticiário.',f:{t:'Resolução PRPI 04/2026 — Calendário de Bolsas',u:'#'}},
+  {k:['hora','registr','ativid'],r:'Registre suas atividades diretamente no <strong>Kanban de Atividades</strong>. Arraste os cards entre as colunas (Planejado → Em Execução → Concluído). Cada card contém o tipo e carga horária.',f:{t:'Manual do Bolsista PROCULT — Seção 5.1 (Registro de Horas)',u:'#'}},
+  {k:['edital','inscri','pibic 2026'],r:'O <strong>Edital PIBIC/PIVIC 2026-2027</strong> está com prazo até <strong>05/08/2026</strong> (URGENTE). Inscreva-se pelo SIGAA ou clique em "Editais" no menu. Documentação: proposta de pesquisa, histórico e carta do orientador.',f:{t:'Edital PIBIC/PIVIC 2026-2027 — PRPI nº 12/2026',u:'#'}},
   {k:['event'],r:'Há <strong>3 eventos</strong> disponíveis: Jornada Acadêmica (15/ago), Workshop Escrita Científica (10/ago — 5 vagas!) e Seminário de IC (22/ago). Acesse "Eventos" para se inscrever.'},
   {k:['orient','kakashi'],r:'Seu orientador é <strong>Kakashi Hatake</strong>. Você pode visualizar o feedback dos relatórios aprovados ou devolvidos na tela de Relatório Mensal.'},
-  {k:['prorrog','atraso','vencid'],r:'Se o prazo do relatório expirou, clique em <strong>"Solicitar Prorrogação"</strong> na tela de relatório vencido. Um protocolo será gerado automaticamente para a ProEx (UC16 — RNA06).'},
-  {k:['senha','acesso','login','siga'],r:'Para redefinir sua senha, use a opção "Esqueci minha senha" na tela de login (UC02). Autenticação também disponível via gov.br.'},
+  {k:['prorrog','atraso','vencid'],r:'Se o prazo do relatório expirou, clique em <strong>"Solicitar Prorrogação"</strong> na tela de relatório vencido. Um protocolo será gerado automaticamente para a ProEx (UC16 — RNA06).',f:{t:'Resolução PRPI 04/2026 — Art. 18 (Prorrogação de Prazo)',u:'#'}},
+  {k:['senha','acesso','login','siga'],r:'Para redefinir sua senha, use a opção "Esqueci minha senha" na tela de login (UC02). Autenticação também disponível via gov.br.',f:{t:'Portal gov.br — Suporte à Conta Digital',u:'#'}},
   {k:['freq','duvid','comum'],r:'Dúvidas frequentes: (1) Prazo de entrega do relatório; (2) Como registrar horas; (3) Documentação para editais. Acesse "Ajuda" para o FAQ completo.'},
 ];
 
 function getBotResponse(txt){
-  const tl = txt.toLowerCase();
-  for(const r of BOT_RESPONSES){
-    if(r.k.some(k=>tl.includes(k))) return r.r;
-  }
-  return 'Não encontrei uma resposta direta para isso. Tente perguntar sobre: <strong>bolsa</strong>, <strong>relatório</strong>, <strong>prazos</strong>, <strong>atividades</strong>, <strong>editais</strong> ou <strong>eventos</strong>.';
+  const tl=txt.toLowerCase();
+  for(const r of BOT_RESPONSES){if(r.k.some(k=>tl.includes(k))) return r;}
+  return {r:'Não encontrei uma resposta direta para isso. Tente perguntar sobre: <strong>bolsa</strong>, <strong>relatório</strong>, <strong>prazos</strong>, <strong>atividades</strong>, <strong>editais</strong> ou <strong>eventos</strong>.'};
 }
 
 function renderAssistente(){
@@ -556,7 +576,8 @@ function renderChatMessages(){
     return;
   }
   el.innerHTML = `<div class="msg b"><div class="bubble">Olá, <strong>${PERSONAS[S.persona].name.split(' ')[0]}</strong>! 👋 Sou o assistente da UFCA Connect. Como posso ajudar você hoje?</div><div class="msg-meta">Agora</div></div>`
-    + S.chat.map(m=>`<div class="msg ${m.role}"><div class="bubble">${m.text}</div><div class="msg-meta">${m.time}</div></div>`).join('');
+    + S.chat.map(m=>`<div class="msg ${m.role}"><div class="bubble">${m.text}</div>${m.role==='b'&&m.fonte?`<div class="msg-fonte">📄 <a href="#" onclick="return false;">${m.fonte.t}</a></div>`:''}
+<div class="msg-meta">${m.time}</div></div>`).join('');
   el.scrollTop = el.scrollHeight;
 }
 
@@ -578,7 +599,7 @@ function sendChat(){
   setTimeout(()=>{
     const t=document.getElementById('typing-ind');if(t)t.remove();
     const resp = getBotResponse(txt);
-    S.chat.push({role:'b',text:resp,time:new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})});
+    S.chat.push({role:'b',text:resp.r,fonte:resp.f||null,time:new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})});
     renderChatMessages();
   },delay);
 }
@@ -621,7 +642,7 @@ function renderBolsa(){
   const pctCls = pct<50?'danger':pct<75?'warn':'';
   const total = Object.values(S.kanban).flat().reduce((a,c)=>a+c.h,0);
   return `<div class="flex-b mb16">
-    <div class="page-h" style="margin-bottom:0"><h1>Atividades da Bolsa</h1><p>${b.tipo} — ${b.titulo}</p></div>
+    <div class="page-h" style="margin-bottom:0;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;"><div><h1>Atividades da Bolsa</h1><p>${b.tipo} — ${b.titulo}</p></div><button class="btn btn-ghost btn-sm" onclick="askAssistente('como registrar horas no kanban')" style="margin-top:4px;">💬 Ajuda</button></div>
     <button class="btn btn-p" onclick="showAddActivity()">+ Registrar Atividade</button>
   </div>
   <div class="stats" style="grid-template-columns:repeat(4,1fr);">
@@ -672,15 +693,31 @@ function dropCard(e,targetCol){
   if(!S.dragging) return;
   const {id,col:srcCol}=S.dragging;
   if(srcCol===targetCol){S.dragging=null;return;}
-  const idx = S.kanban[srcCol].findIndex(c=>c.id===id);
+  if(targetCol==='concluido'){
+    const card=S.kanban[srcCol].find(c=>c.id===id);
+    if(!card){S.dragging=null;return;}
+    showModal(`<h2 style="margin-bottom:12px;">Concluir atividade?</h2>
+      <p style="margin-bottom:8px;">Marcar <strong>"${card.t}"</strong> como concluída vai registrar <strong>+${card.h}h</strong> no seu relatório mensal.</p>
+      <p style="font-size:13px;color:var(--muted);margin-bottom:0;">Esta ação pode ser desfeita movendo o card de volta para "Em Andamento".</p>
+      <div class="modal-ft">
+        <button class="btn btn-s" onclick="S.dragging=null;closeModal()">Cancelar</button>
+        <button class="btn btn-ok" onclick="closeModal();commitDrop('${id}','${srcCol}','concluido')">✔ Concluir e registrar ${card.h}h</button>
+      </div>`);
+    return;
+  }
+  commitDrop(id,srcCol,targetCol);
+}
+
+function commitDrop(id,srcCol,targetCol){
+  const idx=S.kanban[srcCol].findIndex(c=>c.id===id);
   if(idx===-1){S.dragging=null;return;}
-  const [card] = S.kanban[srcCol].splice(idx,1);
+  const [card]=S.kanban[srcCol].splice(idx,1);
   S.kanban[targetCol].push(card);
   if(targetCol==='concluido'){
-    S.bolsa.horas = Math.min(S.bolsa.horasMeta, S.bolsa.horas+card.h);
+    S.bolsa.horas=Math.min(S.bolsa.horasMeta,S.bolsa.horas+card.h);
     toast(`+${card.h}h registradas! Total: ${S.bolsa.horas}h`,'ok');
   } else if(srcCol==='concluido'){
-    S.bolsa.horas = Math.max(0, S.bolsa.horas-card.h);
+    S.bolsa.horas=Math.max(0,S.bolsa.horas-card.h);
     toast(`-${card.h}h removidas. Total: ${S.bolsa.horas}h`,'warn');
   }
   S.dragging=null;
@@ -725,7 +762,7 @@ function renderRelatorio(){
   else if(st==='devolvido'){stBadge='Devolvido';stColor='b-red';}
   else if(st==='aprovado'){stBadge='Aprovado';stColor='b-green';}
   return `<div class="flex-b mb16">
-    <div class="page-h" style="margin-bottom:0"><h1>Relatório Mensal</h1><p>${b.tipo} — Julho/2026 · Prazo: ${b.prazo}</p></div>
+    <div class="page-h" style="margin-bottom:0;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;"><div><h1>Relatório Mensal</h1><p>${b.tipo} — Julho/2026 · Prazo: ${b.prazo}</p></div><button class="btn btn-ghost btn-sm" onclick="askAssistente('como enviar o relatório mensal')" style="margin-top:4px;">💬 Ajuda</button></div>
     <span class="badge ${stColor}">${stBadge}</span>
   </div>
   ${st==='devolvido'?`<div class="card mb16" style="border-left:4px solid var(--danger);">
@@ -792,16 +829,16 @@ function renderRelatorioConfirm(){
     <div class="card-title">Resumo do Relatório — Julho/2026</div>
     <table class="tbl">
       <tr><td style="color:var(--muted);width:140px;">Bolsista</td><td><strong>${PERSONAS[S.persona].name}</strong></td></tr>
-      <tr><td style="color:var(--muted);">Bolsa</td><td>PIBIC-AF — ${S.bolsa.titulo}</td></tr>
+      <tr><td style="color:var(--muted);">Bolsa</td><td>${tip('PIBIC-AF')} — ${S.bolsa.titulo}</td></tr>
       <tr><td style="color:var(--muted);">Orientador</td><td>${S.bolsa.orientador}</td></tr>
       <tr><td style="color:var(--muted);">Horas no período</td><td><strong>${S.kanban.concluido.reduce((a,c)=>a+c.h,0)}h</strong></td></tr>
       <tr><td style="color:var(--muted);">Total acumulado</td><td>${S.bolsa.horas}h / ${S.bolsa.horasMeta}h</td></tr>
     </table>
     <div class="divider"></div>
     <div style="background:var(--ground);border-radius:6px;padding:14px;font-size:13px;line-height:1.6;">${S.relatorioTexto||'<em style="color:var(--muted)">Sem relato adicional.</em>'}</div>
-    <div class="flex-b mt16">
-      <button class="btn btn-s" onclick="navigate('relatorio')">← Voltar e editar</button>
-      <button class="btn btn-p" onclick="enviarRelatorio()">✔ Confirmar envio</button>
+    <div class="flex-b mt16" style="align-items:center;">
+      <a href="#" onclick="navigate('relatorio');return false;" style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:4px;">← Voltar e editar</a>
+      <button class="btn btn-p" onclick="enviarRelatorio()" style="min-width:180px;justify-content:center;">✔ Confirmar envio</button>
     </div>
   </div>`;
 }
@@ -855,7 +892,13 @@ function solicitarProrrogacao(){
 function renderOrientador(){
   const stMap={aguardando:'b-orange',atrasado:'b-red',aprovado:'b-green',devolvido:'b-orange'};
   const stLabel={aguardando:'Aguardando revisão',atrasado:'Em atraso',aprovado:'Aprovado',devolvido:'Devolvido'};
-  return `<div class="page-h"><h1>Orientandos</h1><p>Acompanhe os relatórios e atividades dos seus orientandos.</p></div>
+  const stOrder={aguardando:0,atrasado:1,devolvido:2,aprovado:3};
+  const sorted=[...S.orientandos].sort((a,b)=>(stOrder[a.st]??9)-(stOrder[b.st]??9));
+  const now=new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+  return `<div class="page-h" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;">
+    <div><h1>Orientandos</h1><p>Acompanhe os relatórios e atividades dos seus orientandos.</p></div>
+    <div style="font-size:11px;color:var(--muted);text-align:right;padding-top:6px;line-height:1.6;">🔄 Atualizado às ${now}<br><span style="opacity:.7;">Sincronizado com o SIGAA</span></div>
+  </div>
   <div class="stats">
     <div class="stat"><div class="stat-val">${S.orientandos.length}</div><div class="stat-lbl">Orientandos ativos</div></div>
     <div class="stat"><div class="stat-val">${S.orientandos.filter(o=>o.st==='aguardando').length}</div><div class="stat-lbl">Aguardando revisão</div></div>
@@ -863,10 +906,11 @@ function renderOrientador(){
     <div class="stat"><div class="stat-val">${S.orientandos.filter(o=>o.st==='aprovado').length}</div><div class="stat-lbl">Aprovados</div></div>
   </div>
   <div class="card">
-    <div class="card-title">Lista de Orientandos</div>
-    <table class="tbl">
+    <div class="flex-b mb12"><div class="card-title" style="margin-bottom:0;">Lista de Orientandos</div><span style="font-size:11px;color:var(--muted);">Ordenado por prioridade de revisão</span></div>
+    <div class="fg" style="margin-bottom:12px;"><input class="fi" id="orientandos-search" placeholder="Buscar orientando por nome ou projeto…" oninput="filterOrientandos(this.value)"></div>
+    <table class="tbl" id="orientandos-tbl">
       <thead><tr><th>Bolsista</th><th>Projeto</th><th>Progresso</th><th>Status</th><th></th></tr></thead>
-      <tbody>${S.orientandos.map(o=>`<tr>
+      <tbody>${sorted.map(o=>`<tr>
         <td><strong>${o.nome}</strong></td>
         <td style="max-width:200px;">${o.proj}</td>
         <td><div style="min-width:80px;">${o.h}/${o.hm}h<div class="prog" style="margin-top:4px;"><div class="prog-fill ${o.h/o.hm<0.5?'danger':''}" style="width:${Math.round(o.h/o.hm*100)}%"></div></div></div></td>
@@ -939,7 +983,7 @@ function aprovarRel(){
 
 /* ===================== T6 — EVENTOS ===================== */
 function renderEventos(){
-  return `<div class="page-h"><h1>Eventos</h1><p>Inscreva-se em eventos acadêmicos, workshops e seminários.</p></div>
+  return `<div class="page-h" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;"><div><h1>Eventos</h1><p>Inscreva-se em eventos acadêmicos, workshops e seminários.</p></div><button class="btn btn-ghost btn-sm" onclick="askAssistente('quais eventos estão disponíveis')" style="margin-top:4px;">💬 Ajuda</button></div>
   ${S.eventos.map(e=>`<div class="ev-card" onclick="S.currentEvento=${e.id};navigate('evento-detalhe')">
     <div class="ev-dt"><div class="day">${e.data}</div><div class="mon">${e.mes}</div></div>
     <div class="ev-info" style="flex:1;">
@@ -1014,8 +1058,11 @@ function renderEventoInscricao(){
 function confirmarInscricao(id){
   const e=S.eventos.find(x=>x.id===id);
   if(e){e.inscrito=true;e.livres=Math.max(0,e.livres-1);}
-  toast('Inscrição confirmada! QR code disponível.','ok');
+  S.currentEvento=id;
+  S.qrLoading=true;
   navigate('evento-qr');
+  setTimeout(()=>{S.qrLoading=false;render();},1400);
+  toast('Inscrição confirmada! Gerando QR code…','ok');
 }
 
 function cancelarInscricao(id){
@@ -1028,6 +1075,14 @@ function cancelarInscricao(id){
 /* ===================== T13 — QR CODE ===================== */
 function renderEventoQR(){
   const e=S.eventos.find(x=>x.id===S.currentEvento)||S.eventos[0];
+  if(S.qrLoading){return `<button class="btn btn-ghost btn-sm mb16" onclick="navigate('eventos')">← Voltar a Eventos</button>
+  <div class="card"><div class="qr-box">
+    <div class="qr" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;">
+      <span class="spin" style="font-size:36px;">⟳</span>
+      <span style="font-size:13px;color:var(--muted);">Gerando QR Code…</span>
+    </div>
+    <p style="font-size:13px;color:var(--muted);">Validando inscrição de <strong>${PERSONAS[S.persona].name.split(' ')[0]}</strong>…</p>
+  </div></div>`;}
   return `<button class="btn btn-ghost btn-sm mb16" onclick="navigate('eventos')">← Voltar a Eventos</button>
   <div class="card">
     <div class="qr-box">
@@ -1153,17 +1208,47 @@ function renderMeusEventos(){
 
 function showCriarEvento(){
   showModal(`<h2>Criar Novo Evento</h2>
-    <div class="fg"><label>Nome do evento</label><input class="fi" placeholder="Ex: Workshop de Metodologia Científica"></div>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">Após a criação, o evento ficará disponível para inscrições no catálogo. Campos com <span style="color:var(--danger);">*</span> são obrigatórios.</p>
+    <div class="fg"><label>Nome do evento <span style="color:var(--danger);">*</span></label><input class="fi" id="cev-nome" placeholder="Ex: Workshop de Metodologia Científica"></div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-      <div class="fg"><label>Data</label><input class="fi" type="date"></div>
-      <div class="fg"><label>Vagas</label><input class="fi" type="number" value="50" min="1"></div>
+      <div class="fg"><label>Data <span style="color:var(--danger);">*</span></label><input class="fi" id="cev-data" type="date"></div>
+      <div class="fg"><label>Hora de início</label><input class="fi" id="cev-hora" type="time" value="08:00"></div>
     </div>
-    <div class="fg"><label>Local</label><input class="fi" placeholder="Ex: Auditório Principal — UFCA"></div>
-    <div class="fg"><label>Descrição</label><textarea class="fi" rows="3" placeholder="Descreva o evento…"></textarea></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+      <div class="fg"><label>Vagas <span style="color:var(--danger);">*</span></label><input class="fi" id="cev-vagas" type="number" value="50" min="1"></div>
+      <div class="fg"><label>Modalidade</label><select class="fi" id="cev-mod"><option>Presencial</option><option>Online</option><option>Híbrido</option></select></div>
+    </div>
+    <div class="fg"><label>Local / Link de acesso <span style="color:var(--danger);">*</span></label><input class="fi" id="cev-local" placeholder="Ex: Auditório Principal — UFCA Juazeiro"></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+      <div class="fg"><label>Categoria</label><select class="fi" id="cev-cat"><option>Acadêmico</option><option>Cultural</option><option>Esportivo</option><option>Extensão</option><option>Pesquisa</option></select></div>
+      <div class="fg"><label>Emite certificado?</label><select class="fi" id="cev-cert"><option value="sim">Sim — 75% de presença</option><option value="nao">Não</option></select></div>
+    </div>
+    <div class="fg"><label>Descrição / Programação</label><textarea class="fi" id="cev-desc" rows="3" placeholder="Objetivo, público-alvo e programação resumida…"></textarea></div>
     <div class="modal-ft">
       <button class="btn btn-s" onclick="closeModal()">Cancelar</button>
-      <button class="btn btn-p" onclick="closeModal();toast('Evento criado com sucesso!','ok')">Criar Evento</button>
+      <button class="btn btn-p" onclick="criarEvento()">Publicar evento →</button>
     </div>`);
+}
+
+function criarEvento(){
+  const nome=document.getElementById('cev-nome')?.value.trim();
+  const data=document.getElementById('cev-data')?.value;
+  const vagas=parseInt(document.getElementById('cev-vagas')?.value)||50;
+  const local=document.getElementById('cev-local')?.value.trim();
+  if(!nome){toast('Informe o nome do evento.','err');document.getElementById('cev-nome')?.focus();return;}
+  if(!data){toast('Informe a data do evento.','err');document.getElementById('cev-data')?.focus();return;}
+  if(!local){toast('Informe o local ou link de acesso.','err');document.getElementById('cev-local')?.focus();return;}
+  const meses=['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'];
+  const p=data.split('-');
+  S.eventos.unshift({
+    id:Date.now(),nome,
+    data:p[2]||p[0],mes:meses[parseInt(p[1]||1)-1],
+    local,vagas,livres:vagas,inscrito:false,
+    tags:[document.getElementById('cev-cat')?.value||'Acadêmico',document.getElementById('cev-mod')?.value||'Presencial']
+  });
+  closeModal();
+  toast('Evento publicado com sucesso!','ok');
+  navigate('meus-eventos');
 }
 
 /* ===================== T17 — SECRETARIA (IRUKA) ===================== */
@@ -1283,7 +1368,7 @@ function renderPerfil(){
     <div style="display:flex;align-items:center;gap:20px;margin-bottom:20px;">
       <div style="font-size:52px;">${p.avatar}</div>
       <div><h2 style="font-size:18px;margin-bottom:4px;">${p.name}</h2>
-        <span class="badge b-blue">${p.role}</span>
+        <span class="badge b-blue">${tipText(p.role)}</span>
         <p style="font-size:12px;color:var(--muted);margin-top:6px;">Sincronizado com SIGAA · atualizado 27/07/2026</p>
       </div>
     </div>
@@ -1338,6 +1423,20 @@ document.addEventListener('input',e=>{
     if(cnt){cnt.textContent=len<20?len+' / 20 mínimo':'✓ '+len+' caracteres';cnt.style.color=len<20?'var(--danger)':'var(--success)';}
   }
 });
+
+/* ===================== H09 — OFFLINE DETECTION ===================== */
+window.addEventListener('offline',()=>toast('Sem conexão com a internet. Algumas funções podem não estar disponíveis.','warn'));
+window.addEventListener('online',()=>toast('Conexão restaurada.','ok'));
+
+/* ===================== H10 — AJUDA CONTEXTUAL ===================== */
+function askAssistente(q){
+  S.chat=[];
+  navigate('assistente');
+  setTimeout(()=>{
+    const inp=document.getElementById('chat-inp');
+    if(inp){inp.value=q;sendChat();}
+  },300);
+}
 
 /* ===================== BOOT ===================== */
 window.addEventListener('load',()=>{
