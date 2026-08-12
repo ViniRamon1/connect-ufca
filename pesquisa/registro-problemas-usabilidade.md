@@ -1,9 +1,10 @@
 # Registro de Problemas de Usabilidade e Correções no Protótipo — UFCA Connect
 
-> Promessa 05 — Entregável (v1.0.0)
-> Equipe 11 · Vinicius Ramon · IHC · UFCA · 2026
-> Protótipo inspecionado: Hi-Fi v1.1 → v1.2
-> Métodos aplicados: CAEQ (Bastien & Scapin, 1993) + Avaliação Heurística (Nielsen, 1994)
+> Promessas 05 e 06 — Entregável (v1.1.0)
+> Equipe 11 · Vinicius Ramon · Antônio Lô · IHC · UFCA · 2026
+> Protótipo inspecionado: Hi-Fi v1.1 → v1.2 → v1.3
+> Métodos aplicados: CAEQ (Bastien & Scapin, 1993) + Avaliação Heurística (Nielsen, 1994) + Teste de Usabilidade (P06)
+> Última atualização: 12/08/2026 — correções v1.3 pós-teste de usabilidade
 
 ---
 
@@ -37,23 +38,35 @@ Este documento registra todos os problemas de usabilidade identificados na inspe
 
 ---
 
-### Severidade 2 — Abertos (backlog v1.3)
+### Severidade 2 — Corrigidos em v1.3 (pós-inspeção + teste de usabilidade P06)
+
+| ID | Origem | Critério/Heurística | Tela / Fluxo | Descrição do problema | Sev. | Status | Correção aplicada |
+|---|---|---|---|---|:---:|:---:|---|
+| H01 | AH (inspeção) | H4 — Consistência | Navbar global | Ícones 🔔 e 👤 sem rótulo de texto — inconsistência com demais itens do navbar que têm rótulo. | 2 | ✅ v1.3 | Span `.nav-btn-lbl` adicionado abaixo de cada ícone da navbar; exibe "Notif." e "Perfil" em 10px. |
+| C04 | CAEQ (inspeção) | C3 — Controle explícito | Devolução — campo de observação | Campo exige mínimo 20 caracteres mas não exibe contador; orientador não sabe quantos faltam para liberar o botão. | 2 | ✅ v1.3 | Contador dinâmico com feedback visual: "X / 20 mínimo" em vermelho abaixo do limite; "✓ X caracteres" em verde quando atingido. |
+| T3-KB | Teste P06 (T3) | H3 — Controle e liberdade | Kanban — arrastar cards | Drag-and-drop não descoberto espontaneamente por 100% dos bolsistas (SEQ 6). Nenhum affordance visual indicava que os cards eram arrastáveis. | 2 | ✅ v1.3 | Handle ⠿ adicionado em cada card com `cursor:grab`; dica "Arraste para mover" exibida no topo de cada coluna; atributo `title="Arraste para mover entre colunas"` no card. |
+| T6-GAP | Teste P06 (Gap) | C1 — Condução | Formulário de evento — tipo de participação | Campo "tipo de participação" (presencial / online / ouvinte) ausente no formulário de inscrição em evento, identificado como ausência de funcionalidade no roteiro de teste. | 2 | ✅ v1.3 | Select com três opções adicionado ao formulário: Presencial · Online — transmissão ao vivo · Ouvinte (sem emissão de certificado). |
+| C05b | Teste P06 / CAEQ C1 | C1 — Condução | Pós-envio de relatório — bolsista | Após "Enviar relatório", sistema redirecionava ao dashboard sem exibir banner de confirmação; bolsista não sabia se o envio havia sido registrado. | 2 | ✅ v1.3 | Banner de sucesso exibido na própria tela de relatório após envio: "✓ Relatório enviado ao orientador" com prazo de revisão. Redirecionamento corrigido: `navigate('relatorio')` em vez de `navigate('dashboard')`. |
+| PAL | Teste P06 (qualitativo) | — | Global — identidade visual | 3/10 participantes mencionaram espontaneamente que a paleta de cores não estava alinhada com a identidade da UFCA (azul/cinza genérico). | 2 | ✅ v1.3 | Paleta completa trocada para tons quentes UFCA: marrom escuro `#4A2415`, laranja `#B55810`, creme `#F5EDE0`. Dark mode automático desativado; modo claro fixo com `color-scheme:light`. Login redesenhado com cabeçalho institucional. |
+
+---
+
+### Severidade 2 — Abertos (backlog v2)
 
 | ID | Método | Critério/Heurística | Tela / Fluxo | Descrição do problema | Sev. | Status |
 |---|---|---|---|---|:---:|:---:|
 | C01 | CAEQ | C1 — Condução | Dashboard — badges de status | Badges verde/amarelo/vermelho sem legenda no primeiro acesso; usuário novato precisa adivinhar o significado. | 2 | Aberto |
 | C02 | CAEQ | C2 — Carga de trabalho | Dashboard — densidade informacional | Kanban + barra de horas + badge de prazo + próximas atividades sem hierarquia visual clara; carga cognitiva elevada. | 2 | Aberto |
-| C04 | CAEQ | C3 — Controle explícito | Devolução — campo de observação | Campo exige mínimo 20 caracteres mas não exibe contador; orientador não sabe quantos faltam para liberar o botão. | 2 | Aberto |
 | C05 | CAEQ | C1 — Condução | Pós-aprovação — orientador | Após "Aprovar", sistema permanece na tela do relatório aprovado sem redirecionar para fila de pendentes. | 2 | Aberto |
 | C06 | CAEQ | C7 — Significado dos códigos | Global — terminologia | Termos institucionais (PROCULT, PIBIC-AF, RNA, PRPI) sem glossário ou tooltip em toda a interface. | 2 | Aberto |
 | C07 | CAEQ | C5 — Gestão de erros | Kanban — coluna "Concluído" | Mover card para "Concluído" não solicita confirmação nem oferece desfazer. | 2 | Aberto |
-| H01 | AH | H4 — Consistência | Navbar global | Ícones 🔔 e 👤 sem rótulo de texto — inconsistência com demais itens do navbar que têm rótulo. | 2 | Aberto |
 | H03 | AH | H1 — Visibilidade | Fluxo de inscrição em evento | Sem indicador de carregamento entre clique em "Confirmar inscrição" e aparecimento do QR Code. | 2 | Aberto |
 | H05 | AH | H1 — Visibilidade | Dashboard orientador | Sem indicação de "última sincronização" nos dados da lista; orientador não sabe se estão atualizados. | 2 | Aberto |
 | H06 | AH | H3 — Controle e liberdade | Confirmação de envio | Botão "Voltar e editar" é link textual pequeno, concorrendo visualmente com o botão primário. | 2 | Aberto |
 | H07 | AH | H2 — Correspondência | Assistente — card de resposta | Fonte citada exibe só "Resolução PRPI 04/2026" sem título descritivo nem link para o documento. | 2 | Aberto |
 | H09 | AH | H9 — Recuperação de erros | Global — erro de rede | Nenhum estado de erro de conectividade; se API falhar, a tela simplesmente não carrega sem feedback. | 2 | Aberto |
 | H10 | AH | H10 — Ajuda | Global — ajuda contextual | Nenhuma tela oferece ajuda contextual sem sair do fluxo; único suporte é o Assistente IA. | 2 | Aberto |
+| T9-ORI | Teste P06 (T9) | C1 — Condução | Criação de evento — Organizador | P1 precisou de ajuda para completar T9 (SEQ 6). Fluxo de criação de evento ainda sem orientação suficiente para o perfil Organizador. Perfis Organizador e Secretário não testados com participantes primários. | 2 | Aberto |
 
 ---
 
@@ -188,8 +201,9 @@ function filterOrientandos(q){
 | Versão | Problemas Sev. 3 | Problemas Sev. 2 | Problemas Sev. 1 | Total abertos |
 |---|:---:|:---:|:---:|:---:|
 | v1.1 (pós-inspeção) | 4 | 13 | 1 | 18 |
-| v1.2 (após correções) | **0** | 13 | 1 | **14** |
+| v1.2 (após correções P05) | **0** | 13 | 1 | **14** |
+| v1.3 (após teste P06) | **0** | **12** | 1 | **13** |
 
-As 4 correções de Severidade 3 eliminam os problemas que poderiam causar abandono de tarefa: mensagem de validação obscura, falta de contexto em badge, desorientação na tela de correção e ausência de busca.
+> v1.3: H01 e C04 fechados (backlog inspeção); 4 novos problemas identificados no teste de usabilidade, todos corrigidos na mesma versão (T3-KB, T6-GAP, C05b, PAL); 1 novo aberto (T9-ORI). Saldo: −2 do backlog original, +5 novos descobertos, +4 fechados imediatamente = 1 novo aberto líquido.
 
-Os 14 problemas restantes (Sev. 2 e 1) permanecem como itens de backlog para v1.3 e v2.
+As 4 correções de Severidade 3 (v1.2) eliminaram os problemas que poderiam causar abandono de tarefa. As 6 correções de Severidade 2 (v1.3) respondem diretamente aos achados do teste de usabilidade com 10 participantes (SUS 91,25 — Excelente). Os 13 problemas restantes permanecem como backlog para v2.

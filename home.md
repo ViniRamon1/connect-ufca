@@ -9,7 +9,7 @@
 
 | Campo | Valor |
 |---|---|
-| **Versão atual** | v2.1.0 |
+| **Versão atual** | v2.3.0 |
 | **Entrega final** | 22/06/2026 às 16h50 |
 | **Módulos** | Assistente com IA · Gestão de Vínculos · Gestão de Eventos · Noticiário |
 | **Personas** | 6 (4 com entrevista · 2 por papel no sistema) |
@@ -88,6 +88,7 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 
 | Versão | Data | Autor | Descrição |
 |---|---|---|---|
+| v2.3.0 | 12/08/2026 | Vinicius Ramon · Antônio Lô | Protótipo v1.3 (6 correções Sev. 2 pós-P06) · Wiki atualizada com rastreabilidade pós-teste |
 | v2.2.0 | 12/08/2026 | Antônio Lô · Vinicius Ramon | Roteiro de Teste de Usabilidade · Resultados (10 participantes, SUS 91,25) |
 | v2.1.0 | 03/08/2026 | Vinicius Ramon | Inspeção CAEQ+AH (18 problemas) · Protótipo v1.2 (4 correções Sev. 3) · Diagramas de Atividades · Registro de Inconsistências |
 | v2.0.0 | 28/07/2026 | Vinicius Ramon · Antônio Lô | Protótipo Hi-Fi v1.1 (21 telas) · Mapa de Jornada v2.2 · Service Blueprint · UCDs · Wireflow · Matriz de Rastreabilidade |

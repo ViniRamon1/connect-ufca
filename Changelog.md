@@ -24,7 +24,39 @@ timeline
       03 Ago 2026 : v2.1.0 Inspeção CAEQ+AH (18 problemas)
                   : Protótipo v1.2 (4 correções Sev. 3)
                   : Diagramas de Atividades · Registro de Inconsistências
+    section Promessa 06
+      12 Ago 2026 : v2.2.0 Roteiro de Teste · Resultados (SUS 91,25)
+                  : v2.3.0 Protótipo v1.3 (6 correções Sev. 2)
+                  : Wiki atualizada com rastreabilidade pós-teste
 ```
+
+---
+
+## v2.3.0 — Promessa 06 · Protótipo v1.3 · Rastreabilidade Pós-Teste
+**Data:** 12/08/2026
+**Autores:** Vinicius Ramon · Antônio Lô
+**Tag:** `promessa-06`
+
+### O que foi feito
+- **Protótipo Hi-Fi v1.3:** 6 correções Sev. 2 aplicadas a partir dos achados do teste de usabilidade — navbar com rótulos (H01), contador de caracteres (C04), handle e dica no Kanban (T3-KB), campo tipo de participação em eventos (T6-GAP), banner de confirmação de envio de relatório (C05b), paleta UFCA completa + login institucional (PAL) — publicado em [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/)
+- **Dark mode desativado:** sistema agora sempre renderiza no modo claro institucional (creme/marrom/branco), independente da configuração do SO
+- **`pesquisa/registro-problemas-usabilidade`** atualizado: novos achados do P06 adicionados e marcados como corrigidos, tabela resumo atualizada (14 → 13 abertos), novo item T9-ORI adicionado ao backlog
+- **`pesquisa/prototipos`** atualizado: versão corrigida para v1.3, seção "Correções v1.3" adicionada com 6 itens
+- **`pesquisa/resultados-teste-usabilidade`** atualizado: coluna "Status" adicionada à tabela de pontos de melhoria com rastreabilidade para v1.3
+
+---
+
+## v2.2.0 — Promessa 06 · Teste de Usabilidade · Resultados
+**Data:** 12/08/2026
+**Autores:** Antônio Lô · Vinicius Ramon
+**Tag:** `promessa-06`
+
+### O que foi feito
+- **Roteiro de Teste de Usabilidade:** conversão completa do docx (127 parágrafos, 15 tabelas) para markdown — 11 seções, 10 tarefas, protocolo de moderação, SUS, TCLE — `pesquisa/roteiro-teste-usabilidade`
+- **Resultados do Teste de Usabilidade:** compilação do xlsx — 10 participantes, 3 perfis, SEQ por tarefa, escores SUS individuais, entrevistas qualitativas, análise — `pesquisa/resultados-teste-usabilidade`
+- **SUS médio:** 91,25 (Excelente — Grade A, Sauro & Lewis)
+- **Problema de efetividade:** T3 (Kanban) — 100% bolsistas com ajuda, SEQ 6
+- **Sidebar** atualizado com os dois novos documentos
 
 ---
 

@@ -257,13 +257,13 @@ Os wireframes de baixa fidelidade representam a estrutura da interface sem eleme
 
 ## Seção 6 — Protótipo de Alta Fidelidade
 
-> Implementado após revisão dos wireframes da Seção 5. Versão atual: **v1.1** (pós code review).
+> Implementado após revisão dos wireframes da Seção 5. Versão atual: **v1.3** (pós teste de usabilidade P06).
 
 | Campo | Valor |
 |---|---|
 | **Ferramenta** | HTML + Vanilla JS — SPA (Single-Page Application) |
 | **Publicação** | GitLab Page — [abrir protótipo](https://g11-283740.gitlab.io/) |
-| **Versão** | v1.1 (10 correções aplicadas após code review) |
+| **Versão** | v1.3 (publicada em 12/08/2026 — pós teste de usabilidade P06) |
 | **Personas cobertas** | Sakura Haruno (bolsista) · Naruto Uzumaki (estudante) · Kakashi Hatake (orientador) · Iruka Umino (servidor PROCULT) · Tenten (organizadora) |
 | **Telas implementadas** | 21 telas principais + estados: T3b (tutorial), T4b (prazo vencido), T9b (confirmação), T10 (revisão orientador), T13 (QR code) |
 | **Cobertura de requisitos** | 38 de 40 US · UC01–UC25 · US40/UC16/RNA06 (prorrogação de prazo) |
@@ -357,3 +357,18 @@ Arquivo: `uploads/ufca-connect-prototipo-v1.2.html`
 | H02 | Badge numérico no sidebar do orientador sem contexto (exibia "1" sem explicação) | 3 | Parâmetro `badgeTitle` adicionado a `item()`; badge exibe `title="X relatório(s) aguardando revisão"` no hover |
 | H04 | Tela de correção (status `devolvido`) não destacava visualmente o campo a editar | 3 | Textarea com borda e box-shadow vermelhos quando `devolvido`; `afterRender` adiciona auto-scroll ao card de feedback |
 | H08 | `renderOrientador()` sem campo de busca — inviável com 10+ orientandos | 3 | Campo de busca em tempo real adicionado; função `filterOrientandos()` filtra linhas da tabela por nome/projeto |
+
+---
+
+### Correções v1.3 (pós teste de usabilidade — P06 · 12/08/2026)
+
+Publicação: [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/) · Tag: `promessa-06`
+
+| # | Problema | Sev. | Origem | Correção |
+|---|---|:---:|---|---|
+| H01 | Ícones 🔔 e 👤 da navbar sem rótulo de texto | 2 | Inspeção (backlog v1.3) | Span `.nav-btn-lbl` adicionado com "Notif." e "Perfil" em 10px abaixo de cada ícone |
+| C04 | Campo de observação exige 20 chars mas sem contador | 2 | Inspeção (backlog v1.3) | Contador dinâmico: "X / 20 mínimo" em vermelho → "✓ X caracteres" em verde ao atingir o mínimo |
+| T3-KB | Kanban drag-and-drop não descoberto espontaneamente (100% bolsistas, SEQ 6) | 2 | Teste P06 | Handle ⠿ em cada card com `cursor:grab`, dica "Arraste para mover" no topo de cada coluna |
+| T6-GAP | Campo "tipo de participação" ausente no formulário de evento | 2 | Teste P06 | Select com Presencial / Online / Ouvinte adicionado ao formulário de inscrição |
+| C05b | Envio de relatório sem banner de confirmação — bolsista não sabia se o envio foi registrado | 2 | Teste P06 | Banner "✓ Relatório enviado ao orientador" + redirect para tela de relatório em vez de dashboard |
+| PAL | Paleta de cores não alinhada com identidade UFCA (3/10 participantes espontâneos) | 2 | Teste P06 | Paleta trocada para marrom `#4A2415` + laranja `#B55810` + creme `#F5EDE0`; dark mode automático desativado; login redesenhado com cabeçalho institucional |
