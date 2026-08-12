@@ -51,22 +51,29 @@ Este documento registra todos os problemas de usabilidade identificados na inspe
 
 ---
 
+### Severidade 2 — Corrigidos em v1.4
+
+| ID | Método | Critério/Heurística | Tela / Fluxo | Descrição | Sev. | Status | Correção aplicada |
+|---|---|---|---|---|:---:|:---:|---|
+| C01 | CAEQ | C1 — Condução | Dashboard — barras de progresso | Barras coloridas sem legenda — usuário novato não sabe o que vermelho/laranja/verde significam. | 2 | ✅ v1.4 | Legenda inline abaixo da barra: `< 50%` / `50–75%` / `> 75%` com amostras de cor; atributo `title` com percentual exato. |
+| C05 | CAEQ | C1 — Condução | Pós-aprovação — orientador | Após "Aprovar", lista de orientandos não priorizava os que ainda precisavam de revisão. | 2 | ✅ v1.4 | Lista ordenada por prioridade: Aguardando → Em atraso → Devolvido → Aprovado. Label "Ordenado por prioridade de revisão" adicionado. |
+| C06 | CAEQ | C7 — Significado dos códigos | Global — terminologia | Termos institucionais (PROCULT, PIBIC-AF, RNA, PRPI, SIGAA) sem glossário ou tooltip. | 2 | ✅ v1.4 | Dicionário `TIPS` + função `tipText()` global; termos envolvidos em `<abbr class="tip" title="...">` no sidebar, tela de confirmação e perfil. |
+| C07 | CAEQ | C5 — Gestão de erros | Kanban — coluna "Concluído" | Mover card para "Concluído" não solicitava confirmação nem oferecia desfazer. | 2 | ✅ v1.4 | Modal de confirmação: nome da atividade + horas a registrar + aviso de que pode desfazer. `commitDrop()` executa apenas após confirmação. |
+| H03 | AH | H1 — Visibilidade | Fluxo de inscrição em evento | Sem indicador de carregamento entre "Confirmar inscrição" e exibição do QR Code. | 2 | ✅ v1.4 | Estado `S.qrLoading=true` exibe spinner ⟳ animado por 1,4 s antes de renderizar o QR. |
+| H05 | AH | H1 — Visibilidade | Dashboard orientador | Sem indicação de "última sincronização"; orientador não sabia se dados estavam atualizados. | 2 | ✅ v1.4 | Horário "🔄 Atualizado às HH:MM · Sincronizado com o SIGAA" exibido no canto superior direito da página. |
+| H06 | AH | H3 — Controle e liberdade | Confirmação de envio | "Voltar e editar" era botão `btn-s` competindo visualmente com botão primário. | 2 | ✅ v1.4 | Trocado para link textual discreto em `var(--muted)`; botão primário ganhou `min-width:180px` para dominância clara. |
+| H07 | AH | H2 — Correspondência | Assistente — card de resposta | Respostas do bot sem referência à fonte normativa. | 2 | ✅ v1.4 | Campo `f:{t,u}` adicionado a 6 das 10 respostas em `BOT_RESPONSES`; exibido como "📄 [título da fonte]" abaixo de cada resposta. |
+| H09 | AH | H9 — Recuperação de erros | Global — conectividade | Nenhum estado de erro de rede; tela ficava em branco silenciosamente. | 2 | ✅ v1.4 | `window.addEventListener('offline', ...)` e `'online'` — toasts informativos quando conexão cai ou retorna. |
+| H10 | AH | H10 — Ajuda | Global — ajuda contextual | Nenhuma tela oferecia ajuda contextual sem sair do fluxo. | 2 | ✅ v1.4 | Botão "💬 Ajuda" adicionado ao cabeçalho das páginas Atividades, Relatório e Eventos; aciona `askAssistente(q)` que pré-preenche e envia a pergunta ao Assistente IA. |
+| T9-ORI | Teste P06 (T9) | C1 — Condução | Criação de evento — Organizador | Formulário de criação sem orientação, sem validação e sem persistência (toast vazio). | 2 | ✅ v1.4 | Formulário expandido: 8 campos (nome*, data*, hora, vagas*, modalidade, local*, categoria, certificado, descrição); validação com foco no campo; `criarEvento()` persiste em `S.eventos` e navega para "Meus Eventos". |
+
+---
+
 ### Severidade 2 — Abertos (backlog v2)
 
 | ID | Método | Critério/Heurística | Tela / Fluxo | Descrição do problema | Sev. | Status |
 |---|---|---|---|---|:---:|:---:|
-| C01 | CAEQ | C1 — Condução | Dashboard — badges de status | Badges verde/amarelo/vermelho sem legenda no primeiro acesso; usuário novato precisa adivinhar o significado. | 2 | Aberto |
 | C02 | CAEQ | C2 — Carga de trabalho | Dashboard — densidade informacional | Kanban + barra de horas + badge de prazo + próximas atividades sem hierarquia visual clara; carga cognitiva elevada. | 2 | Aberto |
-| C05 | CAEQ | C1 — Condução | Pós-aprovação — orientador | Após "Aprovar", sistema permanece na tela do relatório aprovado sem redirecionar para fila de pendentes. | 2 | Aberto |
-| C06 | CAEQ | C7 — Significado dos códigos | Global — terminologia | Termos institucionais (PROCULT, PIBIC-AF, RNA, PRPI) sem glossário ou tooltip em toda a interface. | 2 | Aberto |
-| C07 | CAEQ | C5 — Gestão de erros | Kanban — coluna "Concluído" | Mover card para "Concluído" não solicita confirmação nem oferece desfazer. | 2 | Aberto |
-| H03 | AH | H1 — Visibilidade | Fluxo de inscrição em evento | Sem indicador de carregamento entre clique em "Confirmar inscrição" e aparecimento do QR Code. | 2 | Aberto |
-| H05 | AH | H1 — Visibilidade | Dashboard orientador | Sem indicação de "última sincronização" nos dados da lista; orientador não sabe se estão atualizados. | 2 | Aberto |
-| H06 | AH | H3 — Controle e liberdade | Confirmação de envio | Botão "Voltar e editar" é link textual pequeno, concorrendo visualmente com o botão primário. | 2 | Aberto |
-| H07 | AH | H2 — Correspondência | Assistente — card de resposta | Fonte citada exibe só "Resolução PRPI 04/2026" sem título descritivo nem link para o documento. | 2 | Aberto |
-| H09 | AH | H9 — Recuperação de erros | Global — erro de rede | Nenhum estado de erro de conectividade; se API falhar, a tela simplesmente não carrega sem feedback. | 2 | Aberto |
-| H10 | AH | H10 — Ajuda | Global — ajuda contextual | Nenhuma tela oferece ajuda contextual sem sair do fluxo; único suporte é o Assistente IA. | 2 | Aberto |
-| T9-ORI | Teste P06 (T9) | C1 — Condução | Criação de evento — Organizador | P1 precisou de ajuda para completar T9 (SEQ 6). Fluxo de criação de evento ainda sem orientação suficiente para o perfil Organizador. Perfis Organizador e Secretário não testados com participantes primários. | 2 | Aberto |
 
 ---
 

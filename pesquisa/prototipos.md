@@ -372,3 +372,23 @@ Publicação: [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/) �
 | T6-GAP | Campo "tipo de participação" ausente no formulário de evento | 2 | Teste P06 | Select com Presencial / Online / Ouvinte adicionado ao formulário de inscrição |
 | C05b | Envio de relatório sem banner de confirmação — bolsista não sabia se o envio foi registrado | 2 | Teste P06 | Banner "✓ Relatório enviado ao orientador" + redirect para tela de relatório em vez de dashboard |
 | PAL | Paleta de cores não alinhada com identidade UFCA (3/10 participantes espontâneos) | 2 | Teste P06 | Paleta trocada para marrom `#4A2415` + laranja `#B55810` + creme `#F5EDE0`; dark mode automático desativado; login redesenhado com cabeçalho institucional |
+
+---
+
+### Correções v1.4 (backlog final — 12/08/2026)
+
+Publicação: [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/)
+
+| # | Problema | Sev. | Origem | Correção |
+|---|---|:---:|---|---|
+| C01 | Barras de progresso sem legenda — usuário não sabe o que as cores significam | 2 | Inspeção CAEQ | Legenda inline abaixo da barra (`< 50%` / `50–75%` / `> 75%`) com amostras de cor; `title` com percentual exato |
+| C05 | Lista de orientandos sem ordenação por prioridade | 2 | Inspeção CAEQ | Ordenação: Aguardando → Atrasado → Devolvido → Aprovado; label "Ordenado por prioridade de revisão" |
+| C06 | Termos institucionais (PROCULT, PIBIC-AF, PRPI…) sem glossário ou tooltip | 2 | Inspeção CAEQ | Dicionário `TIPS` (9 termos) + `tipText()`; termos envolvidos em `<abbr class="tip" title="...">` inline |
+| C07 | Mover card para "Concluído" sem confirmação nem desfazer | 2 | Inspeção CAEQ | Modal de confirmação com nome + horas + aviso de reversibilidade; `commitDrop()` só executa após confirmar |
+| H03 | Sem indicador de carregamento entre inscrição e QR Code | 2 | Inspeção AH | `S.qrLoading=true` exibe spinner `⟳` animado por 1,4 s antes do QR |
+| H05 | Dashboard do orientador sem indicação de última sincronização | 2 | Inspeção AH | "🔄 Atualizado às HH:MM · Sincronizado com o SIGAA" exibido no canto superior da página |
+| H06 | Botão "Voltar e editar" competindo visualmente com ação primária | 2 | Inspeção AH | "Voltar e editar" virou link textual em `var(--muted)`; botão primário com `min-width:180px` |
+| H07 | Respostas do bot sem citação de fonte normativa | 2 | Inspeção AH | Campo `f:{t,u}` em 6 respostas; exibido como "📄 [título]" abaixo da bolha |
+| H09 | Nenhum feedback quando conexão de rede cai | 2 | Inspeção AH | `addEventListener('offline'/'online')` com toasts: "Sem conexão" / "Conexão restaurada" |
+| H10 | Nenhuma tela oferece ajuda contextual | 2 | Inspeção AH | Botão "💬 Ajuda" em Atividades, Relatório e Eventos; aciona `askAssistente(q)` com pergunta pré-preenchida |
+| T9-ORI | Formulário de criação de evento sem orientação, validação ou persistência | 2 | Teste P06 (T9) | Formulário com 8 campos, validação com foco automático e persistência em `S.eventos`; navega para "Meus Eventos" após criar |

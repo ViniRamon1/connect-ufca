@@ -165,7 +165,7 @@ Esses comentários surgiram sem que a pergunta sobre identidade visual fosse fei
 | Campo "tipo de participação" ausente no formulário de evento | T6 (Gap) | — | Ausência funcional identificada no roteiro | Alta | ✅ Corrigido em v1.3 |
 | Envio de relatório sem confirmação visual (bolsista) | T4 | — | Ausência de feedback pós-envio | Alta | ✅ Corrigido em v1.3 |
 | Identidade visual — paleta de cores dissociada da UFCA | Geral | 3/10 mencionaram espontaneamente | Comentários pós-teste | Alta | ✅ Corrigido em v1.3 |
-| Formulário de criação de evento — orientação insuficiente | T9 | 1/1 (bloco secundário) | SEQ 6, sucesso com ajuda | Média | Aberto — 2ª rodada |
+| Formulário de criação de evento — orientação insuficiente | T9 | 1/1 (bloco secundário) | SEQ 6, sucesso com ajuda | Média | ✅ Corrigido em v1.4 |
 | Integração SIGAA não perceptível no protótipo | Geral | 1 (orientador) | Pergunta pós-teste | Baixa (escopo) | Aberto — fora do escopo |
 
 ### 5.3 Lacunas de Cobertura

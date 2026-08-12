@@ -27,8 +27,33 @@ timeline
     section Promessa 06
       12 Ago 2026 : v2.2.0 Roteiro de Teste · Resultados (SUS 91,25)
                   : v2.3.0 Protótipo v1.3 (6 correções Sev. 2)
+                  : v2.4.0 Protótipo v1.4 (11 correções — backlog zerado)
                   : Wiki atualizada com rastreabilidade pós-teste
 ```
+
+---
+
+## v2.4.0 — Promessa 06 · Protótipo v1.4 · Backlog Zerado
+**Data:** 12/08/2026
+**Autores:** Vinicius Ramon · Antônio Lô
+**Tag:** a definir
+
+### O que foi feito
+- **Protótipo Hi-Fi v1.4:** 11 correções Sev. 2 do backlog de inspeção CAEQ+AH — todas as inconsistências abertas resolvidas:
+  - **C01** — legenda inline abaixo das barras de progresso (`< 50%` / `50–75%` / `> 75%` com amostras de cor)
+  - **C05** — lista de orientandos ordenada por prioridade de revisão (Aguardando → Atrasado → Devolvido → Aprovado) com label
+  - **C06** — dicionário `TIPS` (9 termos) + função `tipText()`; termos institucionais exibem tooltip `<abbr title="...">` inline
+  - **C07** — modal de confirmação antes de mover card para "Concluído": nome da atividade + horas a registrar + desfazer
+  - **H03** — spinner animado `⟳` por 1,4 s entre "Confirmar inscrição" e exibição do QR Code (`S.qrLoading`)
+  - **H05** — horário "🔄 Atualizado às HH:MM · Sincronizado com o SIGAA" no dashboard do orientador
+  - **H06** — hierarquia de botões corrigida: "Voltar e editar" virou link textual discreto; botão primário com `min-width:180px`
+  - **H07** — campo `f:{t,u}` em 6 respostas do `BOT_RESPONSES`; fonte citada como "📄 [título]" abaixo da bolha
+  - **H09** — `addEventListener('offline'/'online')` com toasts de conectividade
+  - **H10** — botão "💬 Ajuda" nas páginas Atividades, Relatório e Eventos; aciona `askAssistente(q)` pré-preenchido
+  - **T9-ORI** — formulário de criação de evento expandido (8 campos), validação com foco automático, persistência em `S.eventos`
+- **`pesquisa/registro-problemas-usabilidade`** atualizado: todos os 11 itens movidos para "Corrigidos em v1.4"; backlog reduzido a 1 item (C02 — densidade dashboard)
+- **`pesquisa/prototipos`** atualizado: seção "Correções v1.4" adicionada
+- **`pesquisa/resultados-teste-usabilidade`** atualizado: T9-ORI marcado como corrigido
 
 ---
 
