@@ -172,8 +172,8 @@ flowchart LR
   AdminGeral --- UC26
   AdminGeral --- UC27
   AdminGeral --- UC28
-  UC26 -. "«include»" .-> UC27
-  UC28 -. "«include»" .-> UC27
+  UC26 -.->|«include»| UC27
+  UC28 -.->|«include»| UC27
 ```
 
 | UC | Nome | Ator principal | Relações |

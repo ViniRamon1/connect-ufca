@@ -37,6 +37,8 @@
 - [Inspeção de Usabilidade](pesquisa/inspecao-usabilidade)
 - [Registro de Inconsistências](pesquisa/registro-inconsistencias)
 - [Registro de Problemas](pesquisa/registro-problemas-usabilidade)
+- [Roteiro de Teste de Usabilidade](pesquisa/roteiro-teste-usabilidade)
+- [Resultados do Teste de Usabilidade](pesquisa/resultados-teste-usabilidade)
 - [Relatório Técnico](pesquisa/relatorio-tecnico)
 
 **Processo**

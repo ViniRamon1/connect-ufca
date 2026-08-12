@@ -34,7 +34,6 @@ flowchart TB
     Copiloto["2. Copiloto do Sistema\nCria tasks · Move cards · Gera relatórios\nRegistra horas · Abre formulários"]
     Analytics["3. Analytics para Setores\nDúvidas mais frequentes · Picos de demanda · Padrões de uso"]
   end
-  FAQ -.-> Copiloto -.-> Analytics
 ```
 
 **Base de conhecimento:** alimentada pelos secretários de cada setor. O assistente consulta dados em tempo real — nunca responde com informação desatualizada.

@@ -73,6 +73,8 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 - [Inspeção de Usabilidade](pesquisa/inspecao-usabilidade)
 - [Registro de Inconsistências](pesquisa/registro-inconsistencias)
 - [Registro de Problemas](pesquisa/registro-problemas-usabilidade)
+- [Roteiro de Teste de Usabilidade](pesquisa/roteiro-teste-usabilidade)
+- [Resultados do Teste de Usabilidade](pesquisa/resultados-teste-usabilidade)
 - [Relatório Técnico](pesquisa/relatorio-tecnico)
 
 ### Processo
@@ -86,6 +88,7 @@ O UFCA Connect centraliza em um único ambiente digital tudo que o estudante, pr
 
 | Versão | Data | Autor | Descrição |
 |---|---|---|---|
+| v2.2.0 | 12/08/2026 | Antônio Lô · Vinicius Ramon | Roteiro de Teste de Usabilidade · Resultados (10 participantes, SUS 91,25) |
 | v2.1.0 | 03/08/2026 | Vinicius Ramon | Inspeção CAEQ+AH (18 problemas) · Protótipo v1.2 (4 correções Sev. 3) · Diagramas de Atividades · Registro de Inconsistências |
 | v2.0.0 | 28/07/2026 | Vinicius Ramon · Antônio Lô | Protótipo Hi-Fi v1.1 (21 telas) · Mapa de Jornada v2.2 · Service Blueprint · UCDs · Wireflow · Matriz de Rastreabilidade |
 | v1.9.0 | 18/06/2026 | Vinicius Ramon · Antônio Lô | US38–US40 · rastreabilidade completa · reorganização da wiki em pastas |
