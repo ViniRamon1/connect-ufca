@@ -1,22 +1,18 @@
 <title>UFCA Connect — Protótipo Hi-Fi</title>
 <style>
 :root{
-  --primary:#1555A0;--primary-d:#0E3E7A;--primary-l:#E6EEF9;
-  --ink:#0F2745;--ink2:#3A5070;--muted:#52698A;
-  --ground:#EFF3FA;--surface:#FFFFFF;--border:#C8D4E3;
+  --primary:#B55810;--primary-d:#4A2415;--primary-l:#FDF2E9;
+  --ink:#2D1A0E;--ink2:#5C3D28;--muted:#8C6A50;
+  --ground:#F5EDE0;--surface:#FFFFFF;--border:#D9C4A9;
   --success:#1B6E2E;--success-bg:#E6F4EA;
   --warn:#B84E00;--warn-bg:#FEF3E6;
   --danger:#A01818;--danger-bg:#FBEAEA;
   --nav-h:60px;--side-w:240px;--r:8px;
-  --shadow:0 2px 8px rgba(21,85,160,.12);
+  --shadow:0 2px 8px rgba(74,36,21,.10);
 }
-@media(prefers-color-scheme:dark){:root{
-  --ink:#E4ECFB;--ink2:#97B3D8;--muted:#8AABBF;
-  --ground:#0F1E35;--surface:#162438;--border:#2A4060;
-  --primary:#4A90D9;--primary-l:#1A2E4A;
-}}
-:root[data-theme=light]{--ink:#0F2745;--ink2:#3A5070;--muted:#52698A;--ground:#EFF3FA;--surface:#FFFFFF;--border:#C8D4E3;--primary:#1555A0;--primary-l:#E6EEF9;}
-:root[data-theme=dark]{--ink:#E4ECFB;--ink2:#97B3D8;--muted:#8AABBF;--ground:#0F1E35;--surface:#162438;--border:#2A4060;--primary:#4A90D9;--primary-l:#1A2E4A;}
+/* dark mode desativado — paleta institucional sempre clara */
+:root[data-theme=light]{--ink:#2D1A0E;--ink2:#5C3D28;--muted:#8C6A50;--ground:#F5EDE0;--surface:#FFFFFF;--border:#D9C4A9;--primary:#B55810;--primary-l:#FDF2E9;}
+:root[data-theme=dark]{--ink:#F2E8DC;--ink2:#C9A882;--muted:#9C7E62;--ground:#1E120A;--surface:#2A1A0F;--border:#4A3020;--primary:#E07D30;--primary-l:#3D1F0A;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html,body{height:100%;}
 body{font-family:system-ui,-apple-system,sans-serif;background:var(--ground);color:var(--ink);font-size:14px;line-height:1.6;}
@@ -26,16 +22,17 @@ a{color:var(--primary);text-decoration:none;}
 h1,h2,h3,h4{font-family:Georgia,serif;color:var(--ink);}
 
 /* NAVBAR */
-#navbar{position:fixed;top:0;left:0;right:0;height:var(--nav-h);background:var(--primary);color:#fff;display:flex;align-items:center;padding:0 16px;gap:12px;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.2);}
+#navbar{position:fixed;top:0;left:0;right:0;height:var(--nav-h);background:var(--primary-d);color:#fff;display:flex;align-items:center;padding:0 16px;gap:12px;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.2);}
 .nav-logo{font-family:Georgia,serif;font-size:18px;font-weight:bold;color:#fff;flex:1;line-height:1.2;}
 .nav-logo small{font-size:11px;opacity:.7;font-family:system-ui;font-weight:normal;display:block;}
 .nav-sel{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:6px;padding:6px 10px;font-size:13px;}
 .nav-sel option{color:var(--ink);background:var(--surface);}
 .nav-btn{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:6px;padding:6px 12px;font-size:13px;transition:background .15s;}
 .nav-btn:hover{background:rgba(255,255,255,.25);}
+.nav-btn-lbl{font-size:10px;display:block;opacity:.85;line-height:1;margin-top:2px;}
 
 /* SIDEBAR */
-#sidebar{position:fixed;top:var(--nav-h);left:0;bottom:0;width:var(--side-w);background:var(--surface);border-right:1px solid var(--border);overflow-y:auto;padding:8px 0;z-index:50;}
+#sidebar{position:fixed;top:var(--nav-h);left:0;bottom:0;width:var(--side-w);background:var(--primary-l);border-right:1px solid var(--border);overflow-y:auto;padding:8px 0;z-index:50;}
 .sb-sec{padding:10px 16px 4px;font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;}
 .sb-item{display:flex;align-items:center;gap:10px;padding:9px 16px;color:var(--ink2);font-size:13px;cursor:pointer;border:none;background:none;width:100%;text-align:left;transition:background .1s;}
 .sb-item:hover{background:var(--ground);color:var(--ink);}
@@ -47,20 +44,29 @@ h1,h2,h3,h4{font-family:Georgia,serif;color:var(--ink);}
 #content{margin-top:var(--nav-h);margin-left:var(--side-w);min-height:calc(100vh - var(--nav-h));padding:24px;max-width:1100px;}
 
 /* LOGIN */
-#login-wrap{min-height:100vh;background:var(--primary);display:flex;align-items:center;justify-content:center;padding:24px;}
-.login-card{background:var(--surface);border-radius:16px;padding:40px;width:100%;max-width:420px;box-shadow:0 20px 60px rgba(0,0,0,.25);}
-.login-logo{text-align:center;margin-bottom:28px;}
-.login-logo h1{font-size:28px;color:var(--primary);}
-.login-logo p{color:var(--muted);font-size:13px;margin-top:4px;}
-.login-tabs{display:flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;margin-bottom:24px;}
-.login-tab{flex:1;padding:9px;text-align:center;font-size:13px;font-weight:500;background:none;border:none;color:var(--muted);transition:background .15s;}
-.login-tab.active{background:var(--primary);color:#fff;}
+#login-wrap{min-height:100vh;background:#F5EDE0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;}
+.login-card{background:#fff;color:#2D1A0E;border-radius:16px;padding:40px;width:100%;max-width:440px;box-shadow:0 8px 40px rgba(74,36,21,.18);overflow:hidden;}
+.login-card,.login-card *{color-scheme:light;}
+.login-card .fg label{color:#2D1A0E!important;}
+.login-card .fi{background:#fff!important;color:#2D1A0E!important;border-color:#D9C4A9!important;}
+.login-card .fi::placeholder{color:#8C6A50!important;}
+.login-card a{color:#B55810!important;}
+.login-card .btn-ghost{background:#fff!important;color:#5C3D28!important;border:1px solid #D9C4A9!important;}
+.login-logo{margin-bottom:0;}
+.login-logo-hdr{background:#4A2415;margin:-40px -40px 28px -40px;padding:22px 28px;display:flex;align-items:center;gap:14px;}
+.login-logo-icon{width:48px;height:48px;background:#B55810;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;font-family:Georgia,serif;color:#fff;font-weight:bold;flex-shrink:0;letter-spacing:-1px;}
+.login-logo-title{color:#fff;font-size:18px;font-weight:700;font-family:Georgia,serif;line-height:1.15;}
+.login-logo-sub{color:rgba(255,255,255,.7);font-size:11px;margin-top:3px;letter-spacing:.3px;}
+.login-subtitle{font-size:14px;color:#5C3D28;font-weight:600;margin:0 0 22px;}
+.login-tabs{display:flex;border:1px solid #D9C4A9;border-radius:8px;overflow:hidden;margin-bottom:24px;}
+.login-tab{flex:1;padding:9px;text-align:center;font-size:13px;font-weight:500;background:#fff;border:none;color:#8C6A50;transition:background .15s;}
+.login-tab.active{background:#B55810;color:#fff;}
 
 /* FORMS */
 .fg{margin-bottom:16px;}
 .fg label{display:block;font-size:13px;font-weight:500;color:var(--ink);margin-bottom:6px;}
 .fi{width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s;}
-.fi:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(21,85,160,.12);}
+.fi:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(181,88,16,.15);}
 .fi::placeholder{color:var(--muted);}
 textarea.fi{resize:vertical;min-height:100px;}
 
@@ -80,7 +86,7 @@ textarea.fi{resize:vertical;min-height:100px;}
 
 /* BADGES */
 .badge{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:20px;font-size:11px;font-weight:600;}
-.b-blue{background:#E6EEF9;color:var(--primary);}
+.b-blue{background:var(--primary-l);color:var(--primary);}
 .b-green{background:var(--success-bg);color:var(--success);}
 .b-red{background:var(--danger-bg);color:var(--danger);}
 .b-orange{background:var(--warn-bg);color:var(--warn);}
@@ -219,8 +225,14 @@ textarea.fi{resize:vertical;min-height:100px;}
 <div id="login-wrap">
   <div class="login-card">
     <div class="login-logo">
-      <h1>UFCA Connect</h1>
-      <p>Universidade Federal do Cariri — Portal Acadêmico</p>
+      <div class="login-logo-hdr">
+        <div class="login-logo-icon">UC</div>
+        <div>
+          <div class="login-logo-title">UFCA Connect</div>
+          <div class="login-logo-sub">Universidade Federal do Cariri</div>
+        </div>
+      </div>
+      <p class="login-subtitle">Acesse sua conta institucional</p>
     </div>
     <div class="login-tabs">
       <button class="login-tab active" onclick="setLoginTab('cpf')">CPF / Matrícula</button>
@@ -254,8 +266,8 @@ textarea.fi{resize:vertical;min-height:100px;}
       <option value="iruka">📋 Iruka — Secretaria</option>
       <option value="tenten">🎯 Tenten — Organizadora</option>
     </select>
-    <button class="nav-btn" aria-label="Notificações" onclick="navigate('notificacoes')">🔔</button>
-    <button class="nav-btn" aria-label="Meu perfil" onclick="navigate('perfil')">👤</button>
+    <button class="nav-btn" onclick="navigate('notificacoes')" style="display:flex;flex-direction:column;align-items:center;padding:4px 10px;">🔔<span class="nav-btn-lbl">Notif.</span></button>
+    <button class="nav-btn" onclick="navigate('perfil')" style="display:flex;flex-direction:column;align-items:center;padding:4px 10px;">👤<span class="nav-btn-lbl">Perfil</span></button>
     <button class="nav-btn" onclick="doLogout()">Sair</button>
   </nav>
   <aside id="sidebar"></aside>
@@ -373,7 +385,8 @@ function afterRender(r){
     if(ta){
       ta.value = S.relatorioTexto;
       const cnt = document.getElementById('rel-counter');
-      if(cnt){cnt.textContent=ta.value.length+' caracteres';cnt.style.color=ta.value.length<20?'var(--danger)':'var(--muted)';}
+      const len0=ta.value.length;
+      if(cnt){cnt.textContent=len0<20?len0+' / 20 mínimo':'✓ '+len0+' caracteres';cnt.style.color=len0<20?'var(--danger)':'var(--success)';}
     }
   }
   initToggles();
@@ -632,10 +645,16 @@ function renderKanbanCol(col, label){
   const cards = S.kanban[col];
   return `<div class="k-col" id="col-${col}" ondragover="event.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="dropCard(event,'${col}')">
     <div class="k-col-h">${label}<span class="k-cnt">${cards.length}</span></div>
-    ${cards.map(c=>`<div class="k-card" id="card-${c.id}" draggable="true" ondragstart="startDrag(event,'${c.id}','${col}')">
-      <div class="k-card-t">${c.t}</div>
-      <div class="k-card-m">${c.tipo}</div>
-      <div class="k-card-h">${c.h}h</div>
+    <div style="font-size:11px;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:4px;"><span>⠿</span> Arraste para mover</div>
+    ${cards.map(c=>`<div class="k-card" id="card-${c.id}" draggable="true" ondragstart="startDrag(event,'${c.id}','${col}')" title="Arraste para mover entre colunas">
+      <div style="display:flex;align-items:flex-start;gap:6px;">
+        <span style="color:var(--muted);font-size:18px;line-height:1.3;cursor:grab;flex-shrink:0;">⠿</span>
+        <div style="flex:1;">
+          <div class="k-card-t">${c.t}</div>
+          <div class="k-card-m">${c.tipo}</div>
+          <div class="k-card-h">${c.h}h</div>
+        </div>
+      </div>
     </div>`).join('')}
   </div>`;
 }
@@ -713,6 +732,10 @@ function renderRelatorio(){
     <div style="font-weight:600;color:var(--danger);margin-bottom:4px;">⚠ Relatório devolvido para correção</div>
     <p style="font-size:13px;">${b.relFeedback||'Verifique os comentários do orientador e reenvie.'}</p>
   </div>`:''}
+  ${st==='enviado'?`<div class="card mb16" style="border-left:4px solid var(--success);">
+    <div style="font-weight:600;color:var(--success);margin-bottom:4px;">✓ Relatório enviado ao orientador</div>
+    <p style="font-size:13px;">Seu orientador foi notificado e tem até 7 dias úteis para revisar. Você receberá confirmação por e-mail.</p>
+  </div>`:''}
   ${st==='aprovado'?`<div class="card mb16" style="border-left:4px solid var(--success);">
     <div style="font-weight:600;color:var(--success);margin-bottom:4px;">✓ Relatório aprovado pelo orientador</div>
     <p style="font-size:13px;">Parabéns! Seu relatório de julho/2026 foi aprovado.</p>
@@ -785,8 +808,8 @@ function renderRelatorioConfirm(){
 
 function enviarRelatorio(){
   S.bolsa.relStatus='enviado';
-  toast('Relatório enviado ao orientador!','ok');
-  navigate('dashboard');
+  toast('Relatório enviado com sucesso!','ok');
+  navigate('relatorio');
 }
 
 /* ===================== T4b — RELATÓRIO VENCIDO ===================== */
@@ -980,6 +1003,7 @@ function renderEventoInscricao(){
     <div class="fg"><label>Matrícula / CPF</label><input class="fi" value="2022001234"></div>
     <div class="fg"><label>E-mail institucional</label><input class="fi" value="${S.persona}@aluno.ufca.edu.br"></div>
     <div class="fg"><label>Curso</label><input class="fi" value="Bacharelado Interdisciplinar em Humanidades"></div>
+    <div class="fg"><label>Tipo de participação</label><select class="fi" id="ev-tipo"><option value="presencial">Presencial</option><option value="online">Online — transmissão ao vivo</option><option value="ouvinte">Ouvinte (sem emissão de certificado)</option></select></div>
     <div class="modal-ft" style="padding-top:16px;border-top:1px solid var(--border);">
       <button class="btn btn-s" onclick="navigate('evento-detalhe')">Cancelar</button>
       <button class="btn btn-p" onclick="confirmarInscricao(${e.id})">Confirmar inscrição →</button>
@@ -1310,7 +1334,8 @@ function toast(msg,type='info'){
 document.addEventListener('input',e=>{
   if(e.target.id==='rel-ta'){
     const cnt=document.getElementById('rel-counter');
-    if(cnt){cnt.textContent=e.target.value.length+' caracteres';cnt.style.color=e.target.value.length<20?'var(--danger)':'var(--muted)';}
+    const len=e.target.value.length;
+    if(cnt){cnt.textContent=len<20?len+' / 20 mínimo':'✓ '+len+' caracteres';cnt.style.color=len<20?'var(--danger)':'var(--success)';}
   }
 });
 
