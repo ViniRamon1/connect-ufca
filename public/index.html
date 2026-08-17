@@ -314,7 +314,12 @@ const S = {
     {id:3,nome:'Rock Lee',proj:'PIBIC — Técnicas de Documentação Científica',st:'aprovado',h:80,hm:80,ph:0},
   ],
   eventos: [
-    {id:1,nome:'Jornada Acadêmica UFCA 2026',data:'15',mes:'AGO',local:'Auditório Principal — Juazeiro',vagas:120,livres:23,inscrito:false,tags:['Acadêmico','Presencial'],desc:'O maior evento acadêmico anual da UFCA reúne pesquisadores, alunos e convidados externos para apresentações, mesas-redondas e workshops sobre inovação e pesquisa.'},
+    {id:1,nome:'Jornada Acadêmica UFCA 2026',data:'15',mes:'AGO',local:'Auditório Principal — Juazeiro',vagas:120,livres:23,inscrito:false,tags:['Acadêmico','Presencial'],desc:'O maior evento acadêmico anual da UFCA reúne pesquisadores, alunos e convidados externos para apresentações, mesas-redondas e workshops sobre inovação e pesquisa.',
+      trilhas:[
+        {nome:'Ciências Exatas e Tecnologia',inscritos:38,checkins:31},
+        {nome:'Humanidades e Cultura',inscritos:34,checkins:14},
+        {nome:'Extensão e Inovação',inscritos:25,checkins:22},
+      ]},
     {id:2,nome:'Workshop Escrita Científica',data:'10',mes:'AGO',local:'Sala 204 — UFCA',vagas:30,livres:5,inscrito:false,tags:['Workshop','Presencial'],desc:'Workshop intensivo sobre metodologia científica, normas ABNT, estrutura de artigos e boas práticas de escrita acadêmica.',urgente:true},
     {id:3,nome:'Seminário de Iniciação Científica',data:'22',mes:'AGO',local:'Online — Google Meet',vagas:200,livres:87,inscrito:false,tags:['IC','Online'],desc:'Seminário voltado a estudantes de graduação interessados em ingressar na pesquisa científica.'},
   ],
@@ -332,6 +337,8 @@ const S = {
   reviewId: null,
   notif: {email_apr:true,email_dev:true,email_ev:true,email_sis:false,push_urg:true},
   relatorioTexto: '',
+  noticiasLidas: {},
+  noticiaFiltro: 'Todas',
 };
 
 const TIPS={
@@ -384,8 +391,10 @@ function renderContent(r){
     'edital-detalhe': renderEditalDetalhe,
     'edital-form': renderEditalForm,
     'meus-eventos': renderMeusEventos,
+    'painel-estrategico': renderPainelEstrategico,
     secretaria: renderSecretaria,
     analise: renderAnalise,
+    'relatorio-duvidas': renderRelatorioDuvidas,
     notificacoes: renderNotificacoes,
     ajuda: renderAjuda,
     perfil: renderPerfil,
@@ -641,15 +650,26 @@ function renderBolsa(){
   const pct = Math.round(b.horas/b.horasMeta*100);
   const pctCls = pct<50?'danger':pct<75?'warn':'';
   const total = Object.values(S.kanban).flat().reduce((a,c)=>a+c.h,0);
+  const statusLbl={rascunho:'Rascunho',enviado:'Aguardando aprovação',devolvido:'Devolvido — correção pendente',aprovado:'Aprovado'}[b.relStatus]||'Rascunho';
+  const statusCls={rascunho:'',enviado:'b-blue',devolvido:'b-red',aprovado:'b-green'}[b.relStatus]||'';
   return `<div class="flex-b mb16">
     <div class="page-h" style="margin-bottom:0;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;"><div><h1>Atividades da Bolsa</h1><p>${b.tipo} — ${b.titulo}</p></div><button class="btn btn-ghost btn-sm" onclick="askAssistente('como registrar horas no kanban')" style="margin-top:4px;">💬 Ajuda</button></div>
     <button class="btn btn-p" onclick="showAddActivity()">+ Registrar Atividade</button>
   </div>
-  <div class="stats" style="grid-template-columns:repeat(4,1fr);">
+  <div class="card mb16" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-left:4px solid var(--primary);">
+    <div>
+      <div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;margin-bottom:4px;">Prioridade — prazo do relatório mensal</div>
+      <div style="font-size:20px;font-weight:700;">Prazo: dia ${b.prazo.split('/')[0]} <span class="badge ${statusCls}" style="font-size:12px;margin-left:8px;">${statusLbl}</span></div>
+    </div>
+    <button class="btn btn-p" onclick="navigate('relatorio')">📝 Ir para Relatório →</button>
+  </div>
+  <div class="stats" style="grid-template-columns:repeat(3,1fr);">
     <div class="stat"><div class="stat-val">${b.horas}h</div><div class="stat-lbl">Horas totais</div></div>
     <div class="stat"><div class="stat-val">${total}h</div><div class="stat-lbl">No kanban</div></div>
-    <div class="stat"><div class="stat-val">${pct}%</div><div class="stat-lbl">Progresso</div><div class="prog"><div class="prog-fill ${pctCls}" style="width:${pct}%"></div></div></div>
-    <div class="stat"><div class="stat-val">${b.prazo.split('/')[0]}</div><div class="stat-lbl">Prazo (dia)</div></div>
+    <div class="stat"><div class="stat-val">${pct}%</div><div class="stat-lbl">Progresso da meta</div><div class="prog"><div class="prog-fill ${pctCls}" style="width:${pct}%"></div></div></div>
+  </div>
+  <div class="flex-b mt16 mb8">
+    <span style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;">Contexto secundário — registro de atividades</span>
   </div>
   <div class="kanban" id="kanban-board">
     ${renderKanbanCol('planejado','📥 Planejado')}
@@ -1102,8 +1122,17 @@ function renderEventoQR(){
 
 /* ===================== T7 — NOTICIÁRIO ===================== */
 function renderNoticias(){
-  return `<div class="page-h"><h1>Noticiário</h1><p>Editais, resultados e comunicados da UFCA.</p></div>
-  ${S.noticias.map(n=>`<div class="news-card${n.urgente?' urgent':''}" onclick="S.currentNoticia=${n.id};navigate('edital-detalhe')">
+  const cats=['Todas','Edital','Notícia','Resultado'];
+  const f=S.noticiaFiltro;
+  const lista=S.noticias.filter(n=>f==='Todas'||n.cat===f);
+  const naoLidas=S.noticias.filter(n=>!S.noticiasLidas[n.id]).length;
+  return `<div class="page-h"><h1>Noticiário</h1><p>Editais, resultados e comunicados da UFCA${naoLidas>0?` — <strong>${naoLidas} não lida(s)</strong>`:''}.</p></div>
+  <div class="mb16" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+    ${cats.map(c=>`<span class="chip" style="cursor:pointer;${f===c?'background:var(--primary);color:#fff;border-color:var(--primary);':''}" onclick="filterNoticias('${c}')">${c}</span>`).join('')}
+    ${naoLidas>0?`<span class="chip" style="cursor:pointer;margin-left:auto;" onclick="marcarTodasLidas()">Marcar todas como lidas</span>`:''}
+  </div>
+  ${lista.length?lista.map(n=>{const lida=!!S.noticiasLidas[n.id];return `<div class="news-card${n.urgente?' urgent':''}" style="${lida?'opacity:.72;':''}position:relative;" onclick="marcarLida(${n.id});S.currentNoticia=${n.id};navigate('edital-detalhe')">
+    ${!lida?`<span class="badge b-blue" style="position:absolute;top:16px;right:16px;">NOVA</span>`:''}
     <div class="flex-b mb4">
       <div style="display:flex;gap:8px;align-items:center;">
         ${n.urgente?`<span class="badge b-urgent">URGENTE</span>`:''}
@@ -1112,10 +1141,13 @@ function renderNoticias(){
       </div>
       ${n.prazo?`<span style="font-size:12px;color:var(--muted);">Prazo: ${n.prazo}</span>`:''}
     </div>
-    <h3>${n.t}</h3>
+    <h3 style="${lida?'font-weight:400;':''}">${n.t}</h3>
     <p style="font-size:13px;color:var(--muted);margin-top:4px;">${n.txt.slice(0,100)}…</p>
-  </div>`).join('')}`;
+  </div>`;}).join(''):`<p class="txt-m">Nenhum item na categoria "${f}".</p>`}`;
 }
+function filterNoticias(c){S.noticiaFiltro=c;navigate('noticias');}
+function marcarLida(id){S.noticiasLidas[id]=true;}
+function marcarTodasLidas(){S.noticias.forEach(n=>S.noticiasLidas[n.id]=true);navigate('noticias');}
 
 /* ===================== T14 — DETALHE EDITAL ===================== */
 function renderEditalDetalhe(){
@@ -1196,7 +1228,7 @@ function renderMeusEventos(){
       <thead><tr><th>Evento</th><th>Data</th><th>Inscritos</th><th>Vagas</th><th>Status</th><th></th></tr></thead>
       <tbody>
         <tr><td><strong>Jornada Acadêmica UFCA 2026</strong></td><td>15/08/2026</td><td>97</td><td>120</td><td><span class="badge b-blue">Aberto</span></td>
-          <td><button class="btn btn-sm btn-s" onclick="toast('Lista de inscritos exportada.','ok')">📥 Exportar</button></td></tr>
+          <td style="display:flex;gap:6px;"><button class="btn btn-sm btn-s" onclick="toast('Lista de inscritos exportada.','ok')">📥 Exportar</button><button class="btn btn-sm btn-p" onclick="S.currentEvento=1;navigate('painel-estrategico')">📊 Painel</button></td></tr>
         <tr><td><strong>Workshop Escrita Científica</strong></td><td>10/08/2026</td><td>25</td><td>30</td><td><span class="badge b-orange">⚡ Quase cheio</span></td>
           <td><button class="btn btn-sm btn-s" onclick="toast('Lista de inscritos exportada.','ok')">📥 Exportar</button></td></tr>
         <tr><td><strong>Seminário de IC</strong></td><td>22/08/2026</td><td>113</td><td>200</td><td><span class="badge b-blue">Aberto</span></td>
@@ -1251,6 +1283,57 @@ function criarEvento(){
   navigate('meus-eventos');
 }
 
+/* ===================== T18b — PAINEL ESTRATÉGICO DO EVENTO (US20 · US37) ===================== */
+function renderPainelEstrategico(){
+  const ev=S.eventos.find(e=>e.id===S.currentEvento)||S.eventos[0];
+  const trilhas=ev.trilhas||[];
+  const totalInsc=trilhas.reduce((a,t)=>a+t.inscritos,0);
+  const totalCk=trilhas.reduce((a,t)=>a+t.checkins,0);
+  const pctGeral=totalInsc?Math.round(totalCk/totalInsc*100):0;
+  return `<button class="btn btn-ghost btn-sm mb16" onclick="navigate('meus-eventos')">← Voltar a Meus Eventos</button>
+  <div class="page-h"><h1>Painel Estratégico — ${ev.nome}</h1><p>Taxa de presença por trilha em tempo real · check-in via QR Code.</p></div>
+
+  <div class="card mb16">
+    <div class="card-title">📥 Contador Operacional — check-ins confirmados por trilha</div>
+    <p class="txt-m" style="font-size:12px;margin-bottom:12px;">Visão para voluntários no dia do evento — atualizado a cada 30 s.</p>
+    <div class="stats" style="grid-template-columns:repeat(${trilhas.length||1},1fr);">
+      ${trilhas.map(t=>`<div class="stat"><div class="stat-val">${t.checkins}/${t.inscritos}</div><div class="stat-lbl">${t.nome}</div></div>`).join('')}
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="flex-b mb8">
+      <div class="card-title" style="margin-bottom:0;">📊 Painel Estratégico — taxa de presença por trilha</div>
+      <button class="btn btn-s btn-sm" onclick="exportarPresencaCSV(${ev.id})">📄 Exportar CSV</button>
+    </div>
+    <table class="tbl">
+      <thead><tr><th>Trilha</th><th>Inscritos</th><th>Check-ins</th><th>Taxa de presença</th><th></th></tr></thead>
+      <tbody>
+        ${trilhas.map(t=>{const pct=t.inscritos?Math.round(t.checkins/t.inscritos*100):0;const baixa=pct<50;return `<tr>
+          <td>${t.nome}</td><td>${t.inscritos}</td><td>${t.checkins}</td>
+          <td><div class="prog" style="width:100px;display:inline-block;vertical-align:middle;"><div class="prog-fill ${baixa?'danger':pct<75?'warn':''}" style="width:${pct}%"></div></div> ${pct}%</td>
+          <td>${baixa?'<span class="badge b-urgent">⚠ Abaixo de 50%</span>':'<span class="badge b-green">OK</span>'}</td>
+        </tr>`;}).join('')}
+      </tbody>
+      <tfoot><tr style="font-weight:600;"><td>Total</td><td>${totalInsc}</td><td>${totalCk}</td><td>${pctGeral}%</td><td></td></tr></tfoot>
+    </table>
+    <p class="txt-m" style="font-size:12px;margin-top:12px;">Alerta automático (US37): trilhas com taxa de presença abaixo de 50% após 30 minutos do início são destacadas acima para ação do organizador.</p>
+  </div>`;
+}
+function exportarPresencaCSV(evId){
+  const ev=S.eventos.find(e=>e.id===evId)||S.eventos[0];
+  const linhas=[['Trilha','Inscritos','Check-ins','Taxa de presença (%)']];
+  (ev.trilhas||[]).forEach(t=>linhas.push([t.nome,t.inscritos,t.checkins,t.inscritos?Math.round(t.checkins/t.inscritos*100):0]));
+  const csv=linhas.map(l=>l.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(',')).join('\r\n');
+  const blob=new Blob(['﻿'+csv],{type:'text/csv;charset=utf-8;'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download=`presenca-${ev.nome.toLowerCase().replace(/[^a-z0-9]+/g,'-')}.csv`;
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+  toast('CSV de presença por trilha exportado.','ok');
+}
+
 /* ===================== T17 — SECRETARIA (IRUKA) ===================== */
 function renderSecretaria(){
   return `<div class="page-h"><h1>Painel PROCULT</h1><p>Gestão de bolsas e acompanhamento geral.</p></div>
@@ -1273,9 +1356,38 @@ function renderSecretaria(){
     <div class="card">
       <div class="card-title">Ações Rápidas</div>
       <button class="btn btn-s w100 mb8" style="justify-content:center;" onclick="navigate('analise')">📋 Analisar pedidos (3)</button>
-      <button class="btn btn-s w100 mb8" style="justify-content:center;" onclick="toast('Relatório gerado pelo assistente IA.','ok')">🤖 Relatório de dúvidas (IA)</button>
+      <button class="btn btn-s w100 mb8" style="justify-content:center;" onclick="navigate('relatorio-duvidas')">🤖 Relatório de dúvidas (IA)</button>
       <button class="btn btn-s w100" style="justify-content:center;" onclick="toast('Dados exportados.','ok')">📥 Exportar bolsistas</button>
     </div>
+  </div>`;
+}
+
+/* ===================== T17b — RELATÓRIO DE DÚVIDAS FREQUENTES (US06 · UC07) ===================== */
+const DUVIDAS_FREQUENTES=[
+  {tema:'Prazo de entrega do relatório mensal',qtd:34,fonte:'Manual do Bolsista PROCULT — Seção 4.2'},
+  {tema:'Como registrar horas no Kanban',qtd:27,fonte:'Manual do Bolsista PROCULT — Seção 5.1'},
+  {tema:'Documentação exigida para editais PIBIC/PIVIC',qtd:21,fonte:'Edital PIBIC/PIVIC — PRPI'},
+  {tema:'Como solicitar prorrogação de prazo',qtd:12,fonte:'Resolução PRPI 04/2026 — Art. 18'},
+  {tema:'Redefinição de senha / acesso ao sistema',qtd:9,fonte:'Portal gov.br — Suporte à Conta Digital'},
+];
+function renderRelatorioDuvidas(){
+  const total=DUVIDAS_FREQUENTES.reduce((a,d)=>a+d.qtd,0);
+  const max=Math.max(...DUVIDAS_FREQUENTES.map(d=>d.qtd));
+  return `<button class="btn btn-ghost btn-sm mb16" onclick="navigate('secretaria')">← Voltar ao Painel</button>
+  <div class="page-h"><h1>Relatório de Dúvidas Frequentes</h1><p>Gerado pelo Assistente com IA a partir das interações do mês — Julho/2026 (UC07).</p></div>
+  <div class="stats mb16">
+    <div class="stat"><div class="stat-val">${total}</div><div class="stat-lbl">Interações no mês</div></div>
+    <div class="stat"><div class="stat-val">${DUVIDAS_FREQUENTES.length}</div><div class="stat-lbl">Temas identificados</div></div>
+    <div class="stat"><div class="stat-val">0</div><div class="stat-lbl">Escalonadas ao secretário</div></div>
+  </div>
+  <div class="card">
+    <div class="card-title">Ranking de dúvidas por tema</div>
+    ${DUVIDAS_FREQUENTES.map(d=>`<div class="mb16">
+      <div class="flex-b mb4"><strong style="font-size:13px;">${d.tema}</strong><span class="txt-m" style="font-size:12px;">${d.qtd} ocorrências</span></div>
+      <div class="prog"><div class="prog-fill" style="width:${Math.round(d.qtd/max*100)}%"></div></div>
+      <p class="txt-m" style="font-size:11px;margin-top:2px;">📄 ${d.fonte}</p>
+    </div>`).join('')}
+    <button class="btn btn-s btn-sm" onclick="toast('Relatório exportado em PDF.','ok')">📥 Exportar relatório em PDF</button>
   </div>`;
 }
 
