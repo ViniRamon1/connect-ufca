@@ -257,16 +257,16 @@ Os wireframes de baixa fidelidade representam a estrutura da interface sem eleme
 
 ## Seção 6 — Protótipo de Alta Fidelidade
 
-> Implementado após revisão dos wireframes da Seção 5. Versão atual: **v1.3** (pós teste de usabilidade P06).
+> Implementado após revisão dos wireframes da Seção 5. Versão atual: **v1.6** (revisão do relatório do Marco 02 — cobertura de requisitos completada).
 
 | Campo | Valor |
 |---|---|
 | **Ferramenta** | HTML + Vanilla JS — SPA (Single-Page Application) |
 | **Publicação** | GitLab Page — [abrir protótipo](https://g11-283740.gitlab.io/) |
-| **Versão** | v1.3 (publicada em 12/08/2026 — pós teste de usabilidade P06) |
+| **Versão** | v1.6 (publicada em 16/08/2026 — US06, US20 e US37 implementadas) |
 | **Personas cobertas** | Sakura Haruno (bolsista) · Naruto Uzumaki (estudante) · Kakashi Hatake (orientador) · Iruka Umino (servidor PROCULT) · Tenten (organizadora) |
-| **Telas implementadas** | 21 telas principais + estados: T3b (tutorial), T4b (prazo vencido), T9b (confirmação), T10 (revisão orientador), T13 (QR code) |
-| **Cobertura de requisitos** | 38 de 40 US · UC01–UC25 · US40/UC16/RNA06 (prorrogação de prazo) |
+| **Telas implementadas** | 23 telas principais + estados: T3b (tutorial), T4b (prazo vencido), T9b (confirmação), T10 (revisão orientador), T13 (QR code) |
+| **Cobertura de requisitos** | **40 de 40 US** (100%) · UC01–UC25 · US40/UC16/RNA06 (prorrogação de prazo) |
 
 ### Design System
 
@@ -284,7 +284,7 @@ Os wireframes de baixa fidelidade representam a estrutura da interface sem eleme
 | **Tipografia — corpo** | system-ui, sans-serif |
 | **Tema** | Duplo: `prefers-color-scheme` + toggle `data-theme` |
 
-### Telas (T1–T21)
+### Telas (T1–T23)
 
 | ID | Tela | Persona | Fluxo |
 |---|---|---|---|
@@ -308,7 +308,9 @@ Os wireframes de baixa fidelidade representam a estrutura da interface sem eleme
 | T15 | Formulário de candidatura a edital | Naruto | Fluxo 4 |
 | T16 | Meus Eventos | Naruto | Fluxo 3 |
 | T17 | Secretaria / Área administrativa | Iruka | — |
+| T17b | Relatório de Dúvidas Frequentes (US06/UC07) | Iruka | — |
 | T18 | Análise e métricas | Iruka | — |
+| T18b | Painel Estratégico do Evento — contador operacional + taxa de presença (US20/US37) | Tenten | Fluxo 3 |
 | T19 | Notificações | Sakura | — |
 | T20 | Ajuda e suporte | Sakura | — |
 | T21 | Perfil do usuário | Sakura | — |
@@ -320,6 +322,7 @@ Os wireframes de baixa fidelidade representam a estrutura da interface sem eleme
 | **Fluxo 1 — Assistente IA** | Chat com respostas baseadas em palavras-chave + indicador de digitação (1,2–1,8s); tutorial automático no primeiro acesso | T3 → T3b → T3 |
 | **Fluxo 2 — Kanban + Relatório** | Drag-and-drop de cards entre colunas (Planejado → Em Execução → Concluído); horas incrementam/decrementam automaticamente; geração e revisão do relatório | T4 → T8 → T9 → T9b → T5 → T10 → devolução/aprovação; T4b (prazo vencido) |
 | **Fluxo 3 — Eventos** | Listagem → detalhe → inscrição → confirmação por QR code; toast de sucesso | T6 → T11 → T12 → T13 |
+| **Fluxo 3b — Painel Estratégico (organizador)** | Contador operacional de check-ins por trilha + tabela de taxa de presença com alerta automático (<50%) e exportação CSV real (Blob) | T16 → T18b |
 | **Fluxo 4 — Noticiário** | Feed de notícias e editais → detalhe → candidatura a edital | T7 → T14 → T15 |
 
 ### Dados de Mock
@@ -392,3 +395,30 @@ Publicação: [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/)
 | H09 | Nenhum feedback quando conexão de rede cai | 2 | Inspeção AH | `addEventListener('offline'/'online')` com toasts: "Sem conexão" / "Conexão restaurada" |
 | H10 | Nenhuma tela oferece ajuda contextual | 2 | Inspeção AH | Botão "💬 Ajuda" em Atividades, Relatório e Eventos; aciona `askAssistente(q)` com pergunta pré-preenchida |
 | T9-ORI | Formulário de criação de evento sem orientação, validação ou persistência | 2 | Teste P06 (T9) | Formulário com 8 campos, validação com foco automático e persistência em `S.eventos`; navega para "Meus Eventos" após criar |
+
+---
+
+### Correções v1.5 (revisão do relatório técnico — Marco 02 · 15/08/2026)
+
+| # | Problema | Sev. | Origem | Correção |
+|---|---|:---:|---|---|
+| C02 | Dashboard do bolsista (T4) sem hierarquia visual — kanban, horas, prazo e atividades competindo pela atenção | 2 | Inspeção CAEQ (backlog v1.4) | Cartão de prioridade isolado no topo com prazo e status do relatório em destaque + CTA; estatísticas secundárias reagrupadas abaixo; kanban rotulado como "CONTEXTO SECUNDÁRIO" |
+| C08 | Noticiário (T7) sem marcação de lido nem filtro por categoria | 1 | Inspeção CAEQ (backlog v1.4) | Filtro por categoria (Todas/Edital/Notícia/Resultado) via chips; marcação automática de "lida" ao abrir; badge "NOVA" nos não lidos; ação "Marcar todas como lidas" |
+
+> Estes dois itens fecham definitivamente o backlog de usabilidade identificado na inspeção CAEQ+AH (Seção 10.2 do relatório técnico) — ver `pesquisa/registro-problemas-usabilidade.md` para o histórico completo.
+
+---
+
+### Correções v1.6 (cobertura de requisitos completada — 16/08/2026)
+
+Três User Stories que constavam como "cobertas apenas no UCD, não no protótipo Hi-Fi" (38/40 → 40/40) ganharam telas reais e funcionais:
+
+| # | US / UC | Tela | Implementação |
+|---|---|---|---|
+| 1 | **US06** — Servidor: assistente gera relatório das dúvidas mais frequentes do mês (UC07) | T17b (nova) | Tela "Relatório de Dúvidas Frequentes": ranking de 5 temas com contagem de ocorrências, barra de proporção e fonte normativa citada por tema; acessível pelo botão "🤖 Relatório de dúvidas (IA)" no painel da secretaria (antes um `toast()` sem conteúdo real) |
+| 2 | **US20** — Organizador: contador de check-ins confirmados por trilha | T18b (nova) | Bloco "Contador Operacional" com card por trilha (`checkins/inscritos`) — dado de mock adicionado ao evento "Jornada Acadêmica UFCA 2026" (3 trilhas) |
+| 3 | **US37** — Organizador: painel estratégico com taxa de presença e exportação CSV | T18b (nova) | Bloco "Painel Estratégico" com tabela de taxa de presença por trilha, alerta visual automático quando < 50% e botão "Exportar CSV" que gera e baixa um arquivo CSV real via `Blob`/`URL.createObjectURL` |
+
+Acesso: "Meus Eventos" (Tenten) → botão "📊 Painel" na linha do evento → T18b. A UI diferencia claramente a visão operacional (contadores simples, para voluntários no dia do evento) da visão estratégica (taxa de presença, alerta e exportação, para o organizador), conforme a decisão de design original da Seção 2 (Fluxo 3).
+
+**Cobertura de requisitos após v1.6: 40 de 40 User Stories (100%).**

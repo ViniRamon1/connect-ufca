@@ -1,7 +1,8 @@
 # Relatório Técnico — UFCA Connect
 
-> Trabalho Prático I — Marco 01 · Relatório Técnico Final (v2.0.0)  
+> Trabalho Prático I — Marco 02 · Relatório Técnico Complementar (v3.0.0)  
 > Equipe 11 · Antônio Lô · Vinicius Ramon · Engenharia de Requisitos e IHC · UFCA · 2026
+> Complementa o Relatório do Marco 01 (v2.0.0) com os artefatos das Promessas 04, 05 e 06: Mapa de Jornada expandido, Service Blueprint, Casos de Uso UML, Diagramas de Atividades e de Fluxo de Interação, Protótipo de Alta Fidelidade navegável (v1.1 → v1.6, cobertura completa das 40 US) e Avaliação de Usabilidade completa (inspeção + teste com 10 usuários reais).
 
 ---
 
@@ -37,6 +38,14 @@ Do ponto de vista prático, a UFCA não possui atualmente nenhum canal centraliz
 - Construir 6 personas com as metodologias PATHY 4.1 e CHATY 2.0
 - Produzir mapa de empatia, mapa de jornada e análise hierárquica de tarefas como instrumentos intermediários de síntese
 - Entregar protótipos de baixa fidelidade com wireflow de navegação rastreável às User Stories
+
+**Objetivos específicos do Marco 02 (acrescentados neste relatório):**
+
+- Expandir o mapa de jornada para duas personas (Sakura Haruno e Kakashi Hatake) e complementá-lo com um Service Blueprint que exponha a maquinaria organizacional por trás da experiência
+- Modelar os casos de uso do sistema em notação UML (diagrama de casos de uso + especificação descritiva) e os quatro fluxos críticos em diagramas de atividades
+- Implementar um protótipo de alta fidelidade navegável (SPA HTML/JS, 23 telas), publicado em ambiente real (GitLab Pages), cobrindo as 40 User Stories especificadas
+- Avaliar o protótipo por inspeção especialista (CAEQ + Avaliação Heurística) e por teste de usabilidade com usuários reais, medindo efetividade, eficiência e satisfação (SUS) conforme ISO 9241-11:2018
+- Aplicar as correções identificadas em ciclos iterativos rastreáveis (v1.1 → v1.6), documentando cada problema, sua origem e sua evidência de correção
 
 ---
 
@@ -109,6 +118,8 @@ A pesquisa seguiu o framework de Design Centrado no Usuário (DCU), estruturado 
 | 3 | Especificação de requisitos | 40 User Stories · 4 BPMNs · Matriz de rastreabilidade 40×9 |
 | 4 | Modelagem de personas e empatia | 6 personas PATHY 4.1 + CHATY 2.0 · Mapa de empatia · Mapa de jornada |
 | 5 | Prototipagem de baixa fidelidade | Wireflow (7 telas) · Decisões de design rastreadas às entrevistas |
+| 6 *(Marco 02)* | Modelagem UML e prototipagem de alta fidelidade | Mapa de jornada expandido (2 personas) · Service Blueprint · UCD + Casos de Uso descritivos (28 UCs) · Diagramas de Atividades (F1–F4) e de Fluxo de Interação (D1–D5) · Protótipo Hi-Fi navegável (23 telas, cobertura completa das 40 US) |
+| 7 *(Marco 02)* | Validação e avaliação de usabilidade | Inspeção heurística pré-protótipo · Cognitive Walkthrough · Inspeção CAEQ + AH pós-protótipo (18 problemas) · Registro de inconsistências (13) · Teste de usabilidade com 10 usuários (SUS 91,25) · 4 ciclos de correção rastreados (v1.1 → v1.5) |
 
 ### 3.1 Coleta de Dados — Entrevistas Semiestruturadas
 
@@ -337,24 +348,84 @@ A análise temática cruzada das quatro entrevistas revelou três padrões que a
 
 ---
 
-## 6. Mapa de Jornada
+## 6. Mapa de Jornada e Service Blueprint
 
-O mapa de jornada foi elaborado para a persona **Sakura Haruno** no cenário de entrega do relatório mensal de atividades — cenário eleito por representar o fluxo de maior frequência (mensal, obrigatório para manutenção da bolsa) e maior impacto emocional negativo documentado nas entrevistas.
+> **Atualização Marco 02:** esta seção substitui e expande a versão do Marco 01 (mapa único de Sakura, 6 momentos críticos). A versão v2.2.0 cobre duas personas com 8 e 9 etapas detalhadas, respectivamente, e é complementada por um Service Blueprint que expõe a maquinaria organizacional por trás da experiência. Artefato completo: [`pesquisa/jornada-usuario.md`](pesquisa/jornada-usuario) e [`pesquisa/service-blueprint.md`](pesquisa/service-blueprint).
 
-A jornada mapeou 10 etapas com os seguintes atributos por etapa: ação do usuário, pensamento, emoção dominante, ponto de dor com referência à entrevista de origem, canal utilizado e oportunidade de melhoria com rastreabilidade à US.
+### 6.1 Mapa 1 — Sakura Haruno (Bolsista)
 
-**Momentos críticos de intervenção:**
+Cenário: ciclo completo do relatório mensal de atividades, da descoberta do prazo à confirmação do pagamento. Todos os pontos de dor rastreados à entrevista E2. A jornada foi consolidada de 10 para **8 etapas** (recomendação NNGroup de 5–7 etapas para mapas de jornada; as etapas 1–2 e 7–8 originais foram mescladas por representarem o mesmo momento contínuo).
 
-| Etapa | Problema atual | Canal hoje | Solução proposta | US |
-|---|---|---|---|---|
-| Lembrança do prazo | Descoberta reativa via WhatsApp da orientadora | WhatsApp | Alerta automático 3 dias antes do prazo | US30 |
-| Consulta do prazo | SIGAA sem prazo em destaque; busca manual | SIGAA | Badge no dashboard com dias restantes | US31 |
-| Lançamento de horas | SIGAA bloqueia retroatividade; bloco de notas externo | SIGAA + bloco | Lançamento retroativo dentro do período do vínculo | US07 |
-| Preenchimento do relatório | Campo de horas esquecido com frequência | SIGAA | Validação obrigatória antes do envio com mensagem descritiva | US39 |
-| Aguarda aprovação do orientador | WhatsApp como canal de comunicação "oficial" | WhatsApp | Canal formal integrado com notificação por e-mail | US08, US38 |
-| Confirmação de pagamento | Pendências invisíveis detectadas apenas no bloqueio | SIGAA (manual) | Status do vínculo em destaque no dashboard | US31 |
+| Etapa | Ação | Emoção dominante | Ponto de dor | Oportunidade | US |
+|---|---|---|---|---|---|
+| 1. Descoberta do prazo | Recebe cobrança da orientadora no WhatsApp; confirma data no SIGAA | Ansiedade · Surpresa | Prazo comunicado informalmente; SIGAA sem destaque (E2) | Alerta automático D-3 + badge de dias restantes | US30 · US31 |
+| 2. Lançamento de atividades | Tenta lançar atividades de dias anteriores | Insegurança | SIGAA bloqueia retroatividade sem mensagem clara (E2) | Seletor de data com retroatividade total no período do vínculo | US07 |
+| 3. Preenchimento do relatório | Preenche horas, categorias e descrições | Concentração · Risco de erro | Campo de horas esquecido com frequência (E4) | Validação obrigatória: bloqueia envio com horas = 0 | US39 |
+| 4. Envio do relatório | Clica em "Enviar relatório" | Alívio antecipado · Medo de erro | Relatório já devolvido antes por erro de preenchimento | Tela de confirmação com resumo antes do envio final | US31 |
+| 5. Aguarda resposta | Verifica WhatsApp esperando retorno da orientadora | Incerteza · Ansiedade | Aprovação/devolução comunicada informalmente, sem histórico (E2) | Notificação por e-mail em ≤5 min com texto da observação | US08 |
+| 6. Devolução e correção | Recebe "corrija a tarefa X" no WhatsApp; corrige e reenvia | Frustração · Urgência · Alívio parcial | Sem link direto nem confirmação de reenvio (E2) | Canal formal com histórico + link direto + confirmação de reenvio | US08 · US38 · US31 |
+| 7. Aprovação | Recebe confirmação de aprovação | Alívio · Satisfação | Sem notificação automática — precisava perguntar (E2) | Notificação automática de aprovação com status atualizado | US08 |
+| 8. Confirmação do pagamento | Verifica se a bolsa será creditada sem pendências | Incerteza residual | Pendências aparecem após aprovação sem aviso (E2) | Status de pagamento visível no dashboard | US31 |
 
-A curva emocional da jornada revela dois vales acentuados: nas etapas 1–2 (descoberta tardia do prazo, ansiedade alta) e nas etapas 6–7 (espera por resposta sem visibilidade de status, frustração máxima). Esses dois pontos concentraram as maiores oportunidades de intervenção e geraram as US30, US31 e US38 como Must Have.
+**Momento da Verdade — Etapa 7:** primeira notificação de aprovação recebida pelo próprio sistema, sem precisar perguntar à orientadora. Se o UFCA Connect falhar nesse ponto, o bolsista retorna ao WhatsApp como canal "oficial" — e a proposta de valor do produto colapsa exatamente aí.
+
+A curva emocional (ver diagrama visual) revela dois vales: etapas 1–2 (descoberta tardia do prazo) e etapas 5–6 (espera sem visibilidade + devolução). Esses dois vales concentram as oportunidades que geraram US30, US31 e US38 como Must Have.
+
+![Mapas de Jornada — UFCA Connect](../uploads/journey-map-v2.2.svg)
+
+### 6.2 Mapa 2 — Kakashi Hatake (Orientador)
+
+Cenário: ciclo de aprovação do relatório de Sakura, do recebimento da notificação até a aprovação final com geração de PDF. Todos os pontos de dor rastreados à entrevista E4. Mapa com **9 etapas** — desvio documentado da recomendação NNGroup de 5–7, pois a etapa 9 (visão geral do painel de todos os orientandos, US13) cobre um comportamento distinto que não pode ser mesclado sem perda de informação relevante para os requisitos.
+
+| Etapa | Ação | Emoção dominante | Ponto de dor | Oportunidade | US |
+|---|---|---|---|---|---|
+| 1. Notificação de envio | Sabe do envio pelo WhatsApp da Sakura | Neutro · Desconforto | Sistema não notifica o orientador (E4) | Notificação automática ao orientador com link direto | US11 |
+| 2. Localização do relatório | Navega pelo SIGAA para achar o relatório pendente | Frustração · Perda de tempo | SIGAA sem fila centralizada de aprovações (E4) | Dashboard com fila de pendentes ordenada por prazo | US11 |
+| 3. Leitura do relatório | Abre o PDF em aba separada, tenta lembrar o contexto | Concentração · Incerteza | Sem histórico integrado de horas e tarefas (E4) | Painel de aprovação com relatório + histórico lado a lado | US11 |
+| 4. Verificação de horas | Compara horas declaradas com sua memória das reuniões | Dúvida · Cuidado | Sem registro formal semanal; depende da memória (E4) | Linha do tempo de tarefas concluídas do período | US09 |
+| 5. Decisão: aprovar ou devolver | Decide devolver por descrição incompleta | Responsabilidade · Cuidado | Devolução via WhatsApp sem registro formal (E4, E2) | Formulário de devolução com observação obrigatória vinculada à tarefa | US11 · US38 |
+| 6. Registro da devolução | Seleciona tarefa, escreve observação, devolve | Organização · Alívio | Sem rastreabilidade se o motivo for questionado depois (E2, E4) | Histórico de devoluções com timestamp visível a ambos | US38 |
+| 7. Aguarda correção | Verifica no WhatsApp se já foi corrigido | Impaciência · Sobrecarga | Sem notificação de reenvio (E4) | Notificação automática quando o relatório é reenviado | US11 |
+| 8. Aprovação final | Aprova com um clique | Satisfação · Eficiência | PDF gerado manualmente em outra ferramenta (E4) | PDF automático + notificação à bolsista em ≤5 min | US11 · US12 |
+| 9. Visão geral do painel | Verifica outros orientandos pendentes | Controle · Gestão | 20+ orientandos sem rastreio sem planilha manual (E4) | Dashboard com badge de status por orientando | US13 |
+
+**Momento da Verdade — Etapa 6:** primeiro registro formal de devolução com observação vinculada à tarefa. Se Kakashi ainda precisar do WhatsApp para comunicar a devolução, o canal formal não substitui o informal — e a dor raiz de E4 permanece sem solução.
+
+### 6.3 Visão Comparativa: Sakura × Kakashi
+
+| Momento do ciclo | Dor de Sakura | Dor de Kakashi |
+|---|---|---|
+| Comunicação de prazo | Descobre pelo WhatsApp | Não é notificado pelo sistema |
+| Localização do processo | SIGAA sem destaque | SIGAA sem fila de aprovações |
+| Registro de atividades | Campo de horas esquecido | Sem visibilidade das atividades semanais |
+| Devolução | Recebe por WhatsApp sem histórico | Envia por WhatsApp sem rastreabilidade |
+| Confirmação final | Não sabe se foi aprovado | Não sabe se foi reenviado |
+| **Causa raiz compartilhada** | **Ausência de feedback automático do sistema** | **Ausência de feedback automático do sistema** |
+
+A causa raiz idêntica nas duas personas — apesar de papéis institucionais opostos (quem envia × quem aprova) — reforça que o problema é sistêmico, não um atrito isolado de um perfil específico.
+
+### 6.4 Service Blueprint
+
+O Service Blueprint complementa o mapa de jornada: enquanto a jornada mostra a perspectiva emocional do usuário, o blueprint expõe a maquinaria organizacional (frontstage/backstage) por trás de cada etapa da experiência, seguindo o modelo de 5 camadas de Bitner, Ostrom e Morgan — evidências físicas, ações do usuário, frontstage (visível), backstage (invisível) e processos de suporte — separadas por 3 linhas estruturais (interação, visibilidade, interação interna).
+
+O blueprint cobre as **8 etapas** do ciclo de relatório mensal, unificando as jornadas de Sakura e Kakashi em um único fluxo organizacional ponta a ponta:
+
+![Service Blueprint — UFCA Connect](../uploads/service-blueprint-visual.svg)
+
+**Resumo dos pontos de falha críticos identificados:**
+
+| Etapa | Ponto de falha atual | Solução UFCA Connect | US |
+|---|---|---|---|
+| 1. Alerta de prazo | Bolsista descobre prazo por WhatsApp | Alerta automático D-3 | US30 |
+| 2. Registro de atividades | SIGAA bloqueia retroatividade sem mensagem clara | Formulário com retroatividade explícita | US07 |
+| 3. Envio do relatório | Campo de horas não validado → devoluções | Validação obrigatória antes do envio | US39 |
+| 4. Notificação ao orientador | Orientador não é notificado do envio | Notificação automática ao evento de envio | US11 |
+| 5. Análise do relatório | Orientador sem contexto histórico | Painel integrado com histórico de atividades | US11 · US09 |
+| 6. Decisão (devolução) | Devolução por WhatsApp sem rastreabilidade | Canal formal com registro e link direto | US11 · US38 |
+| 7. Correção e reenvio | Orientador não sabe do reenvio | Notificação automática de reenvio | US11 |
+| 8. Aprovação final | Bolsista não é notificada; PDF gerado manualmente | Aprovação → PDF → notificação automática em ≤5 min | US11 · US12 |
+
+Cada etapa do blueprint foi verificada contra o processo BPMN P1 (Registro e Aprovação de Relatório), confirmando que as *pools* e *gateways* do BPMN correspondem exatamente às transições de frontstage/backstage documentadas — nenhuma etapa do blueprint ficou sem correspondente no processo formal, e vice-versa.
 
 ---
 
@@ -572,7 +643,9 @@ Os processos foram modelados em notação BPMN 2.0 com raias por ator, cobrindo 
 
 O processo P1 inclui dois caminhos documentados: o caminho feliz (`rascunho → enviado → aprovado → PDF gerado`) e o caminho de exceção (`enviado → devolvido → corrigido → reenviado → aprovado`), com a regra RNA05 exigindo observação mínima de 20 caracteres na devolução.
 
-### 8.4 Regras de Negócio — 21 Regras
+### 8.4 Regras de Negócio — 27 Regras
+
+> **Atualização Marco 02:** +6 regras formalizadas na Promessa 04 — RNA07–RNA09 (Gestão de Vínculos, cobrindo lacunas de UC04, UC12 e UC15) e um novo módulo RNAdm01–RNAdm03 (Administração do Sistema, cobrindo UC26–UC28 do ator Administrador Geral).
 
 #### Módulo Assistente com IA (RNI)
 
@@ -594,6 +667,9 @@ O processo P1 inclui dois caminhos documentados: o caminho feliz (`rascunho → 
 | RNA04 | PDF gerado somente após aprovação | Aprovação formal do orientador | PDF consolidado disponibilizado em até 5 min | US13 |
 | RNA05 | Devolução exige observação mínima | Orientador tenta devolver relatório | Bloqueado se observação < 20 caracteres; contagem visível no campo | US11 |
 | RNA06 | Prorrogação exige protocolo | Relatório com prazo expirado | Sistema gera protocolo à ProEx; relatório bloqueado até resposta institucional | US40 |
+| RNA07 *(Marco 02)* | Fallback de integração SIGAA | Integração SIGAA indisponível durante pré-preenchimento de perfil | Campos mantidos em branco para preenchimento manual; usuário informado da indisponibilidade; acesso ao sistema não bloqueado | US27 |
+| RNA08 *(Marco 02)* | Campos obrigatórios de tarefa no kanban | Criação de nova tarefa pelo orientador | Tarefa exige título, responsável, prazo e categoria — envio bloqueado com destaque dos campos ausentes | US09 |
+| RNA09 *(Marco 02)* | Retenção e notificação de mensagens do canal | Mensagem enviada no canal orientador–bolsista | Registrada com timestamp e remetente; retida pelo período do vínculo + 12 meses após encerramento; destinatário notificado por e-mail em até 5 min | US38 |
 
 #### Módulo Gestão de Eventos (RNE)
 
@@ -614,6 +690,14 @@ O processo P1 inclui dois caminhos documentados: o caminho feliz (`rascunho → 
 | RNN03 | Preferências salvas entre sessões | Usuário aplica filtros | Preferências persistidas e reaplicadas automaticamente na próxima sessão | US22 · US26 |
 | RNN04 | Alertas segmentados por área | Orientador com área de pesquisa/extensão | Editais relevantes entregues separados do informe geral | US21 · US24 |
 | RNN05 | Publicação restrita ao setor | Secretário tenta publicar no feed | Publicação permitida somente no feed do setor vinculado à sua conta | US24 |
+
+#### Módulo Administração do Sistema (RNAdm) *(Marco 02)*
+
+| ID | Regra | Condição | Consequência | Caso de Uso |
+|---|---|---|---|---|
+| RNAdm01 | Alterações de perfil e permissão rastreadas | Administrador Geral cria, edita, desativa ou remove conta ou permissão | Registro imediato no log de auditoria com timestamp, ator, usuário afetado e estado anterior/posterior | UC26 |
+| RNAdm02 | Retenção de logs de auditoria | Geração de qualquer entrada no log | Log retido por no mínimo 12 meses; não editável nem excluível pelo Administrador; backup automático | UC27 |
+| RNAdm03 | Confirmação obrigatória para parâmetros críticos | Edição de parâmetros globais (SMTP, endpoint SIGAA, intervalos de notificação) | Modal exibe resumo das mudanças; alteração só salva após confirmação explícita; registrada no log | UC28 |
 
 ### 8.5 Requisitos Não Funcionais — 25 RNFs
 
@@ -672,9 +756,9 @@ O processo P1 inclui dois caminhos documentados: o caminho feliz (`rascunho → 
 | RNF-POR-02 | Design responsivo | Funcional em smartphones, tablets e desktops sem perda de funcionalidade |
 | RNF-POR-03 | Acesso exclusivo via navegador | Sem instalação de software, plugin ou aplicativo nativo |
 
-### 8.6 Matriz de Rastreabilidade
+### 8.6 Matriz de Rastreabilidade — Evidências (Marco 01) e Artefatos de Software (Marco 02)
 
-A matriz relaciona as 40 User Stories com 9 fontes de evidência:
+A matriz do Marco 01 relaciona as 40 User Stories com 9 fontes de **evidência empírica**:
 
 | Fonte | Descrição |
 |---|---|
@@ -687,7 +771,7 @@ A matriz relaciona as 40 User Stories com 9 fontes de evidência:
 
 **Resultado:** 100% das 24 Must Have apresentam rastreabilidade a pelo menos 2 fontes independentes. Nenhum requisito Must Have existe sem evidência empírica de campo.
 
-**Amostras de rastreabilidade:**
+**Amostras de rastreabilidade (evidência):**
 
 | US | Título | Fontes |
 |---|---|---|
@@ -698,9 +782,91 @@ A matriz relaciona as 40 User Stories com 9 fontes de evidência:
 | US21 | Notificação de edital compatível | E1 · E2 · E4 · SV · RNN02 |
 | US39 | Validação de horas antes do envio | E4 · RNA03 · HTA1A · BP-P1 |
 
+> **Atualização Marco 02:** uma segunda matriz — independente e complementar — relaciona as 40 US e as 25 RNFs a **6 artefatos de software** produzidos nas Promessas 03–06 (protótipo, caso de uso, BPMN, jornada, service blueprint, diagrama de interação). Artefato completo: [`pesquisa/matriz-rastreabilidade.md`](pesquisa/matriz-rastreabilidade).
+
+**Cobertura de requisitos funcionais por artefato de software:**
+
+| Artefato | US cobertas | % do total (40 US) |
+|---|---|---|
+| Protótipo (T1–T23) | 40 | 100% |
+| Caso de Uso (UC01–UC25) | 40 | 100% |
+| BPMN (P1–P4) | 19 | 48% |
+| Mapa de Jornada | 10 | 25% |
+| Service Blueprint | 8 | 20% |
+| Diagrama de Fluxo de Interação (D1–D5) | 18 | 45% |
+
+Os RNFs de infraestrutura, conformidade legal e arquitetura (`RNF-SEG-03/06/07`, `RNF-DES-03/04`, `RNF-CON-01/02/03`, `RNF-POR-01/03` — 10 dos 25) não têm representação em nenhum artefato de modelagem: são requisitos não funcionais que demandarão artefatos de arquitetura próprios em fase de implementação, e essa lacuna é registrada deliberadamente — não é uma falha de rastreabilidade, mas o limite esperado do que um protótipo e seus modelos de interação conseguem representar antes da implementação real.
+
+**Amostras de rastreabilidade (software):**
+
+| US | Protótipo | Caso de Uso | BPMN | Jornada | Blueprint | Diagrama |
+|---|---|---|---|---|---|---|
+| US01 | T3 | UC05 | P2 | — | — | D2 |
+| US07 | T4 | UC09 | P1 | Sakura Et.2 | Et.2 | D3 |
+| US11 | T5 | UC10 | P1 | Kakashi Et.1–8 | Et.4–8 | D3 |
+| US16 | T6 | UC20 | P3 | — | — | D4b |
+| US39 | T4 | UC09 | P1 | Sakura Et.3 | Et.3 | D3 |
+
+### 8.7 Casos de Uso — UCD e Especificação Descritiva
+
+> Artefato completo: [`pesquisa/diagrama-casos-de-uso.md`](pesquisa/diagrama-casos-de-uso) e [`pesquisa/casos-de-uso-descritivos.md`](pesquisa/casos-de-uso-descritivos).
+
+Os requisitos funcionais foram remodelados em notação UML 2.5.1 de casos de uso, no estilo visual **Blueprint Functionalist** do projeto. A modelagem cobre **9 atores** (7 primários + 2 sistemas externos — SIGAA e Sistema de E-mail) generalizados a partir de um ator abstrato **Usuário Autenticado**, organizados em **6 pacotes** e **28 casos de uso** (UC01–UC28):
+
+| Pacote | Casos de Uso | Foco |
+|---|---|---|
+| A — Autenticação e Perfil | UC01–UC04 | Login, recuperação de senha, sessão, pré-preenchimento via SIGAA |
+| B — Assistente com IA | UC05–UC08 | Interação em linguagem natural, escalonamento, relatório de dúvidas, tutorial |
+| C — Gestão de Vínculos | UC09–UC16 | Ciclo completo de relatório mensal, kanban, dashboard, canal formal, prorrogação |
+| D — Gestão de Eventos | UC17–UC21 | Criação, inscrição, check-in por QR Code, certificado, painel estratégico |
+| E — Noticiário e Oportunidades | UC22–UC25 | Feed personalizado, publicação por setor, inscrição pelo card, preferências |
+| F — Administração do Sistema *(Marco 02)* | UC26–UC28 | Gestão de usuários e permissões, logs de auditoria, parâmetros globais |
+
+![Diagrama UCD — Visão Geral](../uploads/ucd-visao-geral.png)
+
+*Diagrama 1 do UCD completo — atores, sistemas externos e associação com os 6 pacotes. Os diagramas por pacote (2–7) e as legendas de notação estão em `pesquisa/diagrama-casos-de-uso.md`.*
+
+A notação segue a convenção UML padrão de `«include»` (o caso base sempre invoca o incluído) e `«extend»` (a extensão insere comportamento opcional sob condição específica). Exemplos centrais: UC05 `«include»` UC06 (toda interação com o assistente pode escalar automaticamente ao secretário); UC09 `«include»` UC10 (todo relatório enviado entra no fluxo de aprovação); UC18 `«include»` UC19 (toda inscrição habilita o check-in); UC24 `«include»` UC18 (inscrição pelo card do feed reaproveita a lógica de inscrição do Pacote D, evitando duplicação).
+
+**Nota de produto:** por definição, o Pacote B (Assistente com IA) nunca se associa diretamente ao Sistema de E-mail — o assistente não dispara notificações proativas (RNI05); todo alerta automático parte de outro pacote, reforçando a separação de responsabilidades entre "responder sob demanda" e "notificar proativamente".
+
+### 8.8 Diagrama de Atividades — 4 Fluxos Modelados
+
+> Artefato completo: [`pesquisa/diagrama-atividades.md`](pesquisa/diagrama-atividades).
+
+Os 4 fluxos priorizados foram modelados em notação UML 2.5 de diagrama de atividades, detalhando decisões, ações e fluxos alternativos do ponto de vista do usuário — nível de detalhe abaixo do BPMN (que modela o processo institucional entre atores) e acima do wireframe (que modela apenas a tela).
+
+| Fluxo | Processo BPMN | Personas | US cobertas | Fluxos alternativos |
+|---|---|---|---|---|
+| F1 — Assistente com IA | P2 | Sakura · Kakashi | US01–US05, US29 | FA1 ambiguidade (clarificação) · FA2 timeout (RNF-DES-02) |
+| F2 — Registro e Aprovação de Relatório | P1 | Sakura · Kakashi · Iruka | US07–US11, US13, US30, US31, US38, US39 | FA1 prazo vencido (US40/UC16/RNA06) · FA2 rascunho salvo |
+| F3 — Inscrição e Check-in em Evento | P3 · P4 | Naruto · Tenten | US16–US20, US34–US37 | FA1 criação de evento (Tenten) · FA2 painel estratégico (US37) |
+| F4 — Feed de Notícias e Oportunidades | — (fluxo novo) | Naruto · Sakura · Kakashi | US21–US25 | FA1 notificação proativa (US21) · FA2 busca por palavras-chave (US24) |
+
+O Fluxo 2 é o mais complexo dos quatro: modela o ciclo completo de estado do relatório (`rascunho → enviado → aprovado`, com o caminho de exceção `enviado → devolvido → corrigido → reenviado → aprovado`), incluindo a validação de horas (decisão "Horas maior que 0?") e a validação de observação mínima na devolução (decisão "Mínimo 20 caracteres?") — ambas regras de negócio (RNA03, RNA05) tornadas explícitas como pontos de decisão no diagrama, não apenas como texto de regra.
+
+### 8.9 Diagrama de Fluxo de Interação — 5 Diagramas
+
+> Artefato completo: [`pesquisa/diagrama-fluxo-interacao.md`](pesquisa/diagrama-fluxo-interacao).
+
+Complementar ao wireflow (Seção 9.4), o diagrama de fluxo de interação detalha a navegação entre telas com o mesmo rigor visual do design system Blueprint Functionalist, cobrindo 18 das 40 US (45%):
+
+| Diagrama | Escopo | Processo/UC relacionado |
+|---|---|---|
+| D1 | Visão geral de navegação entre todas as telas | RNF-SEG-01, RNF-SEG-05 |
+| D2 | Assistente com IA | P2 · UC05–UC08 |
+| D3 | Gestão de Vínculos — Relatório de Atividades | P1 · UC09–UC16 |
+| D4a | Criação e Publicação de Evento | P4 · UC17 |
+| D4b | Inscrição, Check-in e Certificação | P3 · UC18–UC20 |
+| D5 | Noticiário e Oportunidades | UC22–UC25 |
+
+![Diagrama de Fluxo de Interação — D1 Visão Geral](../uploads/dfi-d1-visao-geral.png)
+
+*D1 — visão geral de navegação. Os diagramas D2–D5 e a legenda de notação estão em `pesquisa/diagrama-fluxo-interacao.md`.*
+
 ---
 
-## 9. Protótipos de Baixa Fidelidade
+## 9. Protótipos — Baixa e Alta Fidelidade
 
 ### 9.1 Critérios de Priorização das Telas
 
@@ -724,7 +890,7 @@ A ausência de elementos estéticos é intencional: o wireframe de baixa fidelid
 
 ### 9.3 Ferramenta Utilizada
 
-Os protótipos foram produzidos com a ferramenta **draw.io** (diagrams.net), versão web, exportados em formato PNG para incorporação no relatório e mantidos em formato `.drawio` (XML mxGraph) no repositório da wiki para edição futura. A ferramenta foi escolhida por ser gratuita, acessível via navegador sem instalação e por suportar exportação em múltiplos formatos. O protótipo entregue é de **baixa fidelidade** — sem cores, fontes ou imagens reais — e não possui versão navegável interativa neste Marco 01. A versão navegável está prevista para a etapa de alta fidelidade no Figma (Seção 10.3).
+Os protótipos foram produzidos com a ferramenta **draw.io** (diagrams.net), versão web, exportados em formato PNG para incorporação no relatório e mantidos em formato `.drawio` (XML mxGraph) no repositório da wiki para edição futura. A ferramenta foi escolhida por ser gratuita, acessível via navegador sem instalação e por suportar exportação em múltiplos formatos. O protótipo entregue neste Marco 01 é de **baixa fidelidade** — sem cores, fontes ou imagens reais — e não possui versão navegável interativa. *(Atualização Marco 02: a versão navegável de alta fidelidade foi implementada — ver Seção 9.6 — substituindo a previsão original de prototipagem no Figma por uma implementação web direta.)*
 
 ### 9.4 Wireflow — 7 Telas
 
@@ -768,47 +934,187 @@ O wireflow documenta o fluxo de navegação entre as 7 telas. As setas partem de
 | Notificação automática no painel do servidor | E3: cobranças manuais por WhatsApp toda segunda-feira |
 | Banner URGENTE em destaque no feed (T7) | RNN02 + E1 · E2 · E4: editais com prazo < 7 dias frequentemente perdidos |
 
+### 9.6 Protótipo de Alta Fidelidade (Hi-Fi) — v1.1 → v1.6 (backlog de usabilidade zerado · cobertura completa das 40 US)
+
+> Artefato completo: [`pesquisa/prototipos.md`](pesquisa/prototipos.md) § Seção 6. Protótipo navegável: [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/).
+
+**Ferramenta e implementação:** o protótipo foi implementado como SPA (Single-Page Application) em HTML + JavaScript vanilla, publicado em GitLab Pages — decisão que substituiu o plano original de prototipagem em Figma (Seção 9.3), priorizando um protótipo genuinamente navegável e testável com usuários reais, incluindo persistência de estado em `localStorage` e dados de mock realistas (não Lorem Ipsum): projeto PIBIC-AF de Sakura, orientandos de Kakashi, eventos e notícias da UFCA.
+
+**Cobertura:** 23 telas (T1–T23) — as 7 do wireflow original mais 16 novas (dashboards de administração, notificações, ajuda, perfil, formulários de evento e edital, relatório de dúvidas frequentes e painel estratégico de evento) — cobrindo **as 40 User Stories especificadas (100%)**, UC01–UC25 e a regra RNA06/US40 de prorrogação.
+
+**Design system (tokens):**
+
+| Token | Valor | Uso |
+|---|---|---|
+| `--primary` | `#1555A0` → `#4A2415` (v1.3) | Cor de destaque institucional |
+| `--ink` | `#0F2745` | Texto principal |
+| `--ground` | `#EFF3FA` → `#F5EDE0` (v1.3) | Fundo da aplicação |
+| `--success` / `--warn` / `--danger` | Verde / laranja / vermelho | Estados semânticos |
+| Tipografia | Georgia (títulos) · system-ui (corpo) | Hierarquia visual |
+| Tema | Duplo (`prefers-color-scheme` + toggle) → modo claro fixo (v1.3) | Ver correção PAL abaixo |
+
+**4 fluxos interativos implementados:** F1 — Assistente (chat com indicador de digitação de 1,2–1,8s); F2 — Kanban + Relatório (drag-and-drop com horas incrementando/decrementando automaticamente); F3 — Eventos (listagem → detalhe → inscrição → QR Code); F4 — Noticiário (feed → detalhe → candidatura a edital).
+
+**Evolução por versão — rastreabilidade de correções:**
+
+| Versão | Gatilho | Correções | Destaque |
+|---|---|---|---|
+| v1.1 | Code review interno | 10 correções funcionais | T4b inacessível, kanban inflando horas, dados hardcoded entre personas |
+| v1.2 | Inspeção CAEQ + AH (Seção 10.2) | 4 correções Sev. 3 | Validação de horas, badge com tooltip, destaque de campo devolvido, busca de orientandos |
+| v1.3 | Teste de usabilidade P06 (Seção 10.4) | 6 correções Sev. 2 | Handle visual no kanban, campo de tipo de participação, banner de confirmação, **paleta de cores redesenhada para identidade UFCA** |
+| v1.4 | Backlog de inspeção (Seção 10.2) | 11 correções Sev. 2 | Legendas de progresso, ordenação por prioridade, glossário de termos institucionais, modal de confirmação no kanban, indicadores de carregamento e sincronização |
+| v1.5 | Revisão do relatório técnico do Marco 02 | 2 correções finais — **backlog de usabilidade zerado** | Hierarquia visual no dashboard do bolsista (prazo e status isolados no topo, kanban rotulado como contexto secundário — C02); filtro por categoria + marcação de "lida" no noticiário (C08) |
+| v1.6 | Revisão de cobertura de requisitos do relatório técnico do Marco 02 | 3 telas novas — **cobertura de requisitos completada (40/40 US)** | T17b — Relatório de Dúvidas Frequentes (US06/UC07); T18b — Painel Estratégico do Evento com contador operacional por trilha (US20) e taxa de presença + exportação CSV real (US37) |
+
+A mudança de paleta em v1.3 (de azul/cinza genérico para marrom/laranja/creme) é o exemplo mais direto de rastreabilidade entre avaliação e design neste projeto: 3 dos 10 participantes do teste de usabilidade mencionaram **espontaneamente** — sem que a pergunta fosse feita diretamente — que a identidade visual não parecia alinhada à UFCA. A recorrência do comentário não solicitado motivou a mudança de paleta e a inclusão da pergunta sobre identidade visual no roteiro revisado (Seção 10.4).
+
+**Cobertura de requisitos (v1.6):** a matriz de rastreabilidade (Seção 8.6) e a validação de artefatos (`pesquisa/validacao-artefatos.md`) já registravam as 40 US como cobertas pelo protótipo, mas essa checagem cruzada tomava como evidência os UCs correspondentes (UC07, UC19, UC21), não uma tela funcional verificada em código. Ao revisar o código-fonte diretamente (`/c/Users/vinic/Documents/g11/public/index.html`), confirmou-se que 3 User Stories não tinham implementação real: **US06** (relatório de dúvidas frequentes) existia apenas como um botão com `toast()` sem conteúdo; **US20** e **US37** (contador por trilha e painel estratégico) não tinham nenhum código correspondente — o conceito de "trilha" nem existia no modelo de dados de eventos. As três foram implementadas em v1.6, elevando a cobertura real do protótipo de 38/40 para **40/40 User Stories**, verificada em navegador sem erros de console.
+
 ---
 
-## 10. Conclusão
+## 10. Validação e Avaliação de Usabilidade
 
-### 10.1 Síntese dos Resultados
+> Seção integralmente nova no Marco 02. Aplica ISO 9241-11:2018 (efetividade, eficiência e satisfação em contexto de uso) em dois momentos: antes de existir o protótipo hi-fi (Seção 10.1, pré-prototipagem) e depois dele, por inspeção especialista (Seção 10.2) e por teste com usuários reais (Seções 10.3–10.4).
+
+### 10.1 Validação Pré-Protótipo — Inspeção Heurística Individual e Cognitive Walkthrough
+
+> Artefato completo: [`pesquisa/validacao-artefatos.md`](pesquisa/validacao-artefatos.md).
+
+Antes de implementar o protótipo hi-fi, os wireframes de baixa fidelidade (Seção 9.5) foram avaliados por dois métodos complementares — Avaliação Heurística (Nielsen, 1994), que encontra maior volume de problemas, e Cognitive Walkthrough (Wharton et al., 1994), que encontra problemas de aprendizabilidade com severidade média maior. A literatura confirma que os dois métodos usados juntos maximizam a cobertura de tipos de problema (PMC9206256 — *BMC Medical Informatics*, 2022).
+
+**Inspeção heurística individual sobre os wireframes** (nota metodológica: 1 avaliador tem cobertura esperada de ~35%, não substitui uma HE formal de 3–5 avaliadores com ~75% de cobertura — Nielsen, 1992; serve como guia de prioridades para o hi-fi):
+
+| Severidade | Qtd. | Exemplos |
+|:---:|:---:|---|
+| 4 — Catastrófico | 1 | HE-P01: campo de horas sem validação (E4) |
+| 3 — Maior | 4 | HE-P02 status sem destaque · HE-P03 sem histórico na aprovação · HE-P04 erro do assistente sem tela · HE-P05 devolução sem confirmação |
+| 2 — Menor | 4 | HE-P06 sem confirmação de inscrição · HE-P07 sem padrão de botões · HE-P08 sem filtro no dashboard · HE-P09 feed sem hierarquia |
+| 1 — Cosmético | 1 | HE-P10 termos do SIGAA sem tradução |
+
+**Resultado ao final do hi-fi v1.1:** 7 dos 10 problemas corrigidos, 3 parcialmente corrigidos (HE-P05, HE-P08, HE-P09 — cada um reaparece como problema específico na inspeção pós-protótipo: H06/C07, H08, e ausência de banner URGENTE, respectivamente), 0 não corrigidos.
+
+**Cognitive Walkthrough** — aplicado a dois fluxos críticos com a persona Sakura como usuária novata (nunca usou o sistema), respondendo às 4 perguntas de Wharton et al. a cada passo:
+
+| Fluxo | Passos avaliados | Problemas encontrados |
+|---|:---:|---|
+| F2 — Envio do Relatório Mensal | 8 | CW-01 (retroatividade não óbvia, Sev. 2) · CW-02 (CTA de envio pode não ser visível, Sev. 3) · **CW-03 (sem tela de confirmação — usuário não distingue "salvo" de "enviado", Sev. 4)** |
+| F1 — Primeira Interação com o Assistente | 7 | CW-04 (botão pular tutorial pouco visível, Sev. 2) · CW-05 (placeholder sem exemplo real, Sev. 2) · CW-06 (sem indicador de carregamento durante 3–5s, Sev. 3) |
+
+CW-03 (severidade 4) e HE-P01 (severidade 4) foram os dois problemas de prioridade máxima antes da prototipagem hi-fi — ambos corrigidos com validação obrigatória e tela de confirmação, hoje presentes em T9b.
+
+### 10.2 Inspeção de Usabilidade Pós-Protótipo — CAEQ + Avaliação Heurística
+
+> Artefato completo: [`pesquisa/inspecao-usabilidade.md`](pesquisa/inspecao-usabilidade.md) · Norma: ISO 9241-11:2018.
+
+Com o protótipo hi-fi v1.1 publicado, uma nova rodada de inspeção (1 avaliador — mesma limitação metodológica documentada) aplicou dois métodos: **CAEQ** — 8 Critérios Ergonômicos de Bastien & Scapin (1993): Condução, Carga de trabalho, Controle explícito, Adaptabilidade, Gestão de erros, Consistência, Significado dos códigos, Compatibilidade — e **Avaliação Heurística** com as 10 heurísticas de Nielsen (1994).
+
+**18 problemas identificados** (0 catastróficos):
+
+```mermaid
+pie title Distribuição por severidade (18 problemas — v1.1)
+    "Sev. 3 — Maior (4)" : 4
+    "Sev. 2 — Menor (13)" : 13
+    "Sev. 1 — Cosmético (1)" : 1
+```
+
+Os 4 problemas de Severidade 3 foram corrigidos imediatamente na v1.2: **C03** (mensagem de validação de horas genérica), **H02** (badge de pendentes sem tooltip), **H04** (campo de correção não destacado) e **H08** (dashboard do orientador sem busca). Os 13 problemas de Severidade 2 e 1 de Severidade 1 formaram o backlog que foi integralmente resolvido ao longo das versões v1.3, v1.4 e v1.5 (Seção 10.5).
+
+### 10.3 Registro de Inconsistências entre Artefatos
+
+> Artefato completo: [`pesquisa/registro-inconsistencias.md`](pesquisa/registro-inconsistencias.md).
+
+Verificação cruzada em três níveis — interna por artefato, entre artefatos interdependentes (US × UC × Protótipo × Blueprint) e protótipo × documentação — identificou **13 inconsistências (I01–I13)**: 2 de acessibilidade WCAG (contraste insuficiente, `aria-label` ausente), 3 de itens especificados na validação pré-protótipo mas implementados apenas parcialmente no hi-fi, 1 de documentação metodológica imprecisa, 3 de divergência entre artefatos (ex.: Service Blueprint sem referência ao canal de mensagens implementado no protótipo) e 4 de mensagem/feedback insuficiente no protótipo (posteriormente formalizadas como C03/H02/H04/H08 na inspeção da Seção 10.2). Das 13, **12 foram corrigidas** entre as versões v1.0→v1.1→v1.2 do protótipo; **1 permanece pendente** (I08 — swim lanes do wireflow D3/D4b, sob responsabilidade de Antônio Lô).
+
+### 10.4 Teste de Usabilidade com Usuários Reais
+
+> Artefatos completos: [`pesquisa/roteiro-teste-usabilidade.md`](pesquisa/roteiro-teste-usabilidade) (instrumento) e [`pesquisa/resultados-teste-usabilidade.md`](pesquisa/resultados-teste-usabilidade) (resultados).
+
+**Instrumento:** roteiro com 11 seções cobrindo objetivo, público-alvo (5 perfis: Bolsista, Orientador, Estudante, Organizador de Eventos, Secretário de Setor), técnicas (observação direta, think aloud, SEQ pós-tarefa, SUS pós-teste, entrevista semiestruturada), métricas de efetividade/eficiência/satisfação, 10 tarefas distribuídas por perfil, cronograma de sessão, roteiro do moderador passo a passo e TCLE.
+
+**1ª rodada aplicada em 11–12/08/2026** — 10 participantes, 10 sessões, **0 incidentes técnicos**:
+
+| Indicador | Resultado |
+|---|---|
+| Escore SUS médio | **91,25 — Excelente (Grade A, escala Sauro & Lewis: ≥ 90,9)** |
+| Perfis cobertos | Orientador (1) · Bolsista (3) · Aluno de Graduação (6) |
+| Perfis não cobertos como primários | Organizador de Eventos · Secretário de Setor |
+| SUS por perfil | Bolsista 97,5 (A+) · Orientador 95,0 (A+) · Aluno de Graduação 87,5 (B) |
+| Único problema de efetividade | T3 — Kanban drag-and-drop: 3/3 bolsistas concluíram apenas com ajuda do moderador (SEQ 6,0) |
+
+**Achados qualitativos espontâneos** (não induzidos pelo roteiro original):
+- **Identidade visual** (3/10 participantes): "paleta de cores mais alinhada com as cores da universidade" (P1) · "o design mais claro" (P3) · "a questão das cores" (P6) — motivou a mudança de paleta em v1.3 (Seção 9.6)
+- **Assistente com IA** como maior surpresa positiva da sessão (P2, P3) — nenhum participante relatou dificuldade
+- **Integração com o SIGAA** questionada por P1 (Orientador) — preocupação de infraestrutura fora do escopo do protótipo, mas relevante para a percepção de valor real
+
+**Deficiência de protocolo identificada:** o tempo de execução foi registrado como faixa-meta ("até 30s") em vez de valor cronometrado real em todas as fichas da 1ª rodada — limitação que impede análise de eficiência baseada em tempo; corrigida no roteiro revisado para a 2ª rodada.
+
+### 10.5 Ciclo de Correções — Rastreabilidade de Achado a Correção
+
+A tabela consolida a evolução do backlog de usabilidade ao longo de todo o processo de avaliação — da inspeção pré-protótipo ao teste com usuários reais:
+
+| Versão | Gatilho da correção | Sev. 3 abertos | Sev. 2 abertos | Sev. 1 abertos | Total aberto |
+|---|---|:---:|:---:|:---:|:---:|
+| v1.1 (pós-inspeção CAEQ+AH) | Inspeção Seção 10.2 | 4 | 13 | 1 | 18 |
+| v1.2 (correções P05) | 4 correções Sev. 3 | **0** | 13 | 1 | 14 |
+| v1.3 (pós-teste de usabilidade) | 6 correções — 2 do backlog de inspeção + 4 novas do teste P06 | 0 | 12 | 1 | 13 |
+| v1.4 (backlog de inspeção) | 11 correções Sev. 2 | 0 | **1** | 1 | **2** |
+| v1.5 (revisão do relatório — Marco 02) | 2 correções finais (C02, C08) | 0 | **0** | **0** | **0** |
+
+O backlog de Severidade 3 foi **zerado** já na v1.2. Ao final da v1.4 restavam 2 itens — **C02** (densidade informacional do dashboard, Sev. 2) e **C08** (feed sem marcação de lido/filtro por perfil, Sev. 1) — uma divergência que a checagem cruzada exigida por este próprio trabalho expôs: o Changelog do projeto resumia a v1.4 como "backlog zerado" citando apenas C02, enquanto a tabela detalhada de `registro-problemas-usabilidade.md` mostrava os dois itens ainda abertos. Em vez de escolher qual registro estava certo, ambos os problemas foram corrigidos diretamente no protótipo durante a revisão deste relatório (v1.5): hierarquia visual explícita no dashboard do bolsista (C02) e filtro por categoria + marcação de "lida" no noticiário (C08). **O backlog de usabilidade está, agora, genuinamente zerado — 0 problemas abertos de qualquer severidade.**
+
+**Recomendações para a 2ª rodada de teste** (registradas em `resultados-teste-usabilidade.md` § 6): recrutar 1 Organizador de Eventos e 1 Secretário de Setor como perfis primários; cronometrar o tempo real de cada tarefa em segundos; preencher a ficha de observação durante a execução, não ao final da sessão.
+
+> **Nota de escopo:** a tabela acima rastreia exclusivamente o backlog de *usabilidade* (problemas de interação, CAEQ/AH). A v1.6 do protótipo (Seção 9.6) não aparece nela porque resolve uma lacuna diferente — *cobertura de requisitos* (3 User Stories sem tela funcional) — identificada por verificação direta de código, não por inspeção ou teste de usabilidade.
+
+---
+
+## 11. Conclusão
+
+### 11.1 Síntese dos Resultados
 
 O trabalho demonstrou que os problemas de comunicação e rastreabilidade na UFCA não são falhas de comportamento dos usuários, mas consequências diretas de um ecossistema institucional não integrado. Os 4 perfis entrevistados desenvolveram as mesmas estratégias de adaptação — WhatsApp, planilhas, Trello — porque as ferramentas oficiais não entregam o que precisam: visibilidade de status, alertas automáticos e rastreabilidade das ações.
 
 O UFCA Connect foi especificado para resolver esse problema de forma sistêmica, não como uma camada adicional de complexidade, mas como substituição dos workarounds informais por um único ponto de entrada institucional. A plataforma integra quatro módulos funcionais — Assistente com IA, Gestão de Vínculos, Gestão de Eventos e Noticiário — que juntos eliminam os padrões de fricção identificados em todos os quatro perfis.
 
-Os artefatos produzidos neste Marco 01 constituem a base de especificação completa para a etapa de prototipagem de alta fidelidade:
+**O Marco 02 fechou o ciclo que o Marco 01 deixou em aberto:** a especificação deixou de ser apenas teórica — o protótipo de alta fidelidade navegável foi construído, publicado, testado com 10 usuários reais e corrigido em seis versões rastreáveis (v1.1 → v1.6), atingindo dois marcos de qualidade independentes: o backlog de usabilidade **zerado** em todas as severidades (v1.5) e a cobertura de requisitos **completada em 40/40 User Stories** (v1.6). O escore SUS de 91,25 (Grade A — Excelente) é a primeira evidência quantitativa de que a solução especificada no Marco 01 de fato resolve os problemas para os quais foi desenhada, na percepção dos próprios usuários-alvo.
 
-- **40 User Stories** com critérios de aceitação Gherkin e priorização MoSCoW
-- **21 regras de negócio** em 4 módulos com condição e consequência formalizadas
-- **25 RNFs** em 6 categorias com critérios mensuráveis
-- **4 BPMNs** com caminhos felizes e de exceção
-- **Matriz de rastreabilidade 40×9** com 100% de cobertura das Must Have
-- **6 personas** PATHY 4.1 + CHATY 2.0 com base em 4 entrevistas
-- **7 wireframes** com wireflow orientado a elementos de interface
+Artefatos produzidos ao longo do trabalho:
 
-### 10.2 Contribuições Esperadas para os Usuários
-
-| Perfil | Problema eliminado | Ganho concreto |
+| Categoria | Marco 01 | Acrescentado no Marco 02 |
 |---|---|---|
-| Calouro | Prazo não comunicado e orientação parcial | Alertas automáticos antecipados + assistente com próximo passo sempre disponível |
-| Bolsista | Bolsa bloqueada por pendência invisível | Status do vínculo em destaque + notificação antes do prazo |
-| Gestor de bolsistas | Cobranças manuais semanais por WhatsApp | Dashboard único com alertas automáticos de inatividade |
-| Orientador | 20+ orientandos sem visibilidade consolidada | Painel com badge de status por orientando + feed filtrado por área |
-| Secretária | Perguntas repetitivas no balcão | Bot institucional com base de conhecimento atualizada centralmente |
-| Organizador | Check-in manual e certificados em papel | QR Code + certificado automático pós-presença, sem custo adicional |
+| Requisitos | 40 User Stories · 21 regras de negócio · 25 RNFs | +6 regras de negócio (27 total: RNA07–09, RNAdm01–03) |
+| Modelagem funcional | 4 BPMNs · matriz de rastreabilidade 40×9 (evidência) | UCD + 28 Casos de Uso descritivos · 4 Diagramas de Atividades · 5 Diagramas de Fluxo de Interação · matriz de rastreabilidade 40 US + 25 RNF × 6 artefatos de software |
+| Usuário e experiência | 6 personas PATHY 4.1 + CHATY 2.0 · mapa de jornada (1 persona, 10 etapas) | Mapa de jornada expandido (2 personas, 8+9 etapas) · Service Blueprint (5 camadas · 8 etapas) |
+| Prototipagem | 7 wireframes de baixa fidelidade com wireflow | Protótipo Hi-Fi navegável — 23 telas, 6 versões (v1.1→v1.6), cobertura de 40/40 US, publicado em produção |
+| Avaliação | — (nenhuma avaliação formal) | Inspeção heurística pré-protótipo (10 problemas) · Cognitive Walkthrough (6 problemas) · Inspeção CAEQ+AH pós-protótipo (18 problemas) · Registro de 13 inconsistências · Teste de usabilidade com 10 usuários reais (SUS 91,25) |
 
-### 10.3 Limitações
+### 11.2 Contribuições Esperadas para os Usuários
 
-- As entrevistas foram conduzidas com 4 participantes, limitando a generalização dos achados para outros cursos e campi da UFCA
-- O protótipo de baixa fidelidade não foi submetido a teste de usabilidade com os participantes originais das entrevistas
-- A integração técnica com o SIGAA não foi especificada em nível de API neste Marco
-### 10.4 Trabalhos Futuros
+| Perfil | Problema eliminado | Ganho concreto | Validado no teste de usabilidade? |
+|---|---|---|---|
+| Calouro | Prazo não comunicado e orientação parcial | Alertas automáticos antecipados + assistente com próximo passo sempre disponível | Sim — T6/T7/T8, SEQ 7,0 |
+| Bolsista | Bolsa bloqueada por pendência invisível | Status do vínculo em destaque + notificação antes do prazo | Sim — T4, SEQ 7,0; SUS 97,5 |
+| Gestor de bolsistas | Cobranças manuais semanais por WhatsApp | Dashboard único com alertas automáticos de inatividade | Perfil não testado na 1ª rodada |
+| Orientador | 20+ orientandos sem visibilidade consolidada | Painel com badge de status por orientando + feed filtrado por área | Sim — T5, SEQ 7,0; SUS 95,0 |
+| Secretária | Perguntas repetitivas no balcão | Bot institucional com base de conhecimento atualizada centralmente | Perfil não testado na 1ª rodada |
+| Organizador | Check-in manual e certificados em papel | QR Code + certificado automático pós-presença, sem custo adicional | Parcial — T9 testado em bloco secundário (P1), sem perfil primário |
 
-- Sessões de teste de usabilidade com E1–E4 sobre o protótipo hi-fi interativo (avaliação da curva de aprendizado — RNF-USA-01)
-- Especificação técnica da integração com o SIGAA (SSO institucional — RNF-SEG-01, perfil pré-preenchido — US27)
-- Implementação do MVP: módulo Assistente com IA (US01–US06) + Gestão de Vínculo (US07–US15, US30–US32, US39)
+### 11.3 Limitações
+
+- As entrevistas originais foram conduzidas com 4 participantes, limitando a generalização dos achados para outros cursos e campi da UFCA
+- Todas as inspeções de usabilidade (pré e pós-protótipo) foram conduzidas por 1 avaliador — cobertura esperada de ~35%, não uma Avaliação Heurística formal (que exigiria 3–5 avaliadores independentes para ~75% de cobertura)
+- O teste de usabilidade (1ª rodada) não recrutou participantes primários dos perfis Organizador de Eventos e Secretário de Setor — 2 dos 6 perfis do sistema permanecem sem validação direta
+- O tempo de execução das tarefas foi registrado como faixa-meta, não como valor cronometrado real — impede análise formal de eficiência por tempo nesta rodada
+- A integração técnica com o SIGAA não foi especificada em nível de API; permanece como a principal dúvida técnica levantada por um participante do teste (orientador, P1)
+- 1 inconsistência entre artefatos (I08 — swim lanes do wireflow D3/D4b) permanece em aberto, sob responsabilidade de Antônio Lô — o backlog de problemas de usabilidade (C02, C08) foi zerado na v1.5 durante a revisão deste relatório (Seção 10.5)
+
+### 11.4 Trabalhos Futuros
+
+- **2ª rodada de teste de usabilidade** recrutando ao menos 1 Organizador de Eventos e 1 Secretário de Setor como perfis primários, com cronometragem real de tempo por tarefa
+- Especificação técnica da integração com o SIGAA (SSO institucional — RNF-SEG-01, perfil pré-preenchido — US27), tratando a dúvida levantada no teste de usabilidade como requisito de próxima etapa
+- Resolução do único item de rastreabilidade remanescente: I08 (swim lanes D3/D4b, sob responsabilidade de Antônio Lô)
+- Ampliação da inspeção especialista para 3–5 avaliadores independentes, elevando a cobertura esperada de ~35% para ~75%
+- Implementação do MVP em produção: módulo Assistente com IA (US01–US06) + Gestão de Vínculo (US07–US15, US30–US32, US39), com a arquitetura de dados e a integração real substituindo o mock atual do protótipo
 
 ---
 
@@ -826,6 +1132,19 @@ Os artefatos produzidos neste Marco 01 constituem a base de especificação comp
 - W3C. **Diretrizes de Acessibilidade para Conteúdo Web (WCAG) 2.1** — Tradução autorizada para o português brasileiro. 2020. Disponível em: https://www.w3.org/Translations/WCAG21-pt-BR/
 - OMG. **Business Process Model and Notation (BPMN) Versão 2.0**. Object Management Group, 2011.
 
+**Referências acrescentadas no Marco 02 (validação, usabilidade e modelagem UML):**
+
+- BASTIEN, J. M. Christian; SCAPIN, Dominique L. **Ergonomic Criteria for the Evaluation of Human-Computer Interfaces**. Rocquencourt: INRIA, 1993.
+- BITNER, Mary Jo; OSTROM, Amy L.; MORGAN, Felicia N. **Service Blueprinting: A Practical Technique for Service Innovation**. California Management Review, v. 50, n. 3, p. 66–94, 2008.
+- BROOKE, John. **SUS: A Quick and Dirty Usability Scale**. In: JORDAN, P. W. et al. (Ed.). **Usability Evaluation in Industry**. Londres: Taylor & Francis, 1996.
+- ISO — INTERNATIONAL ORGANIZATION FOR STANDARDIZATION. **ISO 9241-11:2018 — Ergonomics of human-system interaction — Part 11: Usability: Definitions and concepts**. Genebra: ISO, 2018.
+- NIELSEN, Jakob. **Usability Engineering**. San Francisco: Morgan Kaufmann, 1994.
+- NIELSEN, Jakob. **Finding Usability Problems Through Heuristic Evaluation**. Proceedings of ACM CHI'92, p. 373–380, 1992.
+- OMG. **Unified Modeling Language (UML) Versão 2.5.1**. Object Management Group, 2017.
+- SAURO, Jeff; LEWIS, James R. **Quantifying the User Experience: Practical Statistics for User Research**. 2. ed. Cambridge, MA: Morgan Kaufmann, 2016.
+- WHARTON, Cathleen et al. **The Cognitive Walkthrough Method: A Practitioner's Guide**. In: NIELSEN, J.; MACK, R. L. (Ed.). **Usability Inspection Methods**. Nova York: John Wiley & Sons, 1994.
+- ZHANG, Ye et al. **Comparing the Value of Heuristic Evaluation and Cognitive Walkthrough for Improving the Usability of a Mobile Health App**. BMC Medical Informatics and Decision Making, v. 22, art. 260, 2022. Disponível em: https://pmc.ncbi.nlm.nih.gov/articles/PMC9206256/
+
 ---
 
 ## Apêndices
@@ -834,7 +1153,8 @@ Os artefatos produzidos neste Marco 01 constituem a base de especificação comp
 
 | Artefato | Arquivo wiki | Promessa |
 |---|---|---|
-| Análise de entrevistas + benchmarking | `pesquisa/analise-entrevistas.md` | 01 |
+| Análise de entrevistas | `pesquisa/analise-entrevistas.md` | 01 |
+| Benchmarking por funcionalidade | `pesquisa/benchmarking.md` | 01 |
 | Roteiros de entrevista (E1–E4) | `pesquisa/roteiros-entrevista.md` | 01 |
 | Onion Model + stakeholders | `pesquisa/stakeholders.md` | 01 |
 | Perfis de usuário | `pesquisa/perfis-usuario.md` | 01 |
@@ -848,6 +1168,25 @@ Os artefatos produzidos neste Marco 01 constituem a base de especificação comp
 | Protótipos + wireflow | `pesquisa/prototipos.md` | 03 |
 | Wireflow — arquivo-fonte (draw.io) | `uploads/wireflow.drawio` | 03 |
 | Wireflow — exportação (PNG) | `uploads/wireflow.png` | 03 |
+| Diagrama de Casos de Uso (UCD) | `pesquisa/diagrama-casos-de-uso.md` | 03 |
+| Casos de Uso Descritivos (UC01–UC28) | `pesquisa/casos-de-uso-descritivos.md` | 03 |
+| Diagrama de Fluxo de Interação (D1–D5) | `pesquisa/diagrama-fluxo-interacao.md` | 03/04 |
+| Matriz de Rastreabilidade (US/RNF × 6 artefatos) | `pesquisa/matriz-rastreabilidade.md` | 03 |
+| Mapa de Jornada expandido (Sakura + Kakashi, v2.2) | `pesquisa/jornada-usuario.md` | 04 |
+| Service Blueprint | `pesquisa/service-blueprint.md` | 04 |
+| Validação de Artefatos (HE pré-protótipo + Cognitive Walkthrough) | `pesquisa/validacao-artefatos.md` | 04 |
+| Protótipo Hi-Fi v1.1 (21 telas, publicado) | `pesquisa/prototipos.md` § 6 · `https://g11-283740.gitlab.io/` | 04 |
+| Declaração de uso de IA (atualizada com o uso ampliado do Marco 02) | `projeto/declaracao-ia.md` | 04 / Revisão Marco 02 |
+| Diagramas de Atividades (F1–F4) | `pesquisa/diagrama-atividades.md` | 05 |
+| Inspeção de Usabilidade (CAEQ + AH pós-protótipo) | `pesquisa/inspecao-usabilidade.md` | 05 |
+| Registro de Inconsistências (I01–I13) | `pesquisa/registro-inconsistencias.md` | 05 |
+| Registro de Problemas de Usabilidade e Correções (v1.1→v1.5, backlog zerado) | `pesquisa/registro-problemas-usabilidade.md` | 05/06 |
+| Protótipo Hi-Fi v1.2 (4 correções Sev. 3) | `uploads/ufca-connect-prototipo-v1.2.html` | 05 |
+| Roteiro de Teste de Usabilidade | `pesquisa/roteiro-teste-usabilidade.md` | 06 |
+| Resultados do Teste de Usabilidade (SUS 91,25) | `pesquisa/resultados-teste-usabilidade.md` | 06 |
+| Protótipo Hi-Fi v1.3/v1.4/v1.5 (backlog de usabilidade zerado) | `https://g11-283740.gitlab.io/` | 06 |
+| Protótipo Hi-Fi v1.6 (US06/US20/US37 implementadas — cobertura 40/40 US) | `https://g11-283740.gitlab.io/` | Revisão Marco 02 |
+| Atas de Reunião do Marco 02 (Reuniões 10–13) | `projeto/atas-reuniao.md` | 04–06 |
 
 ### Apêndice B — Instrumentos de Pesquisa
 
@@ -858,11 +1197,17 @@ Os instrumentos utilizados na investigação com usuários estão disponíveis i
 | Roteiros de entrevista (E1–E4) | `pesquisa/roteiros-entrevista.md` | Roteiros semiestruturados adaptados por perfil — 4 dimensões temáticas por entrevista |
 | Survey quantitativo | Aplicado ao final de cada entrevista | 4 indicadores: dificuldade de localização (1–5) · ferramentas utilizadas · situações problemáticas · impacto percebido do assistente com IA |
 | Análise temática | `pesquisa/analise-entrevistas.md` | Transcrição, padrões recorrentes e tabela de recorrência por entrevista |
+| Roteiro de teste de usabilidade *(Marco 02)* | `pesquisa/roteiro-teste-usabilidade.md` | 11 seções: objetivo, público-alvo, técnicas (observação, think aloud, SEQ, SUS, entrevista), 10 tarefas por perfil, roteiro do moderador |
+| Questionário SUS *(Marco 02)* | `pesquisa/roteiro-teste-usabilidade.md` § 10 | System Usability Scale (Brooke, 1996) — 10 itens, escala Likert 1–5 |
+| Termo de Consentimento Livre e Esclarecido *(Marco 02)* | `pesquisa/roteiro-teste-usabilidade.md` § 11 | Modelo resumido aplicado antes de cada sessão de teste |
+| Fichas de observação e resultados *(Marco 02)* | `pesquisa/resultados-teste-usabilidade.md` | 10 participantes · SEQ por tarefa · escores SUS individuais · entrevistas pós-teste |
 
 ### Apêndice C — Equipe e Divisão de Trabalho
 
-| Integrante | Papel | Contribuições principais |
-|---|---|---|
-| Vinicius Ramon | Product Owner · Moderador | User Stories · BPMN · Rastreabilidade · Wireflow · Protótipos · Stakeholders · Perfis de usuário · Issue Boards · Gestão da Wiki · Relatório Técnico |
-| Antônio Lô | Pesquisador | Benchmarking · HTA · Storyboard · Regras de negócio · RNF · Atas de Reunião · Slides |
-| Ambos | — | Entrevistas E1–E4 · Roteiros de entrevista · Personas · Análise de entrevistas · Mapa de empatia · Mapa de jornada (contribuição conjunta) |
+| Integrante | Papel | Contribuições principais (Marco 01) | Contribuições principais (Marco 02) |
+|---|---|---|---|
+| Vinicius Ramon | Product Owner · Moderador | User Stories · BPMN · Rastreabilidade · Wireflow · Protótipos · Stakeholders · Perfis de usuário · Issue Boards · Gestão da Wiki · Relatório Técnico | Inspeção de Usabilidade (CAEQ+AH) · Registro de Inconsistências · Validação de Artefatos · Matriz de Rastreabilidade (software) · Protótipo Hi-Fi (implementação e correções v1.1–v1.6) · Gestão da Wiki · Relatório Técnico |
+| Antônio Lô | Pesquisador | Benchmarking · HTA · Storyboard · Regras de negócio · RNF · Atas de Reunião · Slides | Diagrama de Casos de Uso (UCD) · Casos de Uso Descritivos · Diagrama de Fluxo de Interação · Diagramas de Atividades · RNA07–09 / RNAdm01–03 · Atas de Reunião · Slides |
+| Ambos | — | Entrevistas E1–E4 · Roteiros de entrevista · Personas · Análise de entrevistas · Mapa de empatia · Mapa de jornada (contribuição conjunta) | Mapa de Jornada expandido · Service Blueprint · Roteiro de Teste de Usabilidade · Moderação e aplicação do teste (10 sessões) · Resultados do Teste de Usabilidade |
+
+> As atas de reunião referentes ao Marco 02 (Reuniões 10–13) foram entregues por Antônio Lô e formam um documento próprio, separado das Reuniões 01–09 do Marco 01 (já entregues em 27/06/2026) para facilitar a análise pelo professor. Artefato completo: [`projeto/atas-reuniao.md`](projeto/atas-reuniao) (wiki) e `ES_ER_IHC_TrabalhoPratico1_Equipe11_Atas_Marco02.pdf`/`.docx` (entregável). Na consolidação, o nome de um integrante ("Vinicius Silva") foi corrigido para "Vinicius Ramon" e um ponto da divisão de responsabilidades da Reunião 11 foi ajustado para refletir o registro efetivo dos artefatos na wiki — ambos sinalizados como notas de conciliação no próprio documento de atas.

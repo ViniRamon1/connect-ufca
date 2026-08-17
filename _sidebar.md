@@ -44,4 +44,5 @@
 **Processo**
 - [Roadmap](projeto/roadmap)
 - [Changelog](Changelog)
+- [Atas de Reunião](projeto/atas-reuniao)
 - [Declaração de IA](projeto/declaracao-ia)

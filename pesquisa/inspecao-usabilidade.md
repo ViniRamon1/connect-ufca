@@ -179,10 +179,12 @@ pie title Status dos problemas após v1.2 (18 total)
 
 ## Próximos Passos
 
-| Prioridade | Ação | Versão alvo |
-|---|---|---|
-| Alta | Corrigir os 4 itens Sev. 2 críticos do Backlog v1.3 (C04, C05, H01, H06) | v1.3 |
-| Alta | Ampliar a inspeção para 3–5 avaliadores independentes para atingir ~75% de cobertura | P06 |
-| Média | Realizar teste de usabilidade com usuários reais (Sakura / Kakashi como personas-alvo) para validar os problemas Sev. 2 ainda abertos | P06 |
-| Média | Revisar problemas Sev. 2 restantes (C01, C02, C06, C07, H03, H05, H07, H09) e priorizar por impacto na jornada crítica (Fluxo 2 — Relatório de Atividades) | v1.4 |
-| Baixa | Implementar itens Sev. 1 nice-to-have (C08, H10) no roadmap de v2 | v2.0 |
+| Prioridade | Ação | Versão alvo | Status final |
+|---|---|---|:---:|
+| Alta | Corrigir os 4 itens Sev. 2 críticos do Backlog v1.3 (C04, C05, H01, H06) | v1.3 | ✅ |
+| Alta | Ampliar a inspeção para 3–5 avaliadores independentes para atingir ~75% de cobertura | P06 | Não realizado — permanece em Trabalhos Futuros do relatório técnico |
+| Média | Realizar teste de usabilidade com usuários reais (Sakura / Kakashi como personas-alvo) para validar os problemas Sev. 2 ainda abertos | P06 | ✅ — ver `resultados-teste-usabilidade.md` (SUS 91,25) |
+| Média | Revisar problemas Sev. 2 restantes (C01, C02, C06, C07, H03, H05, H07, H09) e priorizar por impacto na jornada crítica (Fluxo 2 — Relatório de Atividades) | v1.4 | ✅ — todos corrigidos em v1.4 |
+| Baixa | Implementar itens Sev. 1 nice-to-have (C08, H10) no roadmap de v2 | v2.0 | ✅ — H10 corrigido em v1.4; C08 corrigido em v1.5 |
+
+> **Atualização (15/08/2026 — revisão do relatório técnico do Marco 02):** todos os itens desta tabela foram concluídos, com exceção da ampliação da inspeção para 3–5 avaliadores independentes (mantida como trabalho futuro por exigir recursos além do escopo deste trabalho). O backlog de usabilidade está em **0 problemas abertos** — ver `registro-problemas-usabilidade.md` § Resumo Executivo (v1.5).

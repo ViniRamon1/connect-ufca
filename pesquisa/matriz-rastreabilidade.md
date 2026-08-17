@@ -43,7 +43,7 @@ Um traço (—) indica que o requisito não está representado naquele artefato.
 | **US03** — Bolsista: assistente move cards no kanban por comando de texto | Must | T3 / T4 | UC05, UC13 | P2 | — | — | D2 |
 | **US04** — Orientador: consultar assistente sobre bolsistas sem relatório enviado | Must | T3 / T5 | UC05 | P2 | — | — | D2 |
 | **US05** — Usuário: assistente encaminha dúvida ao setor quando não resolve | Should | T3 | UC06 | P2 | — | — | D2 |
-| **US06** — Servidor: assistente gera relatório das dúvidas mais frequentes do mês | Should | T3 (painel do secretário) | UC07 | — | — | — | — |
+| **US06** — Servidor: assistente gera relatório das dúvidas mais frequentes do mês | Should | T17b *(v1.6)* | UC07 | — | — | — | — |
 | **US23** — Estudante calouro: orientações passo a passo sobre processos acadêmicos | Must | T3 | UC08 | — | — | — | — |
 | **US28** — Estudante: ver tutorial contextual ao abrir o assistente pela 1ª vez | Should | T3 | UC08 | — | — | — | — |
 | **US29** — Bolsista: registrar horas no relatório por comando ao assistente | Must | T3 / T4 | UC05, UC09 | P2 | — | — | D2 |
@@ -77,12 +77,12 @@ Um traço (—) indica que o requisito não está representado naquele artefato.
 | **US17** — Participante: baixar certificado em PDF com QR Code de validação | Must | T6 | UC20 | P3 | — | — | D4b |
 | **US18** — Organizador: controle automático de vagas e lista de espera | Must | T6 | UC18 | P3 | — | — | D4b |
 | **US19** — Organizador: check-in por QR Code (online e offline) | Must | T6 | UC19 | P3 | — | — | D4b |
-| **US20** — Organizador: contador de check-ins confirmados por trilha | Should | T6 | UC19, UC21 | — | — | — | — |
+| **US20** — Organizador: contador de check-ins confirmados por trilha | Should | T18b *(v1.6)* | UC19, UC21 | — | — | — | — |
 | **US25** — Estudante: inscrever-se em evento pelo card do feed | Could | T7 | UC24 | — | — | — | D5 |
 | **US34** — Organizador: criar evento com múltiplas trilhas simultâneas | Should | T6 | UC17 | P4 | — | — | D4a |
 | **US35** — Participante: inscrever-se com tipo específico de participação | Must | T6 | UC18 | P3 | — | — | D4b |
 | **US36** — Participante: entrar na lista de espera e ser notificado | Must | T6 | UC18 | P3 | — | — | D4b |
-| **US37** — Organizador: painel estratégico com taxa de presença e exportação CSV | Should | T6 | UC21 | — | — | — | — |
+| **US37** — Organizador: painel estratégico com taxa de presença e exportação CSV | Should | T18b *(v1.6)* | UC21 | — | — | — | — |
 
 ### Pacote E — Noticiário e Oportunidades
 

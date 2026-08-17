@@ -178,7 +178,7 @@ Verificação cruzada: os artefatos produzidos são internamente consistentes?
 | Todas as US Must Have cobertas em pelo menos um wireframe/wireflow | ✅ | Wireflow de Antônio disponível: D1–D5 cobrem 37/40 US; 3 restantes (US06, US20, US37) cobertas no UCD (UC07, UC19/21) |
 | Todas as dores do Mapa de Jornada têm oportunidade mapeada para um fluxo | ✅ | Verificado nas tabelas de rastreabilidade dos dois mapas |
 | Todas as oportunidades do Mapa de Jornada mapeadas para uma US | ✅ | Colunas US nas tabelas de rastreabilidade preenchidas |
-| Todas as US mapeadas no Service Blueprint têm wireframe/tela correspondente | ✅ | Wireflow cobre P1; protótipo hi-fi v1.1 implementa T1–T21, cobrindo 38/40 US |
+| Todas as US mapeadas no Service Blueprint têm wireframe/tela correspondente | ✅ | Wireflow cobre P1; protótipo hi-fi implementa T1–T23 (v1.6), cobrindo **40/40 US** — US06/US20/US37 (pendentes na v1.1) implementadas em v1.6 com telas T17b e T18b |
 | Service Blueprint consistente com BPMN P1 | ✅ | Seção de rastreabilidade do Blueprint confirma alinhamento |
 | Personas dos fluxos do protótipo correspondem às personas das US | ✅ | Verificado em `pesquisa/prototipos.md` |
 | RNF de desempenho (DES-02: ≤3s/≤5s) verificável no protótipo | ✅ | Indicador de digitação (1,2–1,8s) implementado em T3 (Fluxo 1); timeout de 3 s documentado em `pesquisa/prototipos.md` § Fluxos |

@@ -29,7 +29,121 @@ timeline
                   : v2.3.0 Protótipo v1.3 (6 correções Sev. 2)
                   : v2.4.0 Protótipo v1.4 (11 correções — backlog zerado)
                   : Wiki atualizada com rastreabilidade pós-teste
+    section Marco 02
+      15 Ago 2026 : v2.5.0 Relatório Técnico complementar (v3.0.0)
+                  : Consolidação das Promessas 04–06 no relatório
+                  : v2.6.0 Protótipo v1.5 — backlog de usabilidade zerado
+      16 Ago 2026 : v2.7.0 Protótipo v1.6 — cobertura de requisitos 40/40 US
+                  : v2.8.0 Revisão de consistência Marco 02 (Promessas 04–06)
+                  : v2.9.0 Atas de Reunião consolidadas (13 reuniões)
+                  : v2.10.0 Atas separadas em documento próprio do Marco 02
 ```
+
+---
+
+## v2.10.0 — Marco 02 · Atas Separadas em Documento Próprio
+**Data:** 16/08/2026
+**Autor:** Vinicius Ramon
+**Tag:** a definir
+
+### O que foi feito
+A pedido do usuário, revertida a abordagem da v2.9.0 (documento único com as 13 reuniões). Passou-se a ter **dois documentos separados**, para facilitar a análise do professor em cada marco:
+
+- **Marco 01** (Reuniões 01–09): `g11/docs/ES_IHC_TrabalhoPratico1_Equipe11_Atas.md` revertido ao estado original (commit `a9a73ea`), sem as Reuniões 10–13. O PDF já entregue em 27/06/2026 (`ES_ER_IHC_TrabalhoPratico1_Equipe11_Atas.pdf`) permanece válido e não foi tocado
+- **Marco 02** (Reuniões 10–13): novo arquivo `g11/docs/ES_IHC_TrabalhoPratico1_Equipe11_Atas_Marco02.md`, com identificação do grupo, as 4 reuniões (já com as correções de nome e de divisão de responsabilidades da v2.9.0) e uma seção "Evolução do Trabalho no Marco 02" própria. Gerado como `entregaveis/ES_ER_IHC_TrabalhoPratico1_Equipe11_Atas_Marco02.pdf`/`.docx` (7 páginas)
+- **`projeto/atas-reuniao.md`** (wiki) atualizado para refletir apenas o Marco 02, com link para o entregável correto
+- **`pesquisa/relatorio-tecnico.md`** (Apêndice A e Apêndice C) atualizado para referenciar o documento de atas do Marco 02 separadamente, não mais "13 reuniões consolidadas"
+
+---
+
+## v2.9.0 — Marco 02 · Atas de Reunião Consolidadas (Reuniões 01–13)
+**Data:** 16/08/2026
+**Autor:** Vinicius Ramon
+**Tag:** a definir
+
+### O que foi feito
+- **Atas do Marco 02 recebidas de Antônio Lô:** 4 novas atas (Reuniões 10–13), cobrindo o período de 11/07 a 14/08/2026, entregues como `UFCA_Connect_Ata_10.docx` a `_13.docx`
+- **Consolidação em documento único:** as Reuniões 10–13 foram incorporadas ao documento único de atas (junto às Reuniões 01–09 do Marco 01), gerando o entregável `ES_ER_IHC_TrabalhoPratico1_Equipe11_Atas.pdf`/`.docx` (17 páginas, 13 reuniões) em `entregaveis/`
+- **Adicionado à wiki:** nova página `projeto/atas-reuniao.md`, referenciada no sidebar em "Processo", com o conteúdo completo das 13 reuniões
+- **Duas inconsistências encontradas e corrigidas**, conforme instrução de que a wiki/Changelog prevalece sobre a ata quando houver divergência (as atas foram escritas depois, retroativamente):
+  - As 4 novas atas identificavam o integrante **Vinicius Ramon** como "**Vinicius Silva**" — corrigido nas 13 reuniões para manter consistência com a Seção 1 (Identificação do Grupo), o Changelog e o usuário GitLab @viniramon1
+  - A Ata da Reunião 11 atribuía a **Inspeção de Usabilidade dos Protótipos** a Antônio Lô e a **Modelagem dos Diagramas de Atividades** a Vinicius Ramon — invertido em relação ao cabeçalho de `pesquisa/inspecao-usabilidade.md` (Vinicius Ramon) e `pesquisa/diagrama-atividades.md` (Antônio Lô) e ao Changelog v2.1.0. Corrigido na consolidação, com nota de conciliação explícita no documento
+- **Arquivos originais preservados:** os 4 docx originais de Antônio Lô (sem alteração) foram copiados para `g11/docs/atas/` como `ES_IHC_TrabalhoPratico1_Equipe11_Ata_10.docx` a `_13.docx`, mantendo o padrão de nomenclatura das Atas 01–09; as correções foram aplicadas apenas no documento consolidado, não nos originais
+- **`pesquisa/relatorio-tecnico.md`** (Apêndice C) atualizado: a nota que dizia "atas sendo consolidadas" foi substituída pela referência ao artefato completo, já entregue
+
+---
+
+## v2.8.0 — Marco 02 · Revisão de Consistência (Promessas 04–06)
+**Data:** 16/08/2026
+**Autor:** Vinicius Ramon
+**Tag:** a definir
+
+### O que foi feito
+Auditoria pedida explicitamente pelo usuário: "Marco 2 são Promessas 4-6, veja se falta algo no relatório, tem que ser bastante consistente." Releitura integral do `pesquisa/relatorio-tecnico.md` (1200+ linhas) e checagem cruzada de todos os 27 arquivos de `pesquisa/*.md` contra o Apêndice A. Achados e correções:
+
+- **`pesquisa/relatorio-tecnico.md` § 11.1:** corrigido "corrigido em quatro versões rastreáveis" para "seis versões rastreáveis (v1.1 → v1.6)"; parágrafo agora menciona os dois marcos de qualidade (backlog de usabilidade zerado + cobertura de requisitos 40/40) como conquistas distintas, não uma só
+- **`pesquisa/relatorio-tecnico.md` § 10.5:** nota de escopo adicionada explicando por que a v1.6 não consta na tabela de backlog de usabilidade (eixo diferente — cobertura de requisitos, não usabilidade)
+- **`pesquisa/relatorio-tecnico.md` § 8.7 e § 8.9:** diagramas de visão geral (`ucd-visao-geral.png`, `dfi-d1-visao-geral.png`) estavam prontos em `uploads/` mas não embutidos no relatório — apenas descritos em tabela. Adicionados como imagem, seguindo o mesmo padrão já usado nas Seções 6.1 e 6.4
+- **`pesquisa/relatorio-tecnico.md` § Apêndice A:** `pesquisa/benchmarking.md` é um arquivo próprio, mas estava sendo citado apenas implicitamente junto de `analise-entrevistas.md`; agora tem linha própria
+- **`projeto/declaracao-ia.md`:** desatualizada — só descrevia o uso de IA do Marco 01 (formatação e revisão textual). Adicionada seção "Atualização — Marco 02" listando com transparência o uso mais extenso desta fase: redação do relatório complementar a partir de artefatos já existentes, verificação cruzada entre documentos e implementação de código no protótipo (correções C02/C08, telas US06/US20/US37) — relevante para a exigência de transparência da especificação (Seção 7.1)
+- **`pesquisa/relatorio-tecnico.md` § Apêndice A:** entrada da declaração de IA atualizada para refletir a revisão
+
+### Verificação de completude
+Confirmado que todos os artefatos das Promessas 04, 05 e 06 (conforme o histórico deste Changelog) têm representação no relatório técnico: Mapa de Jornada v2.2, Service Blueprint, Protótipo Hi-Fi v1.1, UCDs, Matriz de Rastreabilidade (software), Validação de Artefatos, Declaração de IA (P04); Inspeção CAEQ+AH, Protótipo v1.2, Diagramas de Atividades, Registro de Inconsistências (P05); Roteiro e Resultados de Teste de Usabilidade, Protótipo v1.3/v1.4 (P06). Nenhum artefato de `pesquisa/*.md` ficou de fora do Apêndice A.
+
+---
+
+## v2.7.0 — Marco 02 · Protótipo v1.6 · Cobertura de Requisitos Completa (40/40 US)
+**Data:** 16/08/2026
+**Autor:** Vinicius Ramon
+**Tag:** a definir
+
+### O que foi feito
+- **Verificação da afirmação "todos os requisitos foram implementados no protótipo":** checagem direta do código-fonte (`/c/Users/vinic/Documents/g11/public/index.html`) contra as 40 User Stories mostrou que 3 não tinham implementação real, apesar de `matriz-rastreabilidade.md` e `validacao-artefatos.md` marcarem cobertura via referência a Casos de Uso, não a uma tela funcional verificada:
+  - **US06** — botão "Relatório de dúvidas (IA)" no painel da secretaria disparava apenas um `toast()` vazio
+  - **US20** e **US37** — nenhum conceito de "trilha" existia no modelo de dados de eventos; sem contador operacional nem painel estratégico
+- **Protótipo Hi-Fi v1.6** — 2 telas novas implementadas e verificadas em navegador (sem erros de console):
+  - **T17b — Relatório de Dúvidas Frequentes:** ranking de 5 temas com contagem, barra de proporção e fonte normativa citada (US06/UC07)
+  - **T18b — Painel Estratégico do Evento:** contador operacional de check-ins por trilha (US20) + tabela de taxa de presença com alerta automático abaixo de 50% + exportação CSV real via `Blob`/`URL.createObjectURL` (US37); trilhas de exemplo adicionadas ao evento "Jornada Acadêmica UFCA 2026"
+- **`pesquisa/prototipos.md`** atualizado: versão v1.3→v1.6, telas 21→23, cobertura 38/40→**40/40 US**; seções "Correções v1.5" e "Correções v1.6" adicionadas (v1.5 não tinha sido registrada neste arquivo antes)
+- **`pesquisa/validacao-artefatos.md`** atualizado: linha de verificação cruzada corrigida para refletir a cobertura real do protótipo
+- **`pesquisa/relatorio-tecnico.md`** atualizado: Seções 8.6, 9.6 e Apêndices A/C revisados — protótipo agora descrito como T1–T23, 40/40 US, v1.1→v1.6
+
+---
+
+## v2.6.0 — Marco 02 · Protótipo v1.5 · Backlog de Usabilidade Genuinamente Zerado
+**Data:** 15/08/2026
+**Autor:** Vinicius Ramon
+**Tag:** a definir
+
+### O que foi feito
+- **Divergência da v2.5.0 resolvida:** a checagem cruzada feita ao atualizar o relatório técnico do Marco 02 encontrou que `registro-problemas-usabilidade.md` listava 2 itens abertos (C02 Sev. 2 + C08 Sev. 1) enquanto o Changelog da v2.4.0 resumia "backlog zerado" citando apenas C02. Verificação direta em `/c/Users/vinic/Documents/g11/public/index.html` (repositório do protótipo, distinto deste wiki) confirmou que **nenhum dos dois** estava de fato corrigido no código.
+- **Protótipo Hi-Fi v1.5** — 2 correções aplicadas diretamente no protótipo (verificadas em navegador, sem erros de console):
+  - **C02** — Dashboard do bolsista (T4/`renderBolsa`): cartão de prioridade isolado no topo com prazo e status do relatório em destaque + CTA; estatísticas secundárias reagrupadas; kanban rotulado explicitamente como "CONTEXTO SECUNDÁRIO"
+  - **C08** — Noticiário (T7/`renderNoticias`): filtro por categoria (Todas/Edital/Notícia/Resultado) via chips; marcação automática de "lida" ao abrir um item; badge "NOVA" nos não lidos; contador no cabeçalho; ação "Marcar todas como lidas"
+- **`pesquisa/registro-problemas-usabilidade.md`** atualizado: C02 e C08 movidos para nova seção "Corrigidos em v1.5"; tabela de Resumo Executivo ganhou as linhas v1.4 (2 abertos) e v1.5 (0 abertos)
+- **`pesquisa/inspecao-usabilidade.md`** atualizado: tabela de Próximos Passos ganhou coluna "Status final" com todos os itens marcados ✅ (exceto a ampliação para 3–5 avaliadores, mantida como trabalho futuro)
+- **`pesquisa/relatorio-tecnico.md`** atualizado: Seções 9.6, 10.5, 11.3 e 11.4 revisadas para refletir o backlog genuinamente zerado; a nota de divergência da v2.5.0 foi substituída pelo relato de como ela foi encontrada e resolvida
+- Servidor de preview `ufca-connect-prototipo` adicionado a `.claude/launch.json` para permitir verificação visual do protótipo (repositório externo) direto do wiki
+
+---
+
+## v2.5.0 — Marco 02 · Relatório Técnico Complementar
+**Data:** 15/08/2026
+**Autor:** Vinicius Ramon
+**Tag:** a definir
+
+### O que foi feito
+- **`pesquisa/relatorio-tecnico.md` atualizado de v2.0.0 (Marco 01) para v3.0.0 (Marco 02)**, consolidando todos os artefatos das Promessas 04, 05 e 06 que ainda não estavam refletidos no relatório:
+  - **Seção 6** expandida: Mapa de Jornada com 2 personas (Sakura 8 etapas · Kakashi 9 etapas) + novo Service Blueprint (5 camadas · 8 etapas)
+  - **Seção 8** ampliada: Regras de Negócio 21 → 27 (RNA07–09 + módulo RNAdm01–03) · nova matriz de rastreabilidade de software (6 artefatos) · novas subseções de Casos de Uso (UCD, 28 UCs), Diagrama de Atividades (F1–F4) e Diagrama de Fluxo de Interação (D1–D5)
+  - **Seção 9** ampliada: nova 9.6 — Protótipo de Alta Fidelidade, documentando a evolução v1.1 → v1.4 (21 telas, GitLab Pages, mudança de paleta pós-teste)
+  - **Nova Seção 10 — Validação e Avaliação de Usabilidade:** validação pré-protótipo (HE + Cognitive Walkthrough), inspeção CAEQ+AH pós-protótipo (18 problemas), registro de inconsistências (13), teste de usabilidade com 10 usuários (SUS 91,25) e ciclo completo de correções rastreadas
+  - **Seção 11 (Conclusão)** revisada: síntese, contribuições e limitações atualizadas; trabalhos futuros substituídos pelos itens ainda pendentes (2ª rodada de teste, integração SIGAA, backlog v2)
+  - **Referências** ampliadas com a bibliografia de usabilidade e modelagem UML (Bastien & Scapin, Nielsen, Wharton et al., Brooke, Sauro & Lewis, Bitner/Ostrom/Morgan, ISO 9241-11, OMG UML)
+  - **Apêndices A, B e C** atualizados com todos os artefatos, instrumentos e divisão de trabalho das Promessas 04–06
+- **Divergência sinalizada:** o relatório documenta explicitamente que 2 itens do backlog de usabilidade permanecem abertos (C02 e C08), não apenas 1 como resumido no Changelog da v2.4.0 — mantido para reconciliação pela equipe
+- Atas do período do Marco 02 e slides da apresentação ficam para entrega em separado (Antônio Lô)
 
 ---
 

@@ -1,10 +1,10 @@
 # Registro de Problemas de Usabilidade e Correções no Protótipo — UFCA Connect
 
-> Promessas 05 e 06 — Entregável (v1.1.0)
+> Marco 02 — Entregável (v1.2.0)
 > Equipe 11 · Vinicius Ramon · Antônio Lô · IHC · UFCA · 2026
-> Protótipo inspecionado: Hi-Fi v1.1 → v1.2 → v1.3
+> Protótipo inspecionado: Hi-Fi v1.1 → v1.2 → v1.3 → v1.4 → v1.5
 > Métodos aplicados: CAEQ (Bastien & Scapin, 1993) + Avaliação Heurística (Nielsen, 1994) + Teste de Usabilidade (P06)
-> Última atualização: 12/08/2026 — correções v1.3 pós-teste de usabilidade
+> Última atualização: 15/08/2026 — correções v1.5 (revisão do relatório do Marco 02): backlog de usabilidade genuinamente zerado
 
 ---
 
@@ -69,19 +69,14 @@ Este documento registra todos os problemas de usabilidade identificados na inspe
 
 ---
 
-### Severidade 2 — Abertos (backlog v2)
+### Severidade 2 e 1 — Corrigidos em v1.5 (revisão do relatório do Marco 02)
 
-| ID | Método | Critério/Heurística | Tela / Fluxo | Descrição do problema | Sev. | Status |
-|---|---|---|---|---|:---:|:---:|
-| C02 | CAEQ | C2 — Carga de trabalho | Dashboard — densidade informacional | Kanban + barra de horas + badge de prazo + próximas atividades sem hierarquia visual clara; carga cognitiva elevada. | 2 | Aberto |
+> Estes dois itens permaneciam em aberto desde a inspeção CAEQ+AH original e foram sinalizados como divergência entre este documento (2 itens abertos) e o resumo do Changelog v2.4.0 ("backlog zerado", citando apenas C02) durante a atualização do relatório técnico para o Marco 02. A divergência foi resolvida corrigindo ambos os itens diretamente no protótipo, em vez de escolher qual registro estava certo.
 
----
-
-### Severidade 1 — Backlog v2
-
-| ID | Método | Critério/Heurística | Tela / Fluxo | Descrição do problema | Sev. | Status |
-|---|---|---|---|---|:---:|:---:|
-| C08 | CAEQ | C4 — Adaptabilidade | Feed de notícias | Feed idêntico para todos os perfis; sem marcação de lido ou filtro por categoria. | 1 | Aberto |
+| ID | Método | Critério/Heurística | Tela / Fluxo | Descrição do problema | Sev. | Status | Correção aplicada |
+|---|---|---|---|---|:---:|:---:|---|
+| C02 | CAEQ | C2 — Carga de trabalho | Dashboard do bolsista (T4) — densidade informacional | Kanban + barra de horas + badge de prazo + próximas atividades sem hierarquia visual clara; carga cognitiva elevada. | 2 | ✅ v1.5 | Cartão de prioridade isolado no topo da tela ("PRIORIDADE — PRAZO DO RELATÓRIO MENSAL") com prazo e status do relatório em destaque + CTA; estatísticas secundárias (horas, kanban, progresso) reagrupadas abaixo; rótulo explícito "CONTEXTO SECUNDÁRIO — REGISTRO DE ATIVIDADES" antes do Kanban. |
+| C08 | CAEQ | C4 — Adaptabilidade | Feed de notícias (T7) | Feed idêntico para todos os perfis; sem marcação de lido ou filtro por categoria. | 1 | ✅ v1.5 | Filtro por categoria (Todas/Edital/Notícia/Resultado) com chips clicáveis; marcação automática de "lida" ao abrir o item (`marcarLida()`), com badge "NOVA" nos itens não lidos, contador "X não lida(s)" no cabeçalho e ação em lote "Marcar todas como lidas". |
 
 ---
 
@@ -210,7 +205,11 @@ function filterOrientandos(q){
 | v1.1 (pós-inspeção) | 4 | 13 | 1 | 18 |
 | v1.2 (após correções P05) | **0** | 13 | 1 | **14** |
 | v1.3 (após teste P06) | **0** | **12** | 1 | **13** |
+| v1.4 (backlog de inspeção) | 0 | **1** | 1 | **2** |
+| v1.5 (revisão relatório Marco 02) | 0 | **0** | **0** | **0** |
 
 > v1.3: H01 e C04 fechados (backlog inspeção); 4 novos problemas identificados no teste de usabilidade, todos corrigidos na mesma versão (T3-KB, T6-GAP, C05b, PAL); 1 novo aberto (T9-ORI). Saldo: −2 do backlog original, +5 novos descobertos, +4 fechados imediatamente = 1 novo aberto líquido.
+> v1.4: 11 correções de Severidade 2 aplicadas (ver tabela acima), restando C02 (Sev. 2) e C08 (Sev. 1) — 2 itens, não 1 como o Changelog v2.4.0 resumiu.
+> v1.5: C02 e C08 corrigidos diretamente no protótipo (`/c/Users/vinic/Documents/g11/public/index.html`) durante a revisão do relatório técnico do Marco 02. **Backlog de usabilidade genuinamente zerado — 0 problemas abertos de qualquer severidade.**
 
-As 4 correções de Severidade 3 (v1.2) eliminaram os problemas que poderiam causar abandono de tarefa. As 6 correções de Severidade 2 (v1.3) respondem diretamente aos achados do teste de usabilidade com 10 participantes (SUS 91,25 — Excelente). Os 13 problemas restantes permanecem como backlog para v2.
+As 4 correções de Severidade 3 (v1.2) eliminaram os problemas que poderiam causar abandono de tarefa. As 6 correções de Severidade 2 (v1.3) respondem diretamente aos achados do teste de usabilidade com 10 participantes (SUS 91,25 — Excelente). As 11 correções de v1.4 e as 2 correções de v1.5 fecharam a totalidade do backlog identificado nas inspeções CAEQ e de Avaliação Heurística — nenhum problema de usabilidade permanece em aberto ao final do Marco 02.
