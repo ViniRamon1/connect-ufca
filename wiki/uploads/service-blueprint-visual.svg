@@ -1,0 +1,273 @@
+<svg viewBox="0 0 1600 640" xmlns="http://www.w3.org/2000/svg" style="background:#fff;font-family:Arial,Helvetica,sans-serif">
+
+  <!-- Background -->
+  <rect width="1600" height="640" fill="#ffffff"/>
+
+  <!-- ══════════════════════════════════════════════
+       TITLE
+  ══════════════════════════════════════════════ -->
+  <text x="800" y="26" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Service Blueprint — UFCA Connect</text>
+  <text x="800" y="42" text-anchor="middle" font-size="10" fill="#888888">Cenário: Entrega e Aprovação do Relatório Mensal · Personas: Sakura Haruno × Kakashi Hatake · Promessa 04</text>
+
+  <!-- ══════════════════════════════════════════════
+       COLUMN STRUCTURE
+       Left labels: x=0–185  |  8 etapas: 185–1600 (=1415/8≈177px each)
+       E1:185–362  E2:362–539  E3:539–716  E4:716–893
+       E5:893–1070 E6:1070–1247 E7:1247–1424 E8:1424–1600
+  ══════════════════════════════════════════════ -->
+
+  <!-- ── ROW DEFINITIONS ──
+       Header:    y=50–95
+       Row 1 (Evidências):   y=95–185    center=140
+       Line of Interaction:   y=185
+       Row 2 (Ações usuário): y=185–275   center=230
+       Row 3 (Frontstage):    y=275–365   center=320
+       Line of Visibility:    y=365
+       Row 4 (Backstage):     y=365–455   center=410
+       Line of Int. Interna:  y=455
+       Row 5 (Suporte):       y=455–560   center=508
+       Legend:                y=575–640
+  -->
+
+  <!-- ══ ROW BACKGROUND FILLS ══ -->
+  <rect x="0"   y="50"  width="1600" height="45"  fill="#1A1A1A"/>  <!-- header dark -->
+  <rect x="0"   y="95"  width="1600" height="90"  fill="#FAFAFA"/>  <!-- Evidências -->
+  <rect x="0"   y="185" width="1600" height="90"  fill="#F4F4F4"/>  <!-- Ações -->
+  <rect x="0"   y="275" width="1600" height="90"  fill="#FAFAFA"/>  <!-- Frontstage -->
+  <rect x="0"   y="365" width="1600" height="90"  fill="#F0F0F0"/>  <!-- Backstage -->
+  <rect x="0"   y="455" width="1600" height="105" fill="#E8E8E8"/>  <!-- Suporte -->
+
+  <!-- Left label column background -->
+  <rect x="0" y="50"  width="185" height="45"  fill="#111111"/>  <!-- header corner -->
+  <rect x="0" y="95"  width="185" height="90"  fill="#E5E5E5"/>
+  <rect x="0" y="185" width="185" height="90"  fill="#DDDDDD"/>
+  <rect x="0" y="275" width="185" height="90"  fill="#E5E5E5"/>
+  <rect x="0" y="365" width="185" height="90"  fill="#D5D5D5"/>
+  <rect x="0" y="455" width="185" height="105" fill="#CCCCCC"/>
+
+  <!-- ══ VERTICAL COLUMN DIVIDERS ══ -->
+  <line x1="185"  y1="50" x2="185"  y2="560" stroke="#BBBBBB" stroke-width="1"/>
+  <line x1="362"  y1="50" x2="362"  y2="560" stroke="#CCCCCC" stroke-width="0.5"/>
+  <line x1="539"  y1="50" x2="539"  y2="560" stroke="#CCCCCC" stroke-width="0.5"/>
+  <line x1="716"  y1="50" x2="716"  y2="560" stroke="#CCCCCC" stroke-width="0.5"/>
+  <line x1="893"  y1="50" x2="893"  y2="560" stroke="#CCCCCC" stroke-width="0.5"/>
+  <line x1="1070" y1="50" x2="1070" y2="560" stroke="#CCCCCC" stroke-width="0.5"/>
+  <line x1="1247" y1="50" x2="1247" y2="560" stroke="#CCCCCC" stroke-width="0.5"/>
+  <line x1="1424" y1="50" x2="1424" y2="560" stroke="#CCCCCC" stroke-width="0.5"/>
+  <line x1="1600" y1="50" x2="1600" y2="560" stroke="#CCCCCC" stroke-width="0.5"/>
+
+  <!-- ══ STRUCTURAL LINES ══ -->
+  <!-- Line of Interaction (solid 2px) -->
+  <line x1="0" y1="185" x2="1600" y2="185" stroke="#444444" stroke-width="2"/>
+  <!-- Line of Visibility (solid 3px) -->
+  <line x1="0" y1="365" x2="1600" y2="365" stroke="#222222" stroke-width="3"/>
+  <!-- Line of Internal Interaction (dashed 2px) -->
+  <line x1="0" y1="455" x2="1600" y2="455" stroke="#555555" stroke-width="2" stroke-dasharray="8,5"/>
+
+  <!-- Structural line labels (right side) -->
+  <text x="1595" y="183" text-anchor="end" font-size="7.5" fill="#666666" font-style="italic">Linha de Interação</text>
+  <text x="1595" y="363" text-anchor="end" font-size="7.5" fill="#444444" font-style="italic">Linha de Visibilidade</text>
+  <text x="1595" y="453" text-anchor="end" font-size="7.5" fill="#666666" font-style="italic">Linha de Int. Interna</text>
+
+  <!-- ══ LEFT COLUMN LABELS ══ -->
+  <!-- Header corner -->
+  <text x="92"  y="78" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">Camada →</text>
+
+  <!-- Evidências Físicas -->
+  <text x="92"  y="133" text-anchor="middle" font-size="10" font-weight="bold" fill="#333333">Evidências</text>
+  <text x="92"  y="147" text-anchor="middle" font-size="10" font-weight="bold" fill="#333333">Físicas</text>
+  <text x="92"  y="162" text-anchor="middle" font-size="8"  fill="#666666">(o que o usuário vê)</text>
+
+  <!-- Ações do Usuário -->
+  <text x="92"  y="220" text-anchor="middle" font-size="10" font-weight="bold" fill="#333333">Ações do</text>
+  <text x="92"  y="234" text-anchor="middle" font-size="10" font-weight="bold" fill="#333333">Usuário</text>
+  <text x="92"  y="248" text-anchor="middle" font-size="8"  fill="#666666">(Sakura / Kakashi)</text>
+
+  <!-- Frontstage -->
+  <text x="92"  y="308" text-anchor="middle" font-size="10" font-weight="bold" fill="#333333">Frontstage</text>
+  <text x="92"  y="322" text-anchor="middle" font-size="8"  fill="#666666">(visível ao usuário)</text>
+
+  <!-- Backstage -->
+  <text x="92"  y="398" text-anchor="middle" font-size="10" font-weight="bold" fill="#333333">Backstage</text>
+  <text x="92"  y="412" text-anchor="middle" font-size="8"  fill="#666666">(invisível ao usuário)</text>
+
+  <!-- Processos de Suporte -->
+  <text x="92"  y="496" text-anchor="middle" font-size="10" font-weight="bold" fill="#333333">Processos de</text>
+  <text x="92"  y="510" text-anchor="middle" font-size="10" font-weight="bold" fill="#333333">Suporte</text>
+  <text x="92"  y="524" text-anchor="middle" font-size="8"  fill="#666666">(infra / BD / APIs)</text>
+
+  <!-- ══════════════════════════════════════════════
+       HEADER ROW — ETAPA TITLES
+  ══════════════════════════════════════════════ -->
+  <!-- E1: center=273 -->
+  <text x="273" y="70" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">E1</text>
+  <text x="273" y="84" text-anchor="middle" font-size="9"  fill="#CCCCCC">Alerta D-3</text>
+  <!-- E2: center=450 -->
+  <text x="450" y="70" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">E2</text>
+  <text x="450" y="84" text-anchor="middle" font-size="9"  fill="#CCCCCC">Registro</text>
+  <!-- E3: center=627 -->
+  <text x="627" y="70" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">E3</text>
+  <text x="627" y="84" text-anchor="middle" font-size="9"  fill="#CCCCCC">Envio</text>
+  <!-- E4: center=804 -->
+  <text x="804" y="70" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">E4</text>
+  <text x="804" y="84" text-anchor="middle" font-size="9"  fill="#CCCCCC">Notificação</text>
+  <!-- E5: center=981 -->
+  <text x="981" y="70" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">E5</text>
+  <text x="981" y="84" text-anchor="middle" font-size="9"  fill="#CCCCCC">Análise</text>
+  <!-- E6: center=1158 -->
+  <text x="1158" y="70" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">E6</text>
+  <text x="1158" y="84" text-anchor="middle" font-size="9"  fill="#CCCCCC">Decisão</text>
+  <!-- E7: center=1335 -->
+  <text x="1335" y="70" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">E7</text>
+  <text x="1335" y="84" text-anchor="middle" font-size="9"  fill="#CCCCCC">Correção</text>
+  <!-- E8: center=1512 -->
+  <text x="1512" y="70" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">E8</text>
+  <text x="1512" y="84" text-anchor="middle" font-size="9"  fill="#CCCCCC">Aprovação Final</text>
+
+  <!-- ══════════════════════════════════════════════
+       ROW 1 — EVIDÊNCIAS FÍSICAS (y=95–185, center=140)
+  ══════════════════════════════════════════════ -->
+  <text x="273"  y="128" text-anchor="middle" font-size="8.5" fill="#333333">Notif. push/e-mail</text>
+  <text x="273"  y="141" text-anchor="middle" font-size="8.5" fill="#333333">prazo + link direto</text>
+  <text x="450"  y="128" text-anchor="middle" font-size="8.5" fill="#333333">Formulário</text>
+  <text x="450"  y="141" text-anchor="middle" font-size="8.5" fill="#333333">retroatividade</text>
+  <text x="627"  y="128" text-anchor="middle" font-size="8.5" fill="#333333">Tela confirmação</text>
+  <text x="627"  y="141" text-anchor="middle" font-size="8.5" fill="#333333">+ resumo pré-envio</text>
+  <text x="804"  y="128" text-anchor="middle" font-size="8.5" fill="#333333">E-mail/push</text>
+  <text x="804"  y="141" text-anchor="middle" font-size="8.5" fill="#333333">→ orientador</text>
+  <text x="981"  y="128" text-anchor="middle" font-size="8.5" fill="#333333">Painel integrado</text>
+  <text x="981"  y="141" text-anchor="middle" font-size="8.5" fill="#333333">relatório + histórico</text>
+  <text x="1158" y="128" text-anchor="middle" font-size="8.5" fill="#333333">Form. devolução</text>
+  <text x="1158" y="141" text-anchor="middle" font-size="8.5" fill="#333333">campo obrigatório</text>
+  <text x="1335" y="128" text-anchor="middle" font-size="8.5" fill="#333333">E-mail + link</text>
+  <text x="1335" y="141" text-anchor="middle" font-size="8.5" fill="#333333">tarefa a corrigir</text>
+  <text x="1512" y="128" text-anchor="middle" font-size="8.5" fill="#333333">PDF disponível</text>
+  <text x="1512" y="141" text-anchor="middle" font-size="8.5" fill="#333333">notif. automática</text>
+
+  <!-- ══════════════════════════════════════════════
+       ROW 2 — AÇÕES DO USUÁRIO (y=185–275, center=230)
+  ══════════════════════════════════════════════ -->
+  <text x="273"  y="218" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222222">Sakura:</text>
+  <text x="273"  y="231" text-anchor="middle" font-size="8.5" fill="#333333">recebe alerta D-3</text>
+  <text x="273"  y="244" text-anchor="middle" font-size="8.5" fill="#333333">→ acessa link</text>
+  <text x="450"  y="218" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222222">Sakura:</text>
+  <text x="450"  y="231" text-anchor="middle" font-size="8.5" fill="#333333">lança atividades</text>
+  <text x="450"  y="244" text-anchor="middle" font-size="8.5" fill="#333333">retroativas</text>
+  <text x="627"  y="218" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222222">Sakura:</text>
+  <text x="627"  y="231" text-anchor="middle" font-size="8.5" fill="#333333">confirma resumo</text>
+  <text x="627"  y="244" text-anchor="middle" font-size="8.5" fill="#333333">e envia relatório</text>
+  <text x="804"  y="218" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222222">Kakashi:</text>
+  <text x="804"  y="231" text-anchor="middle" font-size="8.5" fill="#333333">recebe notif.</text>
+  <text x="804"  y="244" text-anchor="middle" font-size="8.5" fill="#333333">→ acessa fila</text>
+  <text x="981"  y="218" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222222">Kakashi:</text>
+  <text x="981"  y="231" text-anchor="middle" font-size="8.5" fill="#333333">lê relatório</text>
+  <text x="981"  y="244" text-anchor="middle" font-size="8.5" fill="#333333">+ histórico tarefas</text>
+  <text x="1158" y="218" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222222">Kakashi:</text>
+  <text x="1158" y="231" text-anchor="middle" font-size="8.5" fill="#333333">devolve (obs.)</text>
+  <text x="1158" y="244" text-anchor="middle" font-size="8.5" fill="#333333">ou aprova</text>
+  <text x="1335" y="218" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222222">Sakura:</text>
+  <text x="1335" y="231" text-anchor="middle" font-size="8.5" fill="#333333">corrige via</text>
+  <text x="1335" y="244" text-anchor="middle" font-size="8.5" fill="#333333">link direto</text>
+  <text x="1512" y="205" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222222">Kakashi: aprova</text>
+  <text x="1512" y="218" text-anchor="middle" font-size="8.5" fill="#333333">Sakura: baixa PDF</text>
+  <text x="1512" y="231" text-anchor="middle" font-size="8.5" fill="#333333">e confirma pgto</text>
+
+  <!-- Fail point markers (all E have current-state failures) -->
+  <circle cx="349" cy="192" r="5" fill="#CC2200"/>
+  <circle cx="526" cy="192" r="5" fill="#CC2200"/>
+  <circle cx="703" cy="192" r="5" fill="#CC2200"/>
+  <circle cx="880" cy="192" r="5" fill="#CC2200"/>
+  <circle cx="1057" cy="192" r="5" fill="#CC2200"/>
+  <circle cx="1234" cy="192" r="5" fill="#CC2200"/>
+  <circle cx="1411" cy="192" r="5" fill="#CC2200"/>
+  <circle cx="1588" cy="192" r="5" fill="#CC2200"/>
+
+  <!-- ══════════════════════════════════════════════
+       ROW 3 — FRONTSTAGE (y=275–365, center=320)
+  ══════════════════════════════════════════════ -->
+  <text x="273"  y="308" text-anchor="middle" font-size="8.5" fill="#333333">Dashboard: badge</text>
+  <text x="273"  y="321" text-anchor="middle" font-size="8.5" fill="#333333">"3 dias restantes"</text>
+  <text x="450"  y="308" text-anchor="middle" font-size="8.5" fill="#333333">Seletor datas;</text>
+  <text x="450"  y="321" text-anchor="middle" font-size="8.5" fill="#333333">validação inline</text>
+  <text x="627"  y="308" text-anchor="middle" font-size="8.5" fill="#333333">Bloqueia envio</text>
+  <text x="627"  y="321" text-anchor="middle" font-size="8.5" fill="#333333">se horas = 0</text>
+  <text x="804"  y="308" text-anchor="middle" font-size="8.5" fill="#333333">Fila de aprovações</text>
+  <text x="804"  y="321" text-anchor="middle" font-size="8.5" fill="#333333">ordenada por prazo</text>
+  <text x="981"  y="308" text-anchor="middle" font-size="8.5" fill="#333333">Painel side-by-side</text>
+  <text x="981"  y="321" text-anchor="middle" font-size="8.5" fill="#333333">relatório + tarefas</text>
+  <text x="1158" y="308" text-anchor="middle" font-size="8.5" fill="#333333">Botões Aprovar /</text>
+  <text x="1158" y="321" text-anchor="middle" font-size="8.5" fill="#333333">Devolver + form.</text>
+  <text x="1335" y="308" text-anchor="middle" font-size="8.5" fill="#333333">Tarefa destacada;</text>
+  <text x="1335" y="321" text-anchor="middle" font-size="8.5" fill="#333333">botão "Reenviar"</text>
+  <text x="1512" y="308" text-anchor="middle" font-size="8.5" fill="#333333">Status Aprovado ✓</text>
+  <text x="1512" y="321" text-anchor="middle" font-size="8.5" fill="#333333">PDF download</text>
+
+  <!-- ══════════════════════════════════════════════
+       ROW 4 — BACKSTAGE (y=365–455, center=410)
+  ══════════════════════════════════════════════ -->
+  <text x="273"  y="398" text-anchor="middle" font-size="8.5" fill="#333333">Job diário: notif.</text>
+  <text x="273"  y="411" text-anchor="middle" font-size="8.5" fill="#333333">bolsistas ≤ 3 dias</text>
+  <text x="450"  y="398" text-anchor="middle" font-size="8.5" fill="#333333">API valida datas</text>
+  <text x="450"  y="411" text-anchor="middle" font-size="8.5" fill="#333333">e calcula horas</text>
+  <text x="627"  y="398" text-anchor="middle" font-size="8.5" fill="#333333">Cria relatório</text>
+  <text x="627"  y="411" text-anchor="middle" font-size="8.5" fill="#333333">AGUARD_APROV.</text>
+  <text x="804"  y="398" text-anchor="middle" font-size="8.5" fill="#333333">Trigger: insere</text>
+  <text x="804"  y="411" text-anchor="middle" font-size="8.5" fill="#333333">fila orientador</text>
+  <text x="981"  y="398" text-anchor="middle" font-size="8.5" fill="#333333">API busca ativ.</text>
+  <text x="981"  y="411" text-anchor="middle" font-size="8.5" fill="#333333">do período</text>
+  <text x="1158" y="398" text-anchor="middle" font-size="8.5" fill="#333333">Atualiza status;</text>
+  <text x="1158" y="411" text-anchor="middle" font-size="8.5" fill="#333333">cria histórico</text>
+  <text x="1335" y="398" text-anchor="middle" font-size="8.5" fill="#333333">Versiona correção;</text>
+  <text x="1335" y="411" text-anchor="middle" font-size="8.5" fill="#333333">notif. orientador</text>
+  <text x="1512" y="398" text-anchor="middle" font-size="8.5" fill="#333333">Gera PDF → notif.</text>
+  <text x="1512" y="411" text-anchor="middle" font-size="8.5" fill="#333333">Sakura ≤ 5 min</text>
+
+  <!-- ══════════════════════════════════════════════
+       ROW 5 — PROCESSOS DE SUPORTE (y=455–560, center=508)
+  ══════════════════════════════════════════════ -->
+  <text x="273"  y="490" text-anchor="middle" font-size="8.5" fill="#444444">BD vínculos</text>
+  <text x="273"  y="503" text-anchor="middle" font-size="8.5" fill="#444444">Serv. notificação</text>
+  <text x="450"  y="490" text-anchor="middle" font-size="8.5" fill="#444444">BD vínculos</text>
+  <text x="450"  y="503" text-anchor="middle" font-size="8.5" fill="#444444">BD atividades</text>
+  <text x="627"  y="490" text-anchor="middle" font-size="8.5" fill="#444444">BD relatórios</text>
+  <text x="627"  y="503" text-anchor="middle" font-size="8.5" fill="#444444">BD atividades</text>
+  <text x="804"  y="490" text-anchor="middle" font-size="8.5" fill="#444444">BD filas aprova.</text>
+  <text x="804"  y="503" text-anchor="middle" font-size="8.5" fill="#444444">BD vínculos</text>
+  <text x="981"  y="490" text-anchor="middle" font-size="8.5" fill="#444444">BD atividades</text>
+  <text x="981"  y="503" text-anchor="middle" font-size="8.5" fill="#444444">BD relatórios</text>
+  <text x="1158" y="490" text-anchor="middle" font-size="8.5" fill="#444444">BD histórico</text>
+  <text x="1158" y="503" text-anchor="middle" font-size="8.5" fill="#444444">Serv. notificação</text>
+  <text x="1335" y="490" text-anchor="middle" font-size="8.5" fill="#444444">BD versionamento</text>
+  <text x="1335" y="503" text-anchor="middle" font-size="8.5" fill="#444444">Serv. notificação</text>
+  <text x="1512" y="490" text-anchor="middle" font-size="8.5" fill="#444444">PDF generator</text>
+  <text x="1512" y="503" text-anchor="middle" font-size="8.5" fill="#444444">BD relatórios</text>
+
+  <!-- US references per etapa (small, bottom of suporte row) -->
+  <text x="273"  y="540" text-anchor="middle" font-size="7.5" fill="#999999">US30 · US31</text>
+  <text x="450"  y="540" text-anchor="middle" font-size="7.5" fill="#999999">US07</text>
+  <text x="627"  y="540" text-anchor="middle" font-size="7.5" fill="#999999">US39 · US31</text>
+  <text x="804"  y="540" text-anchor="middle" font-size="7.5" fill="#999999">US11</text>
+  <text x="981"  y="540" text-anchor="middle" font-size="7.5" fill="#999999">US11 · US09</text>
+  <text x="1158" y="540" text-anchor="middle" font-size="7.5" fill="#999999">US11 · US38</text>
+  <text x="1335" y="540" text-anchor="middle" font-size="7.5" fill="#999999">US11 · US38</text>
+  <text x="1512" y="540" text-anchor="middle" font-size="7.5" fill="#999999">US11 · US12</text>
+
+  <!-- Bottom border of content area -->
+  <line x1="0" y1="560" x2="1600" y2="560" stroke="#AAAAAA" stroke-width="1"/>
+
+  <!-- ══ LEGEND ══ -->
+  <circle cx="200" cy="589" r="6" fill="#CC2200"/>
+  <text x="212" y="593" font-size="9" fill="#444444">Ponto de falha no estado atual (todos os 8 momentos têm falha no SIGAA)</text>
+
+  <line x1="200" y1="609" x2="230" y2="609" stroke="#444444" stroke-width="2"/>
+  <text x="238" y="613" font-size="9" fill="#444444">Linha de Interação (usuário ↔ sistema)</text>
+
+  <line x1="500" y1="609" x2="530" y2="609" stroke="#222222" stroke-width="3"/>
+  <text x="538" y="613" font-size="9" fill="#444444">Linha de Visibilidade (frontstage / backstage)</text>
+
+  <line x1="820" y1="609" x2="850" y2="609" stroke="#555555" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="858" y="613" font-size="9" fill="#444444">Linha de Interação Interna (backstage / suporte)</text>
+
+  <text x="1180" y="613" font-size="9" fill="#999999">US## = User Story de origem · Ver pesquisa/service-blueprint.md para detalhes</text>
+
+</svg>

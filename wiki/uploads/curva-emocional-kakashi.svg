@@ -1,0 +1,122 @@
+<svg viewBox="0 0 900 430" xmlns="http://www.w3.org/2000/svg" style="background:#fff;font-family:Arial,Helvetica,sans-serif">
+
+  <!-- Background -->
+  <rect width="900" height="430" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="450" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Curva Emocional — Kakashi Hatake (Professor Orientador)</text>
+  <text x="450" y="44" text-anchor="middle" font-size="10" fill="#888888">Cenário: Ciclo de Aprovação do Relatório Mensal · UFCA Connect · Promessa 04</text>
+
+  <!-- Zone backgrounds -->
+  <rect x="150" y="55" width="720" height="118" fill="#F9F9F9"/>
+  <rect x="150" y="173" width="720" height="117" fill="#F3F3F3"/>
+
+  <!-- Horizontal grid lines -->
+  <line x1="150" y1="55"  x2="870" y2="55"  stroke="#E0E0E0" stroke-width="0.5"/>
+  <line x1="150" y1="114" x2="870" y2="114" stroke="#E0E0E0" stroke-width="0.5"/>
+  <line x1="150" y1="231" x2="870" y2="231" stroke="#E0E0E0" stroke-width="0.5"/>
+
+  <!-- Neutral midline -->
+  <line x1="150" y1="173" x2="870" y2="173" stroke="#AAAAAA" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="143" y="177" text-anchor="end" font-size="9" fill="#999999">Neutro</text>
+
+  <!-- Vertical stage lines (9 stages, spacing=90) -->
+  <line x1="150" y1="55" x2="150" y2="290" stroke="#DDDDDD" stroke-width="0.5"/>
+  <line x1="240" y1="55" x2="240" y2="290" stroke="#DDDDDD" stroke-width="0.5"/>
+  <line x1="330" y1="55" x2="330" y2="290" stroke="#DDDDDD" stroke-width="0.5"/>
+  <line x1="420" y1="55" x2="420" y2="290" stroke="#DDDDDD" stroke-width="0.5"/>
+  <line x1="510" y1="55" x2="510" y2="290" stroke="#DDDDDD" stroke-width="0.5"/>
+  <line x1="600" y1="55" x2="600" y2="290" stroke="#DDDDDD" stroke-width="0.5"/>
+  <line x1="690" y1="55" x2="690" y2="290" stroke="#DDDDDD" stroke-width="0.5"/>
+  <line x1="780" y1="55" x2="780" y2="290" stroke="#DDDDDD" stroke-width="0.5"/>
+  <line x1="870" y1="55" x2="870" y2="290" stroke="#DDDDDD" stroke-width="0.5"/>
+
+  <!-- Y axis -->
+  <line x1="150" y1="55" x2="150" y2="290" stroke="#333333" stroke-width="1.5"/>
+  <text x="143" y="59"  text-anchor="end" font-size="10" fill="#555555">Alta</text>
+  <text x="143" y="294" text-anchor="end" font-size="10" fill="#555555">Baixa</text>
+
+  <!-- X axis -->
+  <line x1="150" y1="290" x2="870" y2="290" stroke="#333333" stroke-width="1.5"/>
+
+  <!-- Filled area under curve -->
+  <path d="M 150,290 L 150,202
+           C 165,212 225,261 240,261
+           C 270,261 300,207 330,202
+           C 360,197 390,236 420,231
+           C 450,226 480,188 510,173
+           C 540,158 570,133 600,143
+           C 630,153 660,241 690,231
+           C 720,221 750,104 780,84
+           C 810,65  855,109 870,114
+           L 870,290 Z"
+        fill="#DCDCDC" opacity="0.55"/>
+
+  <!-- Curve line -->
+  <path d="M 150,202
+           C 165,212 225,261 240,261
+           C 270,261 300,207 330,202
+           C 360,197 390,236 420,231
+           C 450,226 480,188 510,173
+           C 540,158 570,133 600,143
+           C 630,153 660,241 690,231
+           C 720,221 750,104 780,84
+           C 810,65  855,109 870,114"
+        fill="none" stroke="#111111" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Intervention markers (red outer ring) — etapas 1,2,3,7,9 -->
+  <circle cx="150" cy="202" r="9" fill="none" stroke="#CC2200" stroke-width="1.5"/>
+  <circle cx="240" cy="261" r="9" fill="none" stroke="#CC2200" stroke-width="1.5"/>
+  <circle cx="330" cy="202" r="9" fill="none" stroke="#CC2200" stroke-width="1.5"/>
+  <circle cx="690" cy="231" r="9" fill="none" stroke="#CC2200" stroke-width="1.5"/>
+  <circle cx="870" cy="114" r="9" fill="none" stroke="#CC2200" stroke-width="1.5"/>
+
+  <!-- Data points (all 9 stages) -->
+  <circle cx="150" cy="202" r="5" fill="#111111" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="240" cy="261" r="5" fill="#111111" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="330" cy="202" r="5" fill="#111111" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="420" cy="231" r="5" fill="#111111" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="510" cy="173" r="5" fill="#111111" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="600" cy="143" r="5" fill="#111111" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="690" cy="231" r="5" fill="#111111" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="780" cy="84"  r="7" fill="#111111" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="870" cy="114" r="5" fill="#111111" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Emotion labels -->
+  <text x="150" y="189" text-anchor="middle" font-size="9" fill="#444444">Desconforto</text>
+  <text x="240" y="248" text-anchor="middle" font-size="9" fill="#444444">Frustração</text>
+  <text x="330" y="189" text-anchor="middle" font-size="9" fill="#444444">Incerteza</text>
+  <text x="420" y="218" text-anchor="middle" font-size="9" fill="#444444">Dúvida</text>
+  <text x="510" y="158" text-anchor="middle" font-size="9" fill="#444444">Responsab.</text>
+  <text x="600" y="128" text-anchor="middle" font-size="9" fill="#444444">Organização</text>
+  <text x="690" y="218" text-anchor="middle" font-size="9" fill="#444444">Impaciência</text>
+  <text x="780" y="68"  text-anchor="middle" font-size="10" font-weight="bold" fill="#111111">Satisfação ★</text>
+  <text x="870" y="100" text-anchor="middle" font-size="9" fill="#444444">Controle</text>
+
+  <!-- Stage labels (rotated -40°) -->
+  <text transform="translate(150,298) rotate(-40)" text-anchor="end" font-size="8.5" fill="#333333">1. Notificação</text>
+  <text transform="translate(240,298) rotate(-40)" text-anchor="end" font-size="8.5" fill="#333333">2. Localização</text>
+  <text transform="translate(330,298) rotate(-40)" text-anchor="end" font-size="8.5" fill="#333333">3. Leitura</text>
+  <text transform="translate(420,298) rotate(-40)" text-anchor="end" font-size="8.5" fill="#333333">4. Verificação</text>
+  <text transform="translate(510,298) rotate(-40)" text-anchor="end" font-size="8.5" fill="#333333">5. Decisão</text>
+  <text transform="translate(600,298) rotate(-40)" text-anchor="end" font-size="8.5" fill="#333333">6. Registro</text>
+  <text transform="translate(690,298) rotate(-40)" text-anchor="end" font-size="8.5" fill="#333333">7. Aguarda correção</text>
+  <text transform="translate(780,298) rotate(-40)" text-anchor="end" font-size="8.5" fill="#333333">8. Aprovação</text>
+  <text transform="translate(870,298) rotate(-40)" text-anchor="end" font-size="8.5" fill="#333333">9. Visão geral</text>
+
+  <!-- Legend -->
+  <circle cx="162" cy="393" r="6" fill="none" stroke="#CC2200" stroke-width="1.5"/>
+  <circle cx="162" cy="393" r="3" fill="#111111"/>
+  <text x="174" y="397" font-size="9" fill="#555555">Momento crítico — UFCA Connect resolve o ponto de dor (etapas 1, 2, 3, 7, 9)</text>
+
+  <circle cx="162" cy="411" r="4" fill="#111111" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="174" y="415" font-size="9" fill="#555555">Estado atual — ponto de dor do usuário</text>
+
+  <!-- Neutral label -->
+  <text x="873" y="177" font-size="9" fill="#AAAAAA">↔ Neutro</text>
+
+  <!-- Zone labels -->
+  <text x="155" y="72" font-size="8" fill="#BBBBBB">Positivo</text>
+  <text x="155" y="287" font-size="8" fill="#BBBBBB">Negativo</text>
+
+</svg>

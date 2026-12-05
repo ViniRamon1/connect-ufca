@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1500 1504" xmlns="http://www.w3.org/2000/svg">
+<rect width="1500" height="1504" fill="#fff"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="15" font-weight="700" fill="#111" x="750" y="22" text-anchor="middle">Mapas de Jornada — UFCA Connect</text>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="10" fill="#888" x="750" y="34" text-anchor="middle">Promessa 04 · Equipe 11 · Vinicius Ramon · UFCA 2026 · Cenário: Ciclo completo do relatório mensal de atividades</text>
+<rect x="0" y="40" width="1500" height="28" fill="#1a1a1a" stroke="none" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="12" fill="#fff" font-weight="600" text-anchor="start"><tspan x="17.0" y="57.5">Sakura Haruno</tspan></text>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="10" fill="#aaa" text-anchor="start"><tspan x="757.0" y="56.9">Bolsista PROCULT · PIBIC-AF · E2</tspan></text>
+<rect x="0" y="68" width="95" height="48" fill="#333" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9" fill="#ccc" font-weight="600" text-anchor="middle"><tspan x="47.5" y="94.6">ETAPA</tspan></text>
+<rect x="95" y="68" width="175.625" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="108.0" cy="81.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="108.0" y="84.5">1</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="192.8" y="83.0">Descoberta</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="192.8" y="94.5">do prazo</text>
+<rect x="270.625" y="68" width="175.625" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="283.6" cy="81.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="283.6" y="84.5">2</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="368.4" y="83.0">Lançamento</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="368.4" y="94.5">de atividades</text>
+<rect x="446.25" y="68" width="175.625" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="459.3" cy="81.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="459.3" y="84.5">3</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="544.1" y="83.0">Preenchimento</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="544.1" y="94.5">do relatório</text>
+<rect x="621.875" y="68" width="175.625" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="634.9" cy="81.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="634.9" y="84.5">4</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="719.7" y="83.0">Envio do</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="719.7" y="94.5">relatório</text>
+<rect x="797.5" y="68" width="175.625" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="810.5" cy="81.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="810.5" y="84.5">5</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="895.3" y="83.0">Aguarda</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="895.3" y="94.5">resposta</text>
+<rect x="973.125" y="68" width="175.625" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="986.1" cy="81.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="986.1" y="84.5">6</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1070.9" y="83.0">Devolução e</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1070.9" y="94.5">correção</text>
+<rect x="1148.75" y="68" width="175.625" height="48" fill="#111" stroke="#888" stroke-width="0.4"/>
+<circle cx="1161.8" cy="81.0" r="9" fill="#fff"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#111" text-anchor="middle" x="1161.8" y="84.5">7</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1246.6" y="83.0">Aprovação</text>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#ffdd44" text-anchor="middle" x="1246.6" y="110">★ Momento da verdade</text>
+<rect x="1324.375" y="68" width="175.625" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="1337.4" cy="81.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="1337.4" y="84.5">8</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1422.2" y="83.0">Confirmação</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1422.2" y="94.5">do pagamento</text>
+<rect x="0" y="116" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,146)" x="47.5" y="149">AÇÃO</text>
+<rect x="95" y="116" width="175.625" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="102.0" y="135.3">Recebe WhatsApp da</tspan><tspan x="102.0" y="148.8">orientadora; abre SIGAA para</tspan><tspan x="102.0" y="162.2">confirmar data</tspan></text>
+<rect x="270.625" y="116" width="175.625" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="277.6" y="142.0">Tenta lançar atividades de</tspan><tspan x="277.6" y="155.5">dias anteriores</tspan></text>
+<rect x="446.25" y="116" width="175.625" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="453.3" y="142.0">Preenche horas, categorias e</tspan><tspan x="453.3" y="155.5">descrições</tspan></text>
+<rect x="621.875" y="116" width="175.625" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="628.9" y="142.0">Clica em &quot;Enviar</tspan><tspan x="628.9" y="155.5">relatório&quot;</tspan></text>
+<rect x="797.5" y="116" width="175.625" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="804.5" y="142.0">Verifica WhatsApp esperando</tspan><tspan x="804.5" y="155.5">retorno da orientadora</tspan></text>
+<rect x="973.125" y="116" width="175.625" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="980.1" y="142.0">Recebe correção no WhatsApp;</tspan><tspan x="980.1" y="155.5">abre o link, corrige e reenvia</tspan></text>
+<rect x="1148.75" y="116" width="175.625" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="1155.8" y="142.0">Recebe confirmação de</tspan><tspan x="1155.8" y="155.5">aprovação pelo sistema</tspan></text>
+<rect x="1324.375" y="116" width="175.625" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="1331.4" y="142.0">Verifica se a bolsa será</tspan><tspan x="1331.4" y="155.5">creditada sem pendências</tspan></text>
+<rect x="0" y="176" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,206)" x="47.5" y="209">PENSAMENTO</text>
+<rect x="95" y="176" width="175.625" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="102.0" y="202.0">&quot;Vence hoje? Cadê essa</tspan><tspan x="102.0" y="215.5">informação no SIGAA...&quot;</tspan></text>
+<rect x="270.625" y="176" width="175.625" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="277.6" y="202.0">&quot;Espero que aceite data</tspan><tspan x="277.6" y="215.5">retroativa...&quot;</tspan></text>
+<rect x="446.25" y="176" width="175.625" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="453.3" y="202.0">&quot;Não esqueci nenhum</tspan><tspan x="453.3" y="215.5">campo?&quot;</tspan></text>
+<rect x="621.875" y="176" width="175.625" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="628.9" y="202.0">&quot;Confirmei tudo? Não</tspan><tspan x="628.9" y="215.5">quero devolvido de novo.&quot;</tspan></text>
+<rect x="797.5" y="176" width="175.625" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="804.5" y="202.0">&quot;Será que aprovou? Não</tspan><tspan x="804.5" y="215.5">tenho como saber...&quot;</tspan></text>
+<rect x="973.125" y="176" width="175.625" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="980.1" y="202.0">&quot;Preciso corrigir</tspan><tspan x="980.1" y="215.5">agora... Agora vai.&quot;</tspan></text>
+<rect x="1148.75" y="176" width="175.625" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1155.8" y="202.0">&quot;Finalmente, posso</tspan><tspan x="1155.8" y="215.5">confirmar o pagamento.&quot;</tspan></text>
+<rect x="1324.375" y="176" width="175.625" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1331.4" y="202.0">&quot;Espero que não apareça</tspan><tspan x="1331.4" y="215.5">nenhuma pendência...&quot;</tspan></text>
+<rect x="0" y="236" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,266)" x="47.5" y="269">EMOÇÃO</text>
+<rect x="95" y="236" width="175.625" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="102.0" y="262.0">Ansiedade · Surpresa ·</tspan><tspan x="102.0" y="275.5">Frustração</tspan></text>
+<rect x="270.625" y="236" width="175.625" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="277.6" y="268.8">Insegurança</tspan></text>
+<rect x="446.25" y="236" width="175.625" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="453.3" y="268.8">Concentração · Risco de erro</tspan></text>
+<rect x="621.875" y="236" width="175.625" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="628.9" y="268.8">Alívio antecipado · Medo</tspan></text>
+<rect x="797.5" y="236" width="175.625" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="804.5" y="268.8">Incerteza · Ansiedade</tspan></text>
+<rect x="973.125" y="236" width="175.625" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="980.1" y="268.8">Frustração · Urgência</tspan></text>
+<rect x="1148.75" y="236" width="175.625" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="1155.8" y="268.8">Alívio · Satisfação</tspan></text>
+<rect x="1324.375" y="236" width="175.625" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="1331.4" y="268.8">Incerteza residual</tspan></text>
+<rect x="0" y="296" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,326)" x="47.5" y="329">PONTO DE DOR</text>
+<rect x="95" y="296" width="175.625" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="102.0" y="315.3">Prazo via WhatsApp sem</tspan><tspan x="102.0" y="328.8">registro; SIGAA sem destaque</tspan><tspan x="102.0" y="342.2">para o vencimento</tspan></text>
+<rect x="270.625" y="296" width="175.625" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="277.6" y="322.0">SIGAA bloqueia retroatividade</tspan><tspan x="277.6" y="335.5">sem mensagem clara</tspan></text>
+<rect x="446.25" y="296" width="175.625" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="453.3" y="322.0">Campo de horas esquecido; sem</tspan><tspan x="453.3" y="335.5">validação antes do envio</tspan></text>
+<rect x="621.875" y="296" width="175.625" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="628.9" y="322.0">Relatório já foi devolvido por</tspan><tspan x="628.9" y="335.5">erros anteriores</tspan></text>
+<rect x="797.5" y="296" width="175.625" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="804.5" y="322.0">Aprovação/devolução comunicada</tspan><tspan x="804.5" y="335.5">informalmente, sem histórico</tspan></text>
+<rect x="973.125" y="296" width="175.625" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="980.1" y="315.3">Sem histórico formal; sem link</tspan><tspan x="980.1" y="328.8">direto; sem confirmação de</tspan><tspan x="980.1" y="342.2">reenvio</tspan></text>
+<rect x="1148.75" y="296" width="175.625" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1155.8" y="315.3">Sem notificação automática —</tspan><tspan x="1155.8" y="328.8">precisava perguntar à</tspan><tspan x="1155.8" y="342.2">orientadora</tspan></text>
+<rect x="1324.375" y="296" width="175.625" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1331.4" y="322.0">Pendências podem surgir</tspan><tspan x="1331.4" y="335.5">pós-aprovação sem aviso</tspan></text>
+<rect x="0" y="356" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,386)" x="47.5" y="389">OPORTUNIDADE</text>
+<rect x="95" y="356" width="175.625" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="102.0" y="382.0">Alerta automático D-3 + badge</tspan><tspan x="102.0" y="395.5">no dashboard (US30 · US31)</tspan></text>
+<rect x="270.625" y="356" width="175.625" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="277.6" y="375.3">Seletor com retroatividade</tspan><tspan x="277.6" y="388.8">total no período do vínculo</tspan><tspan x="277.6" y="402.2">(US07)</tspan></text>
+<rect x="446.25" y="356" width="175.625" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="453.3" y="382.0">Envio bloqueado se horas = 0;</tspan><tspan x="453.3" y="395.5">campo destacado (US39)</tspan></text>
+<rect x="621.875" y="356" width="175.625" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="628.9" y="382.0">Tela de confirmação com resumo</tspan><tspan x="628.9" y="395.5">antes do envio</tspan></text>
+<rect x="797.5" y="356" width="175.625" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="804.5" y="375.3">Notificação por e-mail em até</tspan><tspan x="804.5" y="388.8">5 min com texto da observação</tspan><tspan x="804.5" y="402.2">(US08)</tspan></text>
+<rect x="973.125" y="356" width="175.625" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="980.1" y="375.3">Canal formal + histórico +</tspan><tspan x="980.1" y="388.8">confirmação de reenvio (US08 ·</tspan><tspan x="980.1" y="402.2">US38)</tspan></text>
+<rect x="1148.75" y="356" width="175.625" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1155.8" y="382.0">Notificação automática com</tspan><tspan x="1155.8" y="395.5">status no dashboard (US08)</tspan></text>
+<rect x="1324.375" y="356" width="175.625" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1331.4" y="382.0">Status de pagamento visível no</tspan><tspan x="1331.4" y="395.5">dashboard (US31)</tspan></text>
+<rect x="0" y="416" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,446)" x="47.5" y="449">CANAL</text>
+<rect x="95" y="416" width="175.625" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="102.0" y="442.0">WhatsApp → SIGAA → UFCA</tspan><tspan x="102.0" y="455.5">Connect</tspan></text>
+<rect x="270.625" y="416" width="175.625" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="277.6" y="442.0">SIGAA → Formulário UFCA</tspan><tspan x="277.6" y="455.5">Connect</tspan></text>
+<rect x="446.25" y="416" width="175.625" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="453.3" y="448.8">Formulário UFCA Connect</tspan></text>
+<rect x="621.875" y="416" width="175.625" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="628.9" y="448.8">UFCA Connect</tspan></text>
+<rect x="797.5" y="416" width="175.625" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="804.5" y="442.0">WhatsApp → E-mail + UFCA</tspan><tspan x="804.5" y="455.5">Connect</tspan></text>
+<rect x="973.125" y="416" width="175.625" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="980.1" y="448.8">WhatsApp → UFCA Connect</tspan></text>
+<rect x="1148.75" y="416" width="175.625" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="1155.8" y="442.0">E-mail + Dashboard UFCA</tspan><tspan x="1155.8" y="455.5">Connect</tspan></text>
+<rect x="1324.375" y="416" width="175.625" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="1331.4" y="448.8">UFCA Connect</tspan></text>
+<rect x="0" y="476" width="1500" height="72" fill="#F8F8F8" stroke="#888" stroke-width="0.4"/>
+<rect x="0" y="476" width="95" height="72" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,512)" x="47.5" y="515">EMOÇÃO</text>
+<line x1="95" y1="512" x2="1500" y2="512" stroke="#ccc" stroke-width="0.5" stroke-dasharray="4,4"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#aaa" x="99" y="486">Alta</text>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#aaa" x="99" y="544">Baixa</text>
+<path d="M182.8,526.0 C270.6,526.0 270.6,526.0 358.4,526.0 C446.3,526.0 446.3,512.0 534.1,512.0 C621.9,512.0 621.9,512.0 709.7,512.0 C797.5,512.0 797.5,533.0 885.3,533.0 C973.1,533.0 973.1,526.0 1060.9,526.0 C1148.8,526.0 1148.8,491.0 1236.6,491.0 C1324.4,491.0 1324.4,519.0 1412.2,519.0" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="182.8" cy="526.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="182.8" y="546">1</text>
+<circle cx="358.4" cy="526.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="358.4" y="546">2</text>
+<circle cx="534.1" cy="512.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="534.1" y="546">3</text>
+<circle cx="709.7" cy="512.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="709.7" y="546">4</text>
+<circle cx="885.3" cy="533.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="885.3" y="546">5</text>
+<circle cx="1060.9" cy="526.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="1060.9" y="546">6</text>
+<circle cx="1236.6" cy="491.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="1236.6" y="546">7</text>
+<circle cx="1412.2" cy="519.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="1412.2" y="546">8</text>
+<rect x="0" y="580" width="1500" height="28" fill="#1a1a1a" stroke="none" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="12" fill="#fff" font-weight="600" text-anchor="start"><tspan x="17.0" y="597.5">Kakashi Hatake</tspan></text>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="10" fill="#aaa" text-anchor="start"><tspan x="757.0" y="596.9">Professor Orientador · 3 projetos · 20+ orientandos · E4</tspan></text>
+<rect x="0" y="608" width="95" height="48" fill="#333" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9" fill="#ccc" font-weight="600" text-anchor="middle"><tspan x="47.5" y="634.6">ETAPA</tspan></text>
+<rect x="95" y="608" width="156.11111111111111" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="108.0" cy="621.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="108.0" y="624.5">1</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="183.1" y="623.0">Notificação</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="183.1" y="634.5">de envio</text>
+<rect x="251.11111111111111" y="608" width="156.11111111111111" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="264.1" cy="621.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="264.1" y="624.5">2</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="339.2" y="623.0">Localização</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="339.2" y="634.5">do relatório</text>
+<rect x="407.22222222222223" y="608" width="156.11111111111111" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="420.2" cy="621.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="420.2" y="624.5">3</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="495.3" y="623.0">Leitura</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="495.3" y="634.5">do relatório</text>
+<rect x="563.3333333333334" y="608" width="156.11111111111111" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="576.3" cy="621.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="576.3" y="624.5">4</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="651.4" y="623.0">Verificação</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="651.4" y="634.5">de horas</text>
+<rect x="719.4444444444445" y="608" width="156.11111111111111" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="732.4" cy="621.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="732.4" y="624.5">5</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="807.5" y="623.0">Decisão:</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="807.5" y="634.5">aprovar/devolver</text>
+<rect x="875.5555555555555" y="608" width="156.11111111111111" height="48" fill="#111" stroke="#888" stroke-width="0.4"/>
+<circle cx="888.6" cy="621.0" r="9" fill="#fff"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#111" text-anchor="middle" x="888.6" y="624.5">6</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="963.6" y="623.0">Registro</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="963.6" y="634.5">da devolução</text>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#ffdd44" text-anchor="middle" x="963.6" y="650">★ Momento da verdade</text>
+<rect x="1031.6666666666667" y="608" width="156.11111111111111" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="1044.7" cy="621.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="1044.7" y="624.5">7</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1119.7" y="623.0">Aguarda</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1119.7" y="634.5">correção</text>
+<rect x="1187.7777777777778" y="608" width="156.11111111111111" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="1200.8" cy="621.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="1200.8" y="624.5">8</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1275.8" y="623.0">Aprovação</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1275.8" y="634.5">final</text>
+<rect x="1343.888888888889" y="608" width="156.11111111111111" height="48" fill="#444" stroke="#888" stroke-width="0.4"/>
+<circle cx="1356.9" cy="621.0" r="9" fill="#888"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" x="1356.9" y="624.5">9</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1431.9" y="623.0">Visão geral</text>
+<text font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#fff" text-anchor="middle" x="1431.9" y="634.5">do painel</text>
+<rect x="0" y="656" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,686)" x="47.5" y="689">AÇÃO</text>
+<rect x="95" y="656" width="156.11111111111111" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="102.0" y="675.3">Recebe WhatsApp da Sakura</tspan><tspan x="102.0" y="688.8">avisando que enviou o</tspan><tspan x="102.0" y="702.2">relatório</tspan></text>
+<rect x="251.11111111111111" y="656" width="156.11111111111111" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="258.1" y="675.3">Abre SIGAA e navega para</tspan><tspan x="258.1" y="688.8">encontrar o relatório</tspan><tspan x="258.1" y="702.2">pendente</tspan></text>
+<rect x="407.22222222222223" y="656" width="156.11111111111111" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="414.2" y="675.3">Abre PDF em aba separada</tspan><tspan x="414.2" y="688.8">tentando lembrar o</tspan><tspan x="414.2" y="702.2">contexto</tspan></text>
+<rect x="563.3333333333334" y="656" width="156.11111111111111" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="570.3" y="675.3">Compara horas declaradas</tspan><tspan x="570.3" y="688.8">com o que lembra das</tspan><tspan x="570.3" y="702.2">reuniões</tspan></text>
+<rect x="719.4444444444445" y="656" width="156.11111111111111" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="726.4" y="675.3">Decide devolver por</tspan><tspan x="726.4" y="688.8">descrição incompleta de</tspan><tspan x="726.4" y="702.2">uma tarefa</tspan></text>
+<rect x="875.5555555555555" y="656" width="156.11111111111111" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="882.6" y="675.3">Seleciona a tarefa,</tspan><tspan x="882.6" y="688.8">escreve a observação e</tspan><tspan x="882.6" y="702.2">clica &quot;Devolver&quot;</tspan></text>
+<rect x="1031.6666666666667" y="656" width="156.11111111111111" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="1038.7" y="682.0">Verifica no WhatsApp se a</tspan><tspan x="1038.7" y="695.5">Sakura já corrigiu</tspan></text>
+<rect x="1187.7777777777778" y="656" width="156.11111111111111" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="1194.8" y="682.0">Lê a correção, aprova com</tspan><tspan x="1194.8" y="695.5">um clique</tspan></text>
+<rect x="1343.888888888889" y="656" width="156.11111111111111" height="60" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="1350.9" y="675.3">Verifica relatórios</tspan><tspan x="1350.9" y="688.8">pendentes dos outros</tspan><tspan x="1350.9" y="702.2">orientandos</tspan></text>
+<rect x="0" y="716" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,746)" x="47.5" y="749">PENSAMENTO</text>
+<rect x="95" y="716" width="156.11111111111111" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="102.0" y="735.3">&quot;Ela enviou? Não</tspan><tspan x="102.0" y="748.8">recebi nada do</tspan><tspan x="102.0" y="762.2">sistema...&quot;</tspan></text>
+<rect x="251.11111111111111" y="716" width="156.11111111111111" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="258.1" y="742.0">&quot;Qual menu era mesmo?</tspan><tspan x="258.1" y="755.5">Muda toda vez...&quot;</tspan></text>
+<rect x="407.22222222222223" y="716" width="156.11111111111111" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="414.2" y="735.3">&quot;Quantas horas</tspan><tspan x="414.2" y="748.8">deveria ter</tspan><tspan x="414.2" y="762.2">cumprido?&quot;</tspan></text>
+<rect x="563.3333333333334" y="716" width="156.11111111111111" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="570.3" y="742.0">&quot;Ela disse 40h, mas o</tspan><tspan x="570.3" y="755.5">período foi curto...&quot;</tspan></text>
+<rect x="719.4444444444445" y="716" width="156.11111111111111" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="726.4" y="742.0">&quot;Preciso explicar sem</tspan><tspan x="726.4" y="755.5">ser genérico...&quot;</tspan></text>
+<rect x="875.5555555555555" y="716" width="156.11111111111111" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="882.6" y="735.3">&quot;Assim fica</tspan><tspan x="882.6" y="748.8">registrado e ela sabe o</tspan><tspan x="882.6" y="762.2">que corrigir.&quot;</tspan></text>
+<rect x="1031.6666666666667" y="716" width="156.11111111111111" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1038.7" y="742.0">&quot;Ela já reenviou? Não</tspan><tspan x="1038.7" y="755.5">tenho como saber...&quot;</tspan></text>
+<rect x="1187.7777777777778" y="716" width="156.11111111111111" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1194.8" y="742.0">&quot;Perfeito. Pode</tspan><tspan x="1194.8" y="755.5">fechar o ciclo.&quot;</tspan></text>
+<rect x="1343.888888888889" y="716" width="156.11111111111111" height="60" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1350.9" y="735.3">&quot;Quem mais está com</tspan><tspan x="1350.9" y="748.8">relatório pendente este</tspan><tspan x="1350.9" y="762.2">mês?&quot;</tspan></text>
+<rect x="0" y="776" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,806)" x="47.5" y="809">EMOÇÃO</text>
+<rect x="95" y="776" width="156.11111111111111" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="102.0" y="808.8">Neutro · Desconforto</tspan></text>
+<rect x="251.11111111111111" y="776" width="156.11111111111111" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="258.1" y="802.0">Frustração · Perda de</tspan><tspan x="258.1" y="815.5">tempo</tspan></text>
+<rect x="407.22222222222223" y="776" width="156.11111111111111" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="414.2" y="808.8">Concentração · Incerteza</tspan></text>
+<rect x="563.3333333333334" y="776" width="156.11111111111111" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="570.3" y="808.8">Dúvida · Cuidado</tspan></text>
+<rect x="719.4444444444445" y="776" width="156.11111111111111" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="726.4" y="808.8">Responsabilidade · Cuidado</tspan></text>
+<rect x="875.5555555555555" y="776" width="156.11111111111111" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="882.6" y="808.8">Organização · Alívio</tspan></text>
+<rect x="1031.6666666666667" y="776" width="156.11111111111111" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="1038.7" y="808.8">Impaciência · Sobrecarga</tspan></text>
+<rect x="1187.7777777777778" y="776" width="156.11111111111111" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="1194.8" y="808.8">Satisfação · Eficiência</tspan></text>
+<rect x="1343.888888888889" y="776" width="156.11111111111111" height="60" fill="#EBEBEB" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#222" text-anchor="start"><tspan x="1350.9" y="808.8">Controle · Gestão</tspan></text>
+<rect x="0" y="836" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,866)" x="47.5" y="869">PONTO DE DOR</text>
+<rect x="95" y="836" width="156.11111111111111" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="102.0" y="862.0">Sistema não notifica o</tspan><tspan x="102.0" y="875.5">orientador automaticamente</tspan></text>
+<rect x="251.11111111111111" y="836" width="156.11111111111111" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="258.1" y="850.5">SIGAA sem fila</tspan><tspan x="258.1" y="864.0">centralizada — cada</tspan><tspan x="258.1" y="877.5">relatório buscado</tspan><tspan x="258.1" y="891.0">manualmente</tspan></text>
+<rect x="407.22222222222223" y="836" width="156.11111111111111" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="414.2" y="855.3">Sem histórico integrado:</tspan><tspan x="414.2" y="868.8">horas, tarefas e</tspan><tspan x="414.2" y="882.2">pendências ausentes</tspan></text>
+<rect x="563.3333333333334" y="836" width="156.11111111111111" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="570.3" y="855.3">Sem registro formal das</tspan><tspan x="570.3" y="868.8">atividades; depende da</tspan><tspan x="570.3" y="882.2">memória</tspan></text>
+<rect x="719.4444444444445" y="836" width="156.11111111111111" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="726.4" y="855.3">Devolução via WhatsApp sem</tspan><tspan x="726.4" y="868.8">registro; bolsista pode</tspan><tspan x="726.4" y="882.2">não entender</tspan></text>
+<rect x="875.5555555555555" y="836" width="156.11111111111111" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="882.6" y="855.3">Sem rastreabilidade — sem</tspan><tspan x="882.6" y="868.8">histórico se bolsista</tspan><tspan x="882.6" y="882.2">perguntar depois</tspan></text>
+<rect x="1031.6666666666667" y="836" width="156.11111111111111" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1038.7" y="855.3">Sem notificação de reenvio</tspan><tspan x="1038.7" y="868.8">— precisa perguntar ou</tspan><tspan x="1038.7" y="882.2">verificar</tspan></text>
+<rect x="1187.7777777777778" y="836" width="156.11111111111111" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1194.8" y="855.3">Bolsista não sabe</tspan><tspan x="1194.8" y="868.8">imediatamente; PDF gerado</tspan><tspan x="1194.8" y="882.2">em outra ferramenta</tspan></text>
+<rect x="1343.888888888889" y="836" width="156.11111111111111" height="60" fill="#C4C4C4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1350.9" y="855.3">Com 20+ orientandos,</tspan><tspan x="1350.9" y="868.8">impossível rastrear sem</tspan><tspan x="1350.9" y="882.2">planilha manual</tspan></text>
+<rect x="0" y="896" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,926)" x="47.5" y="929">OPORTUNIDADE</text>
+<rect x="95" y="896" width="156.11111111111111" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="102.0" y="915.3">Notificação automática com</tspan><tspan x="102.0" y="928.8">link direto ao relatório</tspan><tspan x="102.0" y="942.2">(US11)</tspan></text>
+<rect x="251.11111111111111" y="896" width="156.11111111111111" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="258.1" y="915.3">Dashboard com fila de</tspan><tspan x="258.1" y="928.8">relatórios pendentes por</tspan><tspan x="258.1" y="942.2">prazo (US11)</tspan></text>
+<rect x="407.22222222222223" y="896" width="156.11111111111111" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="414.2" y="915.3">Painel com relatório +</tspan><tspan x="414.2" y="928.8">histórico de tarefas lado</tspan><tspan x="414.2" y="942.2">a lado (US11)</tspan></text>
+<rect x="563.3333333333334" y="896" width="156.11111111111111" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="570.3" y="915.3">Linha do tempo de tarefas</tspan><tspan x="570.3" y="928.8">vinculadas ao período</tspan><tspan x="570.3" y="942.2">(US09)</tspan></text>
+<rect x="719.4444444444445" y="896" width="156.11111111111111" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="726.4" y="915.3">Formulário com campo</tspan><tspan x="726.4" y="928.8">obrigatório vinculado à</tspan><tspan x="726.4" y="942.2">tarefa (US11 · US38)</tspan></text>
+<rect x="875.5555555555555" y="896" width="156.11111111111111" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="882.6" y="915.3">Histórico de devoluções</tspan><tspan x="882.6" y="928.8">para ambos com timestamp</tspan><tspan x="882.6" y="942.2">(US38)</tspan></text>
+<rect x="1031.6666666666667" y="896" width="156.11111111111111" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1038.7" y="915.3">Notificação automática</tspan><tspan x="1038.7" y="928.8">quando o relatório é</tspan><tspan x="1038.7" y="942.2">reenviado (US11)</tspan></text>
+<rect x="1187.7777777777778" y="896" width="156.11111111111111" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1194.8" y="915.3">Aprovação gera PDF e</tspan><tspan x="1194.8" y="928.8">notifica bolsista em até 5</tspan><tspan x="1194.8" y="942.2">min (US11 · US12)</tspan></text>
+<rect x="1343.888888888889" y="896" width="156.11111111111111" height="60" fill="#DEDEDE" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#1a1a1a" text-anchor="start"><tspan x="1350.9" y="915.3">Dashboard com badge de</tspan><tspan x="1350.9" y="928.8">status para todos os</tspan><tspan x="1350.9" y="942.2">orientandos (US13)</tspan></text>
+<rect x="0" y="956" width="95" height="60" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,986)" x="47.5" y="989">CANAL</text>
+<rect x="95" y="956" width="156.11111111111111" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="102.0" y="988.8">WhatsApp → UFCA Connect</tspan></text>
+<rect x="251.11111111111111" y="956" width="156.11111111111111" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="258.1" y="982.0">SIGAA → Dashboard UFCA</tspan><tspan x="258.1" y="995.5">Connect</tspan></text>
+<rect x="407.22222222222223" y="956" width="156.11111111111111" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="414.2" y="988.8">PDF externo → UFCA Connect</tspan></text>
+<rect x="563.3333333333334" y="956" width="156.11111111111111" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="570.3" y="982.0">Memória / Anotações → UFCA</tspan><tspan x="570.3" y="995.5">Connect</tspan></text>
+<rect x="719.4444444444445" y="956" width="156.11111111111111" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="726.4" y="988.8">WhatsApp → UFCA Connect</tspan></text>
+<rect x="875.5555555555555" y="956" width="156.11111111111111" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="882.6" y="988.8">UFCA Connect</tspan></text>
+<rect x="1031.6666666666667" y="956" width="156.11111111111111" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="1038.7" y="988.8">WhatsApp → UFCA Connect</tspan></text>
+<rect x="1187.7777777777778" y="956" width="156.11111111111111" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="1194.8" y="988.8">UFCA Connect</tspan></text>
+<rect x="1343.888888888889" y="956" width="156.11111111111111" height="60" fill="#F0F0F0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#555" text-anchor="start"><tspan x="1350.9" y="982.0">Planilha manual →</tspan><tspan x="1350.9" y="995.5">Dashboard UFCA Connect</tspan></text>
+<rect x="0" y="1016" width="1500" height="72" fill="#F8F8F8" stroke="#888" stroke-width="0.4"/>
+<rect x="0" y="1016" width="95" height="72" fill="#555" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#eee" text-anchor="middle" transform="rotate(-90,47.5,1052)" x="47.5" y="1055">EMOÇÃO</text>
+<line x1="95" y1="1052" x2="1500" y2="1052" stroke="#ccc" stroke-width="0.5" stroke-dasharray="4,4"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#aaa" x="99" y="1026">Alta</text>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#aaa" x="99" y="1084">Baixa</text>
+<path d="M173.1,1059.0 C251.1,1059.0 251.1,1073.0 329.2,1073.0 C407.2,1073.0 407.2,1059.0 485.3,1059.0 C563.3,1059.0 563.3,1059.0 641.4,1059.0 C719.4,1059.0 719.4,1052.0 797.5,1052.0 C875.6,1052.0 875.6,1038.0 953.6,1038.0 C1031.7,1038.0 1031.7,1066.0 1109.7,1066.0 C1187.8,1066.0 1187.8,1031.0 1265.8,1031.0 C1343.9,1031.0 1343.9,1031.0 1421.9,1031.0" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="173.1" cy="1059.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="173.1" y="1086">1</text>
+<circle cx="329.2" cy="1073.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="329.2" y="1086">2</text>
+<circle cx="485.3" cy="1059.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="485.3" y="1086">3</text>
+<circle cx="641.4" cy="1059.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="641.4" y="1086">4</text>
+<circle cx="797.5" cy="1052.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="797.5" y="1086">5</text>
+<circle cx="953.6" cy="1038.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="953.6" y="1086">6</text>
+<circle cx="1109.7" cy="1066.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="1109.7" y="1086">7</text>
+<circle cx="1265.8" cy="1031.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="1265.8" y="1086">8</text>
+<circle cx="1421.9" cy="1031.0" r="4" fill="#1a1a1a" stroke="#F8F8F8" stroke-width="1.5"/>
+<text font-family="system-ui,sans-serif" font-size="8" fill="#888" text-anchor="middle" x="1421.9" y="1086">9</text>
+<rect x="0" y="1120" width="1500" height="28" fill="#1a1a1a" stroke="none" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="11" fill="#fff" font-weight="600" text-anchor="start"><tspan x="17.0" y="1137.2">VISÃO COMPARATIVA: SAKURA × KAKASHI</tspan></text>
+<rect x="0" y="1148" width="498.3333333333333" height="28" fill="#333" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9" fill="#eee" font-weight="600" text-anchor="start"><tspan x="7.0" y="1164.6">MOMENTO DO CICLO</tspan></text>
+<rect x="498.3333333333333" y="1148" width="498.3333333333333" height="28" fill="#333" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9" fill="#eee" font-weight="600" text-anchor="start"><tspan x="505.3" y="1164.6">PONTO DE DOR — SAKURA (BOLSISTA)</tspan></text>
+<rect x="996.6666666666666" y="1148" width="498.3333333333333" height="28" fill="#333" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9" fill="#eee" font-weight="600" text-anchor="start"><tspan x="1003.7" y="1164.6">PONTO DE DOR — KAKASHI (ORIENTADOR)</tspan></text>
+<rect x="0" y="1176" width="498.3333333333333" height="52" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="7.0" y="1204.8">Comunicação de prazo</tspan></text>
+<rect x="498.3333333333333" y="1176" width="498.3333333333333" height="52" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="505.3" y="1204.8">Descobre prazo pelo WhatsApp, sem registro no sistema</tspan></text>
+<rect x="996.6666666666666" y="1176" width="498.3333333333333" height="52" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1003.7" y="1204.8">Não é notificado automaticamente quando relatório é enviado</tspan></text>
+<rect x="0" y="1228" width="498.3333333333333" height="52" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="7.0" y="1256.8">Localização do processo</tspan></text>
+<rect x="498.3333333333333" y="1228" width="498.3333333333333" height="52" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="505.3" y="1256.8">SIGAA sem destaque para o prazo do relatório</tspan></text>
+<rect x="996.6666666666666" y="1228" width="498.3333333333333" height="52" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1003.7" y="1256.8">SIGAA sem fila centralizada de aprovações pendentes</tspan></text>
+<rect x="0" y="1280" width="498.3333333333333" height="52" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="7.0" y="1308.8">Registro de atividades</tspan></text>
+<rect x="498.3333333333333" y="1280" width="498.3333333333333" height="52" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="505.3" y="1308.8">Campo de horas esquecido; sem validação antes do envio</tspan></text>
+<rect x="996.6666666666666" y="1280" width="498.3333333333333" height="52" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1003.7" y="1308.8">Sem visibilidade das atividades semanais do bolsista</tspan></text>
+<rect x="0" y="1332" width="498.3333333333333" height="52" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="7.0" y="1360.8">Devolução</tspan></text>
+<rect x="498.3333333333333" y="1332" width="498.3333333333333" height="52" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="505.3" y="1360.8">Recebe correção via WhatsApp, sem histórico formal</tspan></text>
+<rect x="996.6666666666666" y="1332" width="498.3333333333333" height="52" fill="#F4F4F4" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1003.7" y="1360.8">Envia devolução via WhatsApp, sem rastreabilidade</tspan></text>
+<rect x="0" y="1384" width="498.3333333333333" height="52" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" text-anchor="start"><tspan x="7.0" y="1412.8">Confirmação final</tspan></text>
+<rect x="498.3333333333333" y="1384" width="498.3333333333333" height="52" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="505.3" y="1412.8">Não sabe se o relatório foi aprovado pelo sistema</tspan></text>
+<rect x="996.6666666666666" y="1384" width="498.3333333333333" height="52" fill="#FFFFFF" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#333" text-anchor="start"><tspan x="1003.7" y="1412.8">Não sabe se o relatório foi reenviado após correção</tspan></text>
+<rect x="0" y="1436" width="498.3333333333333" height="52" fill="#E0E0E0" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" font-weight="600" text-anchor="start"><tspan x="7.0" y="1464.8">CAUSA RAIZ COMPARTILHADA</tspan></text>
+<rect x="498.3333333333333" y="1436" width="996.6666666666666" height="52" fill="#D8D8D8" stroke="#888" stroke-width="0.4"/>
+<text font-family="system-ui,-apple-system,Arial,sans-serif" font-size="9.5" fill="#111" font-weight="600" text-anchor="start"><tspan x="505.3" y="1464.8">Ausência de feedback automático do sistema — ambos dependem do WhatsApp como canal oficial de comunicação entre bolsista e orientador</tspan></text>
+</svg>
