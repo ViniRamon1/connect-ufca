@@ -2,7 +2,7 @@
 
 > Promessa 05 — Entregável (v1.0.0)
 > Equipe 11 · Vinicius Ramon · IHC · UFCA · 2026
-> Protótipo inspecionado: Hi-Fi v1.1 — `https://g11-283740.gitlab.io/`
+> Protótipo inspecionado: Hi-Fi v1.1 — `https://viniramon1.github.io/ufca-connect/prototipo/`
 > Protótipo corrigido: Hi-Fi v1.2 — 4 problemas Sev. 3 corrigidos (`uploads/ufca-connect-prototipo-v1.2.html`)
 > Norma de referência: ISO 9241-11:2018
 

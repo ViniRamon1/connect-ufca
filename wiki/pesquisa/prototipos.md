@@ -262,7 +262,7 @@ Os wireframes de baixa fidelidade representam a estrutura da interface sem eleme
 | Campo | Valor |
 |---|---|
 | **Ferramenta** | HTML + Vanilla JS — SPA (Single-Page Application) |
-| **Publicação** | GitLab Page — [abrir protótipo](https://g11-283740.gitlab.io/) |
+| **Publicação** | GitHub Pages — [abrir protótipo](https://viniramon1.github.io/ufca-connect/prototipo/) |
 | **Versão** | v1.6 (publicada em 16/08/2026 — US06, US20 e US37 implementadas) |
 | **Personas cobertas** | Sakura Haruno (bolsista) · Naruto Uzumaki (estudante) · Kakashi Hatake (orientador) · Iruka Umino (servidor PROCULT) · Tenten (organizadora) |
 | **Telas implementadas** | 23 telas principais + estados: T3b (tutorial), T4b (prazo vencido), T9b (confirmação), T10 (revisão orientador), T13 (QR code) |
@@ -365,7 +365,7 @@ Arquivo: `uploads/ufca-connect-prototipo-v1.2.html`
 
 ### Correções v1.3 (pós teste de usabilidade — P06 · 12/08/2026)
 
-Publicação: [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/) · Tag: `promessa-06`
+Publicação: [`https://viniramon1.github.io/ufca-connect/prototipo/`](https://viniramon1.github.io/ufca-connect/prototipo/) · Tag: `promessa-06`
 
 | # | Problema | Sev. | Origem | Correção |
 |---|---|:---:|---|---|
@@ -380,7 +380,7 @@ Publicação: [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/) �
 
 ### Correções v1.4 (backlog final — 12/08/2026)
 
-Publicação: [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/)
+Publicação: [`https://viniramon1.github.io/ufca-connect/prototipo/`](https://viniramon1.github.io/ufca-connect/prototipo/)
 
 | # | Problema | Sev. | Origem | Correção |
 |---|---|:---:|---|---|

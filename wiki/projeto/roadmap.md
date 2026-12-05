@@ -271,7 +271,7 @@
 - **Interações complexas**: transições entre telas, animações de estado, feedback visual de ação
 - **Fluxos navegáveis**: pelo menos os fluxos Must Have das US
 
-**Implementação:** HTML + Vanilla JS (SPA self-contained) · design system Blueprint Functionalist · tema claro/escuro · publicado em [g11-283740.gitlab.io](https://g11-283740.gitlab.io/)
+**Implementação:** HTML + Vanilla JS (SPA self-contained) · design system Blueprint Functionalist · tema claro/escuro · publicado em [GitHub Pages](https://viniramon1.github.io/ufca-connect/prototipo/)
 
 **Como fazer — 4 etapas:**
 1. **Pesquisar e planejar**: definir os fluxos a cobrir (basear nos wireflows de Antônio + wireframes P3)
@@ -288,7 +288,7 @@
 - Fluxo 3: Evento — inscrição + check-in
 - Fluxo 4: Feed de notícias e oportunidades
 
-**Arquivo:** `pesquisa/prototipos.md` · protótipo publicado em [g11-283740.gitlab.io](https://g11-283740.gitlab.io/) ✅
+**Arquivo:** `pesquisa/prototipos.md` · protótipo publicado em [GitHub Pages](https://viniramon1.github.io/ufca-connect/prototipo/) ✅
 
 ---
 

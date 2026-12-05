@@ -64,7 +64,7 @@ O assistente não é um FAQ. Ele conhece o perfil do usuário logado, seus vínc
 | Gestão de Projetos e Vínculos | ✅ Escopo do TPI — protótipo hi-fi (T4, T4b, T5, T8, T9, T9b, T10) |
 | Gestão de Eventos | ✅ Escopo do TPI — protótipo hi-fi (T6, T11, T12, T13, T16) |
 
-> **Nota (atualizado em v2.0.0 — Promessa 04):** todos os 4 módulos foram prototipados no hi-fi (SPA HTML+JS, 21 telas, publicado em [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/)). O protótipo v1.2 incorpora 4 correções Sev. 3 da inspeção de usabilidade (Promessa 05) — ver [`uploads/ufca-connect-prototipo-v1.2.html`](uploads/ufca-connect-prototipo-v1.2.html).
+> **Nota (atualizado em v2.0.0 — Promessa 04):** todos os 4 módulos foram prototipados no hi-fi (SPA HTML+JS, 21 telas, publicado em [`https://viniramon1.github.io/ufca-connect/prototipo/`](https://viniramon1.github.io/ufca-connect/prototipo/)). O protótipo v1.2 incorpora 4 correções Sev. 3 da inspeção de usabilidade (Promessa 05) — ver [`ufca-connect-prototipo-v1.2.html`](https://viniramon1.github.io/ufca-connect/uploads/ufca-connect-prototipo-v1.2.html).
 
 ---
 

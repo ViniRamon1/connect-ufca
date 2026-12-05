@@ -936,7 +936,7 @@ O wireflow documenta o fluxo de navegação entre as 7 telas. As setas partem de
 
 ### 9.6 Protótipo de Alta Fidelidade (Hi-Fi) — v1.1 → v1.6 (backlog de usabilidade zerado · cobertura completa das 40 US)
 
-> Artefato completo: [`pesquisa/prototipos.md`](pesquisa/prototipos.md) § Seção 6. Protótipo navegável: [`https://g11-283740.gitlab.io/`](https://g11-283740.gitlab.io/).
+> Artefato completo: [`pesquisa/prototipos.md`](pesquisa/prototipos.md) § Seção 6. Protótipo navegável: [`https://viniramon1.github.io/ufca-connect/prototipo/`](https://viniramon1.github.io/ufca-connect/prototipo/).
 
 **Ferramenta e implementação:** o protótipo foi implementado como SPA (Single-Page Application) em HTML + JavaScript vanilla, publicado em GitLab Pages — decisão que substituiu o plano original de prototipagem em Figma (Seção 9.3), priorizando um protótipo genuinamente navegável e testável com usuários reais, incluindo persistência de estado em `localStorage` e dados de mock realistas (não Lorem Ipsum): projeto PIBIC-AF de Sakura, orientandos de Kakashi, eventos e notícias da UFCA.
 
@@ -1175,7 +1175,7 @@ Artefatos produzidos ao longo do trabalho:
 | Mapa de Jornada expandido (Sakura + Kakashi, v2.2) | `pesquisa/jornada-usuario.md` | 04 |
 | Service Blueprint | `pesquisa/service-blueprint.md` | 04 |
 | Validação de Artefatos (HE pré-protótipo + Cognitive Walkthrough) | `pesquisa/validacao-artefatos.md` | 04 |
-| Protótipo Hi-Fi v1.1 (21 telas, publicado) | `pesquisa/prototipos.md` § 6 · `https://g11-283740.gitlab.io/` | 04 |
+| Protótipo Hi-Fi v1.1 (21 telas, publicado) | `pesquisa/prototipos.md` § 6 · `https://viniramon1.github.io/ufca-connect/prototipo/` | 04 |
 | Declaração de uso de IA (atualizada com o uso ampliado do Marco 02) | `projeto/declaracao-ia.md` | 04 / Revisão Marco 02 |
 | Diagramas de Atividades (F1–F4) | `pesquisa/diagrama-atividades.md` | 05 |
 | Inspeção de Usabilidade (CAEQ + AH pós-protótipo) | `pesquisa/inspecao-usabilidade.md` | 05 |
@@ -1184,8 +1184,8 @@ Artefatos produzidos ao longo do trabalho:
 | Protótipo Hi-Fi v1.2 (4 correções Sev. 3) | `uploads/ufca-connect-prototipo-v1.2.html` | 05 |
 | Roteiro de Teste de Usabilidade | `pesquisa/roteiro-teste-usabilidade.md` | 06 |
 | Resultados do Teste de Usabilidade (SUS 91,25) | `pesquisa/resultados-teste-usabilidade.md` | 06 |
-| Protótipo Hi-Fi v1.3/v1.4/v1.5 (backlog de usabilidade zerado) | `https://g11-283740.gitlab.io/` | 06 |
-| Protótipo Hi-Fi v1.6 (US06/US20/US37 implementadas — cobertura 40/40 US) | `https://g11-283740.gitlab.io/` | Revisão Marco 02 |
+| Protótipo Hi-Fi v1.3/v1.4/v1.5 (backlog de usabilidade zerado) | `https://viniramon1.github.io/ufca-connect/prototipo/` | 06 |
+| Protótipo Hi-Fi v1.6 (US06/US20/US37 implementadas — cobertura 40/40 US) | `https://viniramon1.github.io/ufca-connect/prototipo/` | Revisão Marco 02 |
 | Atas de Reunião do Marco 02 (Reuniões 10–13) | `projeto/atas-reuniao.md` | 04–06 |
 
 ### Apêndice B — Instrumentos de Pesquisa
